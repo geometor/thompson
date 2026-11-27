@@ -17,7 +17,7 @@ Scholarly Commentary & GEOMETOR Concordance (Chapter IX)
 Euler's Polyhedral Law & Radiolarian Topology (`geometor/euclid` & `geometor/pacioli`)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Topological Proof against Pure Hexagon Spheres**: For any 3-valent spherical mesh ($3V = 2E$) with Euler characteristic $\chi = 2$, $\sum_{k \ge 3} (6 - k) F_k = 12$. Because $(6 - 6) = 0$, hexagons contribute nothing to curvature defect: every closed hexagonal mesh *must* contain at least 12 pentagons.
+* **Topological Proof against Pure Hexagon Spheres**: For any 3-valent spherical mesh (:math:`3V = 2E`) with Euler characteristic :math:`\chi = 2`, :math:`\sum_{k \ge 3} (6 - k) F_k = 12`. Because :math:`(6 - 6) = 0`, hexagons contribute nothing to curvature defect: every closed hexagonal mesh *must* contain at least 12 pentagons.
 * **Link to `geometor/euclid` Book XIII**: Bridges Platonic regular solids directly to siliceous protozoan skeletons (:cite:`pacioli:1509`).
 
 Structured Concordance Loci in This Chapter

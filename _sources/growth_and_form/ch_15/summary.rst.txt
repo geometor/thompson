@@ -17,5 +17,5 @@ Overview of Chapter XV (On the Shapes of Eggs and Hollow Structures)
 
 Chapter XV investigates the hydrostatic and mechanical forces shaping thin elastic shells:
 
-1. **Egg Profiles & Laplace Equilibrium (pp. 652–664)**: Derives spherical, elliptical, oval, and conical bird egg contours from peristaltic muscular pressures shaping the pliable membrane via $T_n/R_n + T_t/R_t = P_n$.
+1. **Egg Profiles & Laplace Equilibrium (pp. 652–664)**: Derives spherical, elliptical, oval, and conical bird egg contours from peristaltic muscular pressures shaping the pliable membrane via :math:`T_n/R_n + T_t/R_t = P_n`.
 2. **Sea-Urchin Tests & Medusae (pp. 665–669)**: Analyzes *Echinus* tests as flattened fluid drops under gravity, and applies axisymmetric membrane mechanics to jellyfish bells.

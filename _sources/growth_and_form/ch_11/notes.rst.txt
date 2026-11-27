@@ -19,7 +19,7 @@ Gnomonic Self-Similarity Across `geometor/aristotle`, `geometor/euclid`, and `ge
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * **Whirling Squares and Dynamic Symmetry**: Directly anticipates :person:`Jay Hambidge's <hambidge>` Dynamic Symmetry (:cite:`hambidge:1920-diagonal`, 1919–1920).
-* **Why *Nautilus* Is Not Golden**: Thompson clarifies that *any* constant ratio of tangential to radial growth produces an equiangular spiral; *Nautilus* has $\alpha \approx 80^\circ$, not $\phi$.
+* **Why *Nautilus* Is Not Golden**: Thompson clarifies that *any* constant ratio of tangential to radial growth produces an equiangular spiral; *Nautilus* has :math:`\alpha \approx 80^\circ`, not :math:`\phi`.
 
 Structured Concordance Loci in This Chapter
 -------------------------------------------

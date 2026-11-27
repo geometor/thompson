@@ -18,7 +18,7 @@ Graphic Statics & Principal Stress Trajectories (`geometor/pappus`)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * **Link to Projective Duality**: Culmann's graphic statics roots stress trajectories in projective reciprocity (:person:`Pappus <pappus>`, *Synagoge* Book VII).
-* **Cauchy Stress Diagonalization**: Trabeculae align along principal stress axes $\sigma_1 \perp \sigma_2$, eliminating shear strain along bony struts.
+* **Cauchy Stress Diagonalization**: Trabeculae align along principal stress axes :math:`\sigma_1 \perp \sigma_2`, eliminating shear strain along bony struts.
 
 Structured Concordance Loci in This Chapter
 -------------------------------------------

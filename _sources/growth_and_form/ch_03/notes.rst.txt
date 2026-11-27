@@ -17,8 +17,8 @@ Scholarly Commentary & GEOMETOR Concordance (Chapter III)
 Differential Growth as the Dynamic Engine of Morphology
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Ontogenetic Foundation for Chapters XI and XVII**: Chapter III's demonstration of unequal axial growth gradients ($dx/dt \neq dy/dt$) supplies the direct temporal foundation for both Chapter XI's gnomonic shell spirals (where marginal ratios remain constant) and Chapter XVII's coordinate deformation grids (where growth gradients vary continuously across space).
-* **Link to Modern Allometry**: Thompson's velocity formulations directly anticipate Julian Huxley's 1932 quantitative allometry law ($y = b x^k$).
+* **Ontogenetic Foundation for Chapters XI and XVII**: Chapter III's demonstration of unequal axial growth gradients (:math:`dx/dt \neq dy/dt`) supplies the direct temporal foundation for both Chapter XI's gnomonic shell spirals (where marginal ratios remain constant) and Chapter XVII's coordinate deformation grids (where growth gradients vary continuously across space).
+* **Link to Modern Allometry**: Thompson's velocity formulations directly anticipate Julian Huxley's 1932 quantitative allometry law (:math:`y = b x^k`).
 
 Structured Concordance Loci in This Chapter
 -------------------------------------------
