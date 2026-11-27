@@ -208,7 +208,7 @@ Let us return to our problem of the arrangement of partition films. When we have
 
 .. picture:: /_static/figures/fig_plateau_fermat_hex.svg
    :alt: Steiner-Fermat 120-degree soap-film triple junction X(13) and hexagonal cellular partition with exact rational spread s = 3/4.
-   :caption: **Plateau's $120^\circ$ Soap-Film Equilibrium and Fermat–Torricelli Point `X(13)` (Ch. VII, Figs. 114–115).** Three liquid laminae meet at exact $120^\circ$ dihedral angles (rational spread $s = 3/4$), generating hexagonal cellular pavements.
+   :caption: **Plateau's** :math:`120^\circ` **Soap-Film Equilibrium and Fermat–Torricelli Point `X(13)` (Ch. VII, Figs. 114–115**). Three liquid laminae meet at exact :math:`120^\circ` dihedral angles (rational spread :math:`s = 3/4`), generating hexagonal cellular pavements.
 
 manner, will lie on one and the same straight line. In the case of coequal bubbles or cells (as in Fig. 114, B), it is obvious that the lines joining their centres form an equilateral triangle; and consequently, that the centre of each circle (or sphere) lies on the circumference of the other two; it is also obvious that *uf* is now [p. 309] parallel to *cc″*, and accordingly that the centre of curvature of the partition is now infinitely distant, or (as we have already said), that the partition itself is plane.
 
@@ -378,7 +378,7 @@ The investigation of the ends of the cell was a more difficult matter, and came 
 
 .. picture:: /_static/figures/fig_maraldi_honeycomb.svg
    :alt: Honeycomb hexagonal prism capped by three congruent Maraldi rhombi meeting at trihedral apex V with obtuse angle 109 deg 28 min 16 sec and diagonal ratio 1 : sqrt(2).
-   :caption: **The Bee's Rhombic Dodecahedral Cell Cap and Maraldi Angle (Ch. VII, Fig. 132, p. 330).** Three congruent rhombi ($\cos\theta = -1/3$, $\tan(\theta/2) = \sqrt{2}$, exact rational spread $s = 8/9$) minimize surface wax area.
+   :caption: **The Bee's Rhombic Dodecahedral Cell Cap and Maraldi Angle (Ch. VII, Fig. 132, p. 330).** Three congruent rhombi (:math:`\cos\theta = -1/3`, :math:`\tan(\theta/2) = \sqrt{2}`, exact rational spread :math:`s = 8/9`) minimize surface wax area.
 
 The theorem may be proved as follows:
 
@@ -434,7 +434,7 @@ A few years after the publication of Plateau’s book, Lord Kelvin shewed, in a 
 
 .. picture:: /_static/figures/fig_kelvin_tetrakaidecahedron.svg
    :alt: Plateau's central square soap film inside a wire cube frame (Fig. 134) and Lord Kelvin's space-filling minimal-foam tetrakaidecahedron of 8 hexagons and 6 squares.
-   :caption: **Plateau's Wire-Cube Soap Film and Kelvin's Minimal-Foam Tetrakaidecahedron (Ch. VII, Fig. 134, pp. 337–341).** Collapse of an unstable 8-valent central vertex into tetrahedral $109^\circ 28'$ edges and space-filling 14-hedral parenchyma cells.
+   :caption: **Plateau's Wire-Cube Soap Film and Kelvin's Minimal-Foam Tetrakaidecahedron (Ch. VII, Fig. 134, pp. 337–341).** Collapse of an unstable 8-valent central vertex into tetrahedral :math:`109^\circ 28'` edges and space-filling 14-hedral parenchyma cells.
 
 The rhombic dodecahedron has six tetrahedral angles, and eight trihedral angles; and it is obvious, on consideration, that at each of the former six dodecahedra meet in a point, and that, where the four tetrahedral facets of each coalesce with their neighbours, we have twelve plane films, or interfaces, meeting in a point. In a precisely similar fashion, we may imagine twelve plane films, drawn inwards from the twelve edges of a cube, to meet at a point in the centre of the cube. But, as Plateau discovered [#fn379]_, when we dip a cubical wire skeleton into soap-solution and take it out again, the twelve films which are thus generated do *not* meet in a point, but are grouped around a small central, plane, quadrilateral film (Fig. 134). In other words, twelve plane films, meeting in a point, are *essentially unstable*. If we blow upon our artificial film-system, the little quadrilateral alters its place, setting itself parallel now to one and now to another of the paired faces of the cube; but we never get rid of it. Moreover, the size and shape of the quadrilateral, as of all the other films in the system, are perfectly definite. Of the twelve films (which we had [p. 338] expected to find all plane and all similar) four are plane isosceles triangles, and eight are slightly curved quadrilateral figures. The former have two curved sides, meeting at an angle of 109° 28′, and their apices coincide with the corners of the central quadrilateral, whose sides are also curved, and also meet at this identical angle;—which (as we observe) is likewise an angle which we have been dealing with in the simpler case of the bee’s cell, and indeed in all the regular solids of which we have yet treated.
 

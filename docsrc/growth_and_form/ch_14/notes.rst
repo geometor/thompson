@@ -19,7 +19,7 @@ Direct Companion to `geometor/phyllotaxis` & `geometor/divine`
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * **From Tait (1872) to Turing (1952) and Vogel (1979)**: Connects Thompson's 1917 formulation to modern mathematical phyllotaxis and :person:`Alan Turing's <turing>` reaction-diffusion morphogenesis (:cite:`turing:1952`).
-* **Why $\phi^{-2}$ Maximizes Packing Uniformity**: The golden ratio's partial quotients make it the most irrational divergence angle, preventing premature radial alignment across scales.
+* **Why** :math:`\phi^{-2}` **Maximizes Packing Uniformity**: The golden ratio's partial quotients make it the most irrational divergence angle, preventing premature radial alignment across scales.
 
 Structured Concordance Loci in This Chapter
 -------------------------------------------

@@ -17,7 +17,7 @@ Scholarly Commentary & GEOMETOR Concordance (Chapter II)
 Dimensional Scaling & Euclidean Similitude
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Link to `geometor/euclid` & `geometor/elements`**: Thompson's dimensional equations $S \propto L^2$ and $V \propto L^3$ rest directly on :person:`Euclid's <euclid>` Book VI (Props. 19–20, duplicate ratio of similar polygons) and Book XI (Prop. 33, triplicate ratio of similar parallelepipeds; :cite:`euclid:elements`, :cite:`heath:1908`).
+* **Link to `geometor/euclid` & `geometor/elements`**: Thompson's dimensional equations :math:`S \propto L^2` and :math:`V \propto L^3` rest directly on :person:`Euclid's <euclid>` Book VI (Props. 19–20, duplicate ratio of similar polygons) and Book XI (Prop. 33, triplicate ratio of similar parallelepipeds; :cite:`euclid:elements`, :cite:`heath:1908`).
 * **Froude's Law & Locomotion**: Thompson's proof (pp. 29–35) that maximal jumping height remains nearly scale-invariant across organisms of differing sizes anticipates modern dimensional analysis and biomechanics.
 
 Structured Concordance Loci in This Chapter

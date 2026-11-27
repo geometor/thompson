@@ -253,7 +253,7 @@ For instance, the varying shapes of the simple wineglass-shaped cups of the Camp
 
 .. picture:: /_static/figures/fig_transform_affine_shear.svg
    :alt: Rectangular Cartesian grid inscribing Argyropelecus Olfersi deformed by a 70-degree oblique affine shear into Sternoptyx diaphana (Figs. 373-374).
-   :caption: **Coordinate Transformation I — Rectangular Grid to $70^\circ$ Oblique Affine Shear (Ch. XVII, Figs. 373–374, p. 748).** Global shear $(x', y') = (x + y\cos 70^\circ, y\sin 70^\circ)$ maps *Argyropelecus Olfersi* into *Sternoptyx diaphana*.
+   :caption: **Coordinate Transformation I — Rectangular Grid to** :math:`70^\circ` **Oblique Affine Shear (Ch. XVII, Figs. 373–374, p. 748**). Global shear :math:`(x', y') = (x + y\cos 70^\circ, y\sin 70^\circ)` maps *Argyropelecus Olfersi* into *Sternoptyx diaphana*.
 
 .. admonition:: 1917 Source Illustration
 

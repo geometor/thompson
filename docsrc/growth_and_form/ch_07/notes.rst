@@ -17,9 +17,9 @@ Scholarly Commentary & GEOMETOR Concordance (Chapter VII)
 Rational Trigonometry of Soap Films (`geometor/etc` & `geometor/wildberger`)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **2D Triple Junctions (`X(13)` & Spread $s = 3/4$)**: Three co-planar soap films meet at the Fermat–Torricelli point `X(13)`. In Rational Trigonometry, the $120^\circ$ angle has exact rational :term:`spread` $s = \sin^2(120^\circ) = 3/4 \in \mathbb{Q}$.
-* **3D Maraldi Angle (Spread $s = 8/9$)**: Four liquid edges meeting at a spatial foam vertex subtend $\theta = \arccos(-1/3) \approx 109^\circ 28' 16''$. Since $\cos^2\theta = 1/9$, the Maraldi angle has exact rational spread $s = 8/9$.
-* **Connection to `geometor/pacioli`**: Kepler's rhombic dodecahedron has face diagonal ratio $1 : \sqrt{2}$, linking soap froth directly to classical polyhedra and Hambidge's root-two rectangle.
+* **2D Triple Junctions (`X(13)` & Spread** :math:`s = 3/4`): Three co-planar soap films meet at the Fermat–Torricelli point `X(13)`. In Rational Trigonometry, the :math:`120^\circ` angle has exact rational :term:`spread` :math:`s = \sin^2(120^\circ) = 3/4 \in \mathbb{Q}`.
+* **3D Maraldi Angle (Spread** :math:`s = 8/9`): Four liquid edges meeting at a spatial foam vertex subtend :math:`\theta = \arccos(-1/3) \approx 109^\circ 28' 16''`. Since :math:`\cos^2\theta = 1/9`, the Maraldi angle has exact rational spread :math:`s = 8/9`.
+* **Connection to `geometor/pacioli`**: Kepler's rhombic dodecahedron has face diagonal ratio :math:`1 : \sqrt{2}`, linking soap froth directly to classical polyhedra and Hambidge's root-two rectangle.
 
 Structured Concordance Loci in This Chapter
 -------------------------------------------
