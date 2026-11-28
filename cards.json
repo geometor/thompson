@@ -1,0 +1,2199 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "thompson",
+    "repo_name": "thompson",
+    "title": "Sir D’Arcy Wentworth Thompson",
+    "base_url": "https://geometor.github.io/thompson",
+    "github_url": "https://github.com/geometor/thompson",
+    "emblem": "https://geometor.github.io/thompson/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/thompson/about/",
+      "description": "The GEOMETOR edition of D’Arcy Wentworth Thompson and Jay Hambidge establishes a rigorous, unabridged, folio-verified Digital Scriptorium critical edition of On Growth and Form (Cambridge University Press, First Edition, 1917) paired with…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "About",
+      "labels": [
+        "about",
+        "about-index",
+        "about-thompson"
+      ]
+    },
+    "growth_and_form/bibliography": {
+      "id": "growth_and_form/bibliography",
+      "docname": "growth_and_form/bibliography",
+      "type": "section",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/thompson/growth_and_form/bibliography.html",
+      "description": "Quaestio III, Articulus 11 (‘Cum formarum naturalium et corporalium esse non consistat nisi in unione ad materiam…’), Rome / Paris (quoted in Thompson 1917 Epigraph), c. 1265.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-aquinas-depot",
+        "cite-archimedes-spirals",
+        "cite-aristotle-cat",
+        "cite-aristotle-hist-anim",
+        "cite-bernoulli-1692",
+        "cite-boscovich-1760",
+        "cite-bravais-1837",
+        "cite-church-1904",
+        "cite-culmann-1866",
+        "cite-durer-1528",
+        "cite-euclid-elements",
+        "cite-fidler-1887",
+        "cite-galileo-1638",
+        "cite-haeckel-1887",
+        "cite-hambidge-1920-diagonal",
+        "cite-hambidge-1920-vase",
+        "cite-heath-1908",
+        "cite-hero-def",
+        "cite-hofmeister-1868",
+        "cite-kelvin-1887",
+        "cite-kepler-1611",
+        "cite-maclaurin-1743",
+        "cite-maraldi-1712",
+        "cite-meyer-1867",
+        "cite-moseley-1838",
+        "cite-pacioli-1509",
+        "cite-pappus-synagoge",
+        "cite-plateau-1873",
+        "cite-tait-1872",
+        "cite-thompson-1911",
+        "cite-thompson-1915",
+        "cite-thompson-1917",
+        "cite-turing-1952"
+      ]
+    },
+    "growth_and_form/ch_01/index": {
+      "id": "growth_and_form/ch_01/index",
+      "docname": "growth_and_form/ch_01/index",
+      "type": "section",
+      "title": "Prefatory Note, Epigraphs & Chapter I: Introductory",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_01/",
+      "description": "“The reasonings about the wonderful and intricate operations of nature are so full of uncertainty, that, as the Wise-man truly observes, hardly do we guess aright at the things that are upon earth, and with labour do we find the things…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Prefatory Note, Epigraphs & Chapter I: Introductory",
+      "labels": [
+        "growth-and-form-ch_01",
+        "growth-and-form-ch_01-en",
+        "growth-and-form-ch-1",
+        "growth-and-form-unit-1-magnitude-en",
+        "thompson-1917-prefatory",
+        "thompson-1917-epigraphs",
+        "thompson-1917-ch-1"
+      ]
+    },
+    "growth_and_form/ch_01/notes": {
+      "id": "growth_and_form/ch_01/notes",
+      "docname": "growth_and_form/ch_01/notes",
+      "type": "section",
+      "title": "Prefatory Note, Epigraphs & Chapter I: Introductory — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_01/notes.html",
+      "description": "1917 First Edition Structure: Verified directly against 300 DPI page scans of the 1917 Cambridge University Press imprint (ongrowthform1917thom), the First Edition opens with Stephen Hales’s Vegetable Staticks epigraph preceding the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Prefatory Note, Epigraphs & Chapter I: Introductory — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_01-notes",
+        "growth-and-form-unit-1-magnitude-notes"
+      ]
+    },
+    "growth_and_form/ch_01/summary": {
+      "id": "growth_and_form/ch_01/summary",
+      "docname": "growth_and_form/ch_01/summary",
+      "type": "section",
+      "title": "Prefatory Note, Epigraphs & Chapter I: Introductory — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_01/summary.html",
+      "description": "Chapter I establishes the philosophical, mechanical, and physical foundations of D’Arcy Wentworth Thompson’s On Growth and Form (thompson:1917):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Prefatory Note, Epigraphs & Chapter I: Introductory — Summary",
+      "labels": [
+        "growth-and-form-ch_01-summary",
+        "growth-and-form-unit-1-magnitude-summary"
+      ]
+    },
+    "growth_and_form/ch_02/index": {
+      "id": "growth_and_form/ch_02/index",
+      "docname": "growth_and_form/ch_02/index",
+      "type": "section",
+      "title": "Chapter II: On Magnitude",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_02/",
+      "description": "To terms of magnitude, and of direction, must we refer all our conceptions of form. For the form of an object is defined when we know its magnitude, actual or relative, in various directions; and growth involves the same conceptions of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_galileo_scaling.svg",
+      "image_alt": "Geometrically similar cubes of linear scale L = 1, 2, 3 and Galileo's square-cube scaling curves S ~ L^2 vs V ~ L^3.",
+      "labels": [
+        "growth-and-form-ch_02",
+        "growth-and-form-ch_02-en",
+        "growth-and-form-ch-2",
+        "thompson-1917-ch-2"
+      ]
+    },
+    "growth_and_form/ch_02/notes": {
+      "id": "growth_and_form/ch_02/notes",
+      "docname": "growth_and_form/ch_02/notes",
+      "type": "section",
+      "title": "Chapter II: On Magnitude — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_02/notes.html",
+      "description": "Link to `geometor/euclid` & `geometor/elements`: Thompson’s dimensional equations S \\propto L^2 and V \\propto L^3 rest directly on Euclid’s Book VI (Props. 19–20, duplicate ratio of similar polygons) and Book XI (Prop. 33, triplicate…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_galileo_scaling.svg",
+      "image_alt": "Geometrically similar cubes of linear scale L = 1, 2, 3 and Galileo's square-cube scaling curves S ~ L^2 vs V ~ L^3.",
+      "labels": [
+        "growth-and-form-ch_02-notes"
+      ]
+    },
+    "growth_and_form/ch_02/summary": {
+      "id": "growth_and_form/ch_02/summary",
+      "docname": "growth_and_form/ch_02/summary",
+      "type": "section",
+      "title": "Chapter II: On Magnitude — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_02/summary.html",
+      "description": "Chapter II develops the Principle of Similitude and Galileo’s Square-Cube Law (galileo:1638):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_galileo_scaling.svg",
+      "image_alt": "Geometrically similar cubes of linear scale L = 1, 2, 3 and Galileo's square-cube scaling curves S ~ L^2 vs V ~ L^3.",
+      "labels": [
+        "growth-and-form-ch_02-summary"
+      ]
+    },
+    "growth_and_form/ch_03/index": {
+      "id": "growth_and_form/ch_03/index",
+      "docname": "growth_and_form/ch_03/index",
+      "type": "section",
+      "title": "Chapter III: The Rate of Growth",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_03/",
+      "description": "When we study magnitude by itself, apart, that is to say, from the gradual changes to which it may be subject, we are dealing with a something which may be adequately represented by a number, or by means of a line of definite length; it…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter III: The Rate of Growth",
+      "labels": [
+        "growth-and-form-ch_03",
+        "growth-and-form-ch_03-en",
+        "growth-and-form-ch-3",
+        "thompson-1917-ch-3"
+      ]
+    },
+    "growth_and_form/ch_03/notes": {
+      "id": "growth_and_form/ch_03/notes",
+      "docname": "growth_and_form/ch_03/notes",
+      "type": "section",
+      "title": "Chapter III: The Rate of Growth — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_03/notes.html",
+      "description": "Ontogenetic Foundation for Chapters XI and XVII: Chapter III’s demonstration of unequal axial growth gradients (dx/dt \\neq dy/dt) supplies the direct temporal foundation for both Chapter XI’s gnomonic shell spirals (where marginal ratios…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter III: The Rate of Growth — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_03-notes"
+      ]
+    },
+    "growth_and_form/ch_03/summary": {
+      "id": "growth_and_form/ch_03/summary",
+      "docname": "growth_and_form/ch_03/summary",
+      "type": "section",
+      "title": "Chapter III: The Rate of Growth — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_03/summary.html",
+      "description": "Chapter III investigates the temporal kinetics and differential velocity of growth across ontogeny:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter III: The Rate of Growth — Summary",
+      "labels": [
+        "growth-and-form-ch_03-summary"
+      ]
+    },
+    "growth_and_form/ch_04/index": {
+      "id": "growth_and_form/ch_04/index",
+      "docname": "growth_and_form/ch_04/index",
+      "type": "section",
+      "title": "Chapter IV: On the Internal Form and Structure of the Cell",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_04/",
+      "description": "In the early days of the cell-theory, more than seventy years ago, Goodsir was wont to speak of cells as “centres of growth” or “centres of nutrition,” and to consider them as essentially “centres of force.” He looked forward to a time…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter IV: On the Internal Form and Structure of the Cell",
+      "labels": [
+        "growth-and-form-ch_04",
+        "growth-and-form-ch_04-en",
+        "growth-and-form-ch-4",
+        "thompson-1917-ch-4"
+      ]
+    },
+    "growth_and_form/ch_04/notes": {
+      "id": "growth_and_form/ch_04/notes",
+      "docname": "growth_and_form/ch_04/notes",
+      "type": "section",
+      "title": "Chapter IV: On the Internal Form and Structure of the Cell — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_04/notes.html",
+      "description": "Faraday–Maxwell Field Analogies: Thompson applies classical electromagnetic and hydrodynamic potential theory to cell division, illustrating how mechanical stresses in a fluid colloid produce configurations identical to optical and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter IV: On the Internal Form and Structure of the Cell — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_04-notes"
+      ]
+    },
+    "growth_and_form/ch_04/summary": {
+      "id": "growth_and_form/ch_04/summary",
+      "docname": "growth_and_form/ch_04/summary",
+      "type": "section",
+      "title": "Chapter IV: On the Internal Form and Structure of the Cell — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_04/summary.html",
+      "description": "Chapter IV investigates the physical mechanics of intracellular configuration and cell division:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter IV: On the Internal Form and Structure of the Cell — Summary",
+      "labels": [
+        "growth-and-form-ch_04-summary"
+      ]
+    },
+    "growth_and_form/ch_05/index": {
+      "id": "growth_and_form/ch_05/index",
+      "docname": "growth_and_form/ch_05/index",
+      "type": "section",
+      "title": "Chapter V: The Forms of Cells",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_05/",
+      "description": "Protoplasm, as we have already said, is a fluid or rather a semifluid substance, and we need not pause here to attempt to describe the particular properties of the semifluid, colloid, or jelly-like substances to which it is allied; we…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter V: The Forms of Cells",
+      "labels": [
+        "growth-and-form-ch_05",
+        "growth-and-form-ch_05-en",
+        "growth-and-form-ch-5",
+        "growth-and-form-unit-2-cells-tissues-en",
+        "thompson-1917-ch-5"
+      ]
+    },
+    "growth_and_form/ch_05/notes": {
+      "id": "growth_and_form/ch_05/notes",
+      "docname": "growth_and_form/ch_05/notes",
+      "type": "section",
+      "title": "Chapter V: The Forms of Cells — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_05/notes.html",
+      "description": "Link to `geometor/pappus`: Connects classical Alexandrian isoperimetric theorems (Pappus, Synagoge Book V, pappus:synagoge) to physical surface-tension minimization in liquid membranes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter V: The Forms of Cells — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_05-notes",
+        "growth-and-form-unit-2-cells-tissues-notes"
+      ]
+    },
+    "growth_and_form/ch_05/summary": {
+      "id": "growth_and_form/ch_05/summary",
+      "docname": "growth_and_form/ch_05/summary",
+      "type": "section",
+      "title": "Chapter V: The Forms of Cells — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_05/summary.html",
+      "description": "Chapter V applies capillary surface tension and minimal-surface geometry to solitary unicellular organisms:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter V: The Forms of Cells — Summary",
+      "labels": [
+        "growth-and-form-ch_05-summary",
+        "growth-and-form-unit-2-cells-tissues-summary"
+      ]
+    },
+    "growth_and_form/ch_06/index": {
+      "id": "growth_and_form/ch_06/index",
+      "docname": "growth_and_form/ch_06/index",
+      "type": "section",
+      "title": "Chapter VI: A Note on Adsorption",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_06/",
+      "description": "A very important corollary to, or amplification of the theory of surface tension is to be found in the modern chemico-physical doctrine of Adsorption 1. In its full statement this subject soon becomes complicated, and involves physical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter VI: A Note on Adsorption",
+      "labels": [
+        "growth-and-form-ch_06",
+        "growth-and-form-ch_06-en",
+        "growth-and-form-ch-6",
+        "thompson-1917-ch-6"
+      ]
+    },
+    "growth_and_form/ch_06/notes": {
+      "id": "growth_and_form/ch_06/notes",
+      "docname": "growth_and_form/ch_06/notes",
+      "type": "section",
+      "title": "Chapter VI: A Note on Adsorption — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_06/notes.html",
+      "description": "Thermodynamic Basis for Mineral Skeletogenesis: Chapter VI bridges solitary fluid cells (Chapter V) and solid spicular skeletons (Chapter IX), demonstrating that physical adsorption at phase boundaries precedes biomineralization.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter VI: A Note on Adsorption — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_06-notes"
+      ]
+    },
+    "growth_and_form/ch_06/summary": {
+      "id": "growth_and_form/ch_06/summary",
+      "docname": "growth_and_form/ch_06/summary",
+      "type": "section",
+      "title": "Chapter VI: A Note on Adsorption — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_06/summary.html",
+      "description": "Chapter VI analyzes the physical chemistry of surface adsorption at fluid interfaces:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter VI: A Note on Adsorption — Summary",
+      "labels": [
+        "growth-and-form-ch_06-summary"
+      ]
+    },
+    "growth_and_form/ch_07/index": {
+      "id": "growth_and_form/ch_07/index",
+      "docname": "growth_and_form/ch_07/index",
+      "type": "section",
+      "title": "Chapter VII: The Forms of Tissues, or Cell-Aggregates",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_07/",
+      "description": "We now pass from the consideration of the solitary cell to that of cells in contact with one another,—to what we may call in the first instance “cell-aggregates,”—through which we shall be led ultimately to the study of complex tissues.…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_plateau_fermat_hex.svg",
+      "image_alt": "Steiner-Fermat 120-degree soap-film triple junction X(13) and hexagonal cellular partition with exact rational spread s = 3/4.",
+      "labels": [
+        "growth-and-form-ch_07",
+        "growth-and-form-ch_07-en",
+        "growth-and-form-ch-7",
+        "thompson-1917-ch-7"
+      ]
+    },
+    "growth_and_form/ch_07/notes": {
+      "id": "growth_and_form/ch_07/notes",
+      "docname": "growth_and_form/ch_07/notes",
+      "type": "section",
+      "title": "Chapter VII: The Forms of Tissues, or Cell-Aggregates — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_07/notes.html",
+      "description": "2D Triple Junctions (`X(13)` & Spread s = 3/4): Three co-planar soap films meet at the Fermat–Torricelli point X(13). In Rational Trigonometry, the 120^\\circ angle has exact rational spread s = \\sin^2(120^\\circ) = 3/4 \\in \\mathbb{Q}.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_plateau_fermat_hex.svg",
+      "image_alt": "Steiner-Fermat 120-degree soap-film triple junction X(13) and hexagonal cellular partition with exact rational spread s = 3/4.",
+      "labels": [
+        "growth-and-form-ch_07-notes"
+      ]
+    },
+    "growth_and_form/ch_07/summary": {
+      "id": "growth_and_form/ch_07/summary",
+      "docname": "growth_and_form/ch_07/summary",
+      "type": "section",
+      "title": "Chapter VII: The Forms of Tissues, or Cell-Aggregates — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_07/summary.html",
+      "description": "Chapter VII establishes the geometry of cellular froths, minimal partition surfaces, and the bee’s honeycomb:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_plateau_fermat_hex.svg",
+      "image_alt": "Steiner-Fermat 120-degree soap-film triple junction X(13) and hexagonal cellular partition with exact rational spread s = 3/4.",
+      "labels": [
+        "growth-and-form-ch_07-summary"
+      ]
+    },
+    "growth_and_form/ch_08/index": {
+      "id": "growth_and_form/ch_08/index",
+      "docname": "growth_and_form/ch_08/index",
+      "type": "section",
+      "title": "Chapter VIII: The Forms of Tissues (continued)",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_08/",
+      "description": "THE FORMS OF TISSUES OR CELL-AGGREGATES (continued)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter VIII: The Forms of Tissues (continued)",
+      "labels": [
+        "growth-and-form-ch_08",
+        "growth-and-form-ch_08-en",
+        "growth-and-form-ch-8",
+        "thompson-1917-ch-8"
+      ]
+    },
+    "growth_and_form/ch_08/notes": {
+      "id": "growth_and_form/ch_08/notes",
+      "docname": "growth_and_form/ch_08/notes",
+      "type": "section",
+      "title": "Chapter VIII: The Forms of Tissues (continued) — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_08/notes.html",
+      "description": "Physical Determination of Embryogenesis: Thompson demonstrates that initial segmentation geometry in animal embryos is dictated by minimal area and orthogonal partition rather than preformed phylogenetic blueprints.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter VIII: The Forms of Tissues (continued) — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_08-notes"
+      ]
+    },
+    "growth_and_form/ch_08/summary": {
+      "id": "growth_and_form/ch_08/summary",
+      "docname": "growth_and_form/ch_08/summary",
+      "type": "section",
+      "title": "Chapter VIII: The Forms of Tissues (continued) — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_08/summary.html",
+      "description": "Chapter VIII extends minimal surface partition laws to dividing embryonic and plant tissues:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter VIII: The Forms of Tissues (continued) — Summary",
+      "labels": [
+        "growth-and-form-ch_08-summary"
+      ]
+    },
+    "growth_and_form/ch_09/index": {
+      "id": "growth_and_form/ch_09/index",
+      "docname": "growth_and_form/ch_09/index",
+      "type": "section",
+      "title": "Chapter IX: On Concretions, Spicules, and Spicular Skeletons",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_09/",
+      "description": "The deposition of inorganic material in the living body, usually in the form of calcium salts or of silica, is a very common and wide-spread phenomenon. It begins in simple ways, by the appearance of small isolated particles, crystalline…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter IX: On Concretions, Spicules, and Spicular Skeletons",
+      "labels": [
+        "growth-and-form-ch_09",
+        "growth-and-form-ch_09-en",
+        "growth-and-form-ch-9",
+        "thompson-1917-ch-9"
+      ]
+    },
+    "growth_and_form/ch_09/notes": {
+      "id": "growth_and_form/ch_09/notes",
+      "docname": "growth_and_form/ch_09/notes",
+      "type": "section",
+      "title": "Chapter IX: On Concretions, Spicules, and Spicular Skeletons — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_09/notes.html",
+      "description": "Topological Proof against Pure Hexagon Spheres: For any 3-valent spherical mesh (3V = 2E) with Euler characteristic \\chi = 2, \\sum_{k \\ge 3} (6 - k) F_k = 12. Because (6 - 6) = 0, hexagons contribute nothing to curvature defect: every…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter IX: On Concretions, Spicules, and Spicular Skeletons — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_09-notes"
+      ]
+    },
+    "growth_and_form/ch_09/summary": {
+      "id": "growth_and_form/ch_09/summary",
+      "docname": "growth_and_form/ch_09/summary",
+      "type": "section",
+      "title": "Chapter IX: On Concretions, Spicules, and Spicular Skeletons — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_09/summary.html",
+      "description": "Chapter IX analyzes biomineralized skeletal architectures in sponges and Radiolaria:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter IX: On Concretions, Spicules, and Spicular Skeletons — Summary",
+      "labels": [
+        "growth-and-form-ch_09-summary"
+      ]
+    },
+    "growth_and_form/ch_10/index": {
+      "id": "growth_and_form/ch_10/index",
+      "docname": "growth_and_form/ch_10/index",
+      "type": "section",
+      "title": "Chapter X: A Parenthetic Note on Geodetics",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_10/",
+      "description": "We have made use in the last chapter of the mathematical principle of Geodetics (or Geodesics) in order to explain the conformation of a certain class of sponge-spicules; but the principle is of much wider application in morphology, and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter X: A Parenthetic Note on Geodetics",
+      "labels": [
+        "growth-and-form-ch_10",
+        "growth-and-form-ch_10-en",
+        "growth-and-form-ch-10",
+        "thompson-1917-ch-10"
+      ]
+    },
+    "growth_and_form/ch_10/notes": {
+      "id": "growth_and_form/ch_10/notes",
+      "docname": "growth_and_form/ch_10/notes",
+      "type": "section",
+      "title": "Chapter X: A Parenthetic Note on Geodetics — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_10/notes.html",
+      "description": "Elastic Strain Energy Minimization: Demonstrates that mechanical fibers under uniform longitudinal tension or torsion follow geodesic helices on cylindrical surfaces.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter X: A Parenthetic Note on Geodetics — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_10-notes"
+      ]
+    },
+    "growth_and_form/ch_10/summary": {
+      "id": "growth_and_form/ch_10/summary",
+      "docname": "growth_and_form/ch_10/summary",
+      "type": "section",
+      "title": "Chapter X: A Parenthetic Note on Geodetics — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_10/summary.html",
+      "description": "Chapter X provides a compact mathematical analysis of helical spiral structures on cylindrical walls:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter X: A Parenthetic Note on Geodetics — Summary",
+      "labels": [
+        "growth-and-form-ch_10-summary"
+      ]
+    },
+    "growth_and_form/ch_11/index": {
+      "id": "growth_and_form/ch_11/index",
+      "docname": "growth_and_form/ch_11/index",
+      "type": "section",
+      "title": "Chapter XI: The Logarithmic Spiral",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_11/",
+      "description": "The very numerous examples of spiral conformation which we meet with in our studies of organic form are peculiarly adapted to mathematical methods of investigation. But ere we begin to study them, we must take care to define our terms…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_nautilus_chambered_spiral.svg",
+      "image_alt": "Chambered Nautilus logarithmic spiral r = a exp(theta cot alpha) with concave septa and constant tangent angle alpha.",
+      "labels": [
+        "growth-and-form-ch_11",
+        "growth-and-form-ch_11-en",
+        "growth-and-form-ch-11",
+        "growth-and-form-unit-3-equiangular-spiral-en",
+        "thompson-1917-ch-11"
+      ]
+    },
+    "growth_and_form/ch_11/notes": {
+      "id": "growth_and_form/ch_11/notes",
+      "docname": "growth_and_form/ch_11/notes",
+      "type": "section",
+      "title": "Chapter XI: The Logarithmic Spiral — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_11/notes.html",
+      "description": "Whirling Squares and Dynamic Symmetry: Directly anticipates Jay Hambidge’s Dynamic Symmetry (hambidge:1920-diagonal, 1919–1920).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_nautilus_chambered_spiral.svg",
+      "image_alt": "Chambered Nautilus logarithmic spiral r = a exp(theta cot alpha) with concave septa and constant tangent angle alpha.",
+      "labels": [
+        "growth-and-form-ch_11-notes",
+        "growth-and-form-unit-3-equiangular-spiral-notes"
+      ]
+    },
+    "growth_and_form/ch_11/summary": {
+      "id": "growth_and_form/ch_11/summary",
+      "docname": "growth_and_form/ch_11/summary",
+      "type": "section",
+      "title": "Chapter XI: The Logarithmic Spiral — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_11/summary.html",
+      "description": "Chapter XI presents the geometric centerpiece of On Growth and Form—the theory of the equiangular spiral and gnomonic self-similarity:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_nautilus_chambered_spiral.svg",
+      "image_alt": "Chambered Nautilus logarithmic spiral r = a exp(theta cot alpha) with concave septa and constant tangent angle alpha.",
+      "labels": [
+        "growth-and-form-ch_11-summary",
+        "growth-and-form-unit-3-equiangular-spiral-summary"
+      ]
+    },
+    "growth_and_form/ch_12/index": {
+      "id": "growth_and_form/ch_12/index",
+      "docname": "growth_and_form/ch_12/index",
+      "type": "section",
+      "title": "Chapter XII: The Spiral Shells of the Foraminifera",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_12/",
+      "description": "We have already dealt in a few simple cases with the shells of the Foraminifera 1; and we have seen that wherever the shell is but a single unit or single chamber, its form may be explained in general by the laws of surface tension: the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XII: The Spiral Shells of the Foraminifera",
+      "labels": [
+        "growth-and-form-ch_12",
+        "growth-and-form-ch_12-en",
+        "growth-and-form-ch-12",
+        "thompson-1917-ch-12"
+      ]
+    },
+    "growth_and_form/ch_12/notes": {
+      "id": "growth_and_form/ch_12/notes",
+      "docname": "growth_and_form/ch_12/notes",
+      "type": "section",
+      "title": "Chapter XII: The Spiral Shells of the Foraminifera — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_12/notes.html",
+      "description": "Discrete vs. Continuous Accretion: Connects foraminiferal chamber sequences to discrete gnomon units, modeling pulsatile growth through surface-tension droplet physics.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XII: The Spiral Shells of the Foraminifera — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_12-notes"
+      ]
+    },
+    "growth_and_form/ch_12/summary": {
+      "id": "growth_and_form/ch_12/summary",
+      "docname": "growth_and_form/ch_12/summary",
+      "type": "section",
+      "title": "Chapter XII: The Spiral Shells of the Foraminifera — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_12/summary.html",
+      "description": "Chapter XII examines discrete chambered accretion in rhizopod shells:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XII: The Spiral Shells of the Foraminifera — Summary",
+      "labels": [
+        "growth-and-form-ch_12-summary"
+      ]
+    },
+    "growth_and_form/ch_13/index": {
+      "id": "growth_and_form/ch_13/index",
+      "docname": "growth_and_form/ch_13/index",
+      "type": "section",
+      "title": "Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_13/",
+      "description": "We have had so much to say on the subject of shell-spirals that we must deal briefly with the analogous problems which are presented by the horns of sheep, goats, antelopes and other horned quadrupeds; and all the more, because these…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion",
+      "labels": [
+        "growth-and-form-ch_13",
+        "growth-and-form-ch_13-en",
+        "growth-and-form-ch-13",
+        "thompson-1917-ch-13"
+      ]
+    },
+    "growth_and_form/ch_13/notes": {
+      "id": "growth_and_form/ch_13/notes",
+      "docname": "growth_and_form/ch_13/notes",
+      "type": "section",
+      "title": "Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_13/notes.html",
+      "description": "Differential Growth as Kinematic Torsion: Unequal growth rates between opposite margins naturally produce curvature and torsion in rigid accretionary appendages.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_13-notes"
+      ]
+    },
+    "growth_and_form/ch_13/summary": {
+      "id": "growth_and_form/ch_13/summary",
+      "docname": "growth_and_form/ch_13/summary",
+      "type": "section",
+      "title": "Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_13/summary.html",
+      "description": "Chapter XIII extends differential growth and spatial torsion to vertebrate accretionary structures:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion — Summary",
+      "labels": [
+        "growth-and-form-ch_13-summary"
+      ]
+    },
+    "growth_and_form/ch_14/index": {
+      "id": "growth_and_form/ch_14/index",
+      "docname": "growth_and_form/ch_14/index",
+      "type": "section",
+      "title": "Chapter XIV: On Leaf-Arrangement, or Phyllotaxis",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_14/",
+      "description": "The beautiful configurations produced by the orderly arrangement of leaves or florets on a stem have long been an object of admiration and curiosity. Leonardo da Vinci would seem, as Sir Theodore Cook tells us, to have been the first to…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_phyllotaxis_parastichy.svg",
+      "image_alt": "Cylindrical Bravais-Tait parastichy lattice (Fig. 325) and planar apical capitulum displaying intersecting (8, 13) Fibonacci spirals at golden divergence 137.508 degrees.",
+      "labels": [
+        "growth-and-form-ch_14",
+        "growth-and-form-ch_14-en",
+        "growth-and-form-ch-14",
+        "growth-and-form-unit-4-phyllotaxis-en",
+        "thompson-1917-ch-14"
+      ]
+    },
+    "growth_and_form/ch_14/notes": {
+      "id": "growth_and_form/ch_14/notes",
+      "docname": "growth_and_form/ch_14/notes",
+      "type": "section",
+      "title": "Chapter XIV: On Leaf-Arrangement, or Phyllotaxis — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_14/notes.html",
+      "description": "From Tait (1872) to Turing (1952) and Vogel (1979): Connects Thompson’s 1917 formulation to modern mathematical phyllotaxis and Alan Turing’s reaction-diffusion morphogenesis (turing:1952).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_phyllotaxis_parastichy.svg",
+      "image_alt": "Cylindrical Bravais-Tait parastichy lattice (Fig. 325) and planar apical capitulum displaying intersecting (8, 13) Fibonacci spirals at golden divergence 137.508 degrees.",
+      "labels": [
+        "growth-and-form-ch_14-notes",
+        "growth-and-form-unit-4-phyllotaxis-notes"
+      ]
+    },
+    "growth_and_form/ch_14/summary": {
+      "id": "growth_and_form/ch_14/summary",
+      "docname": "growth_and_form/ch_14/summary",
+      "type": "section",
+      "title": "Chapter XIV: On Leaf-Arrangement, or Phyllotaxis — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_14/summary.html",
+      "description": "Chapter XIV presents Thompson’s classic analysis of botanical phyllotaxis, continued fractions, and parastichies:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_phyllotaxis_parastichy.svg",
+      "image_alt": "Cylindrical Bravais-Tait parastichy lattice (Fig. 325) and planar apical capitulum displaying intersecting (8, 13) Fibonacci spirals at golden divergence 137.508 degrees.",
+      "labels": [
+        "growth-and-form-ch_14-summary",
+        "growth-and-form-unit-4-phyllotaxis-summary"
+      ]
+    },
+    "growth_and_form/ch_15/index": {
+      "id": "growth_and_form/ch_15/index",
+      "docname": "growth_and_form/ch_15/index",
+      "type": "section",
+      "title": "Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_15/",
+      "description": "The eggs of birds and all other hard-shelled eggs, such as those of the tortoise and the crocodile, are simple solids of revolution; but they differ greatly in form, according to the configuration of the plane curve by the revolution of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures",
+      "labels": [
+        "growth-and-form-ch_15",
+        "growth-and-form-ch_15-en",
+        "growth-and-form-ch-15",
+        "growth-and-form-unit-5-efficiency-en",
+        "thompson-1917-ch-15"
+      ]
+    },
+    "growth_and_form/ch_15/notes": {
+      "id": "growth_and_form/ch_15/notes",
+      "docname": "growth_and_form/ch_15/notes",
+      "type": "section",
+      "title": "Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_15/notes.html",
+      "description": "Critique of Teleological Adaptation: Thompson disproves the common adaptationist myth that guillemot eggs evolved pyriform shapes exclusively to roll in circles on cliffs, proving instead that peristaltic pressure acting on an elastic…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures — Notes & Concordance",
+      "labels": [
+        "growth-and-form-ch_15-notes",
+        "growth-and-form-unit-5-efficiency-notes"
+      ]
+    },
+    "growth_and_form/ch_15/summary": {
+      "id": "growth_and_form/ch_15/summary",
+      "docname": "growth_and_form/ch_15/summary",
+      "type": "section",
+      "title": "Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_15/summary.html",
+      "description": "Chapter XV investigates the hydrostatic and mechanical forces shaping thin elastic shells:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures — Summary",
+      "labels": [
+        "growth-and-form-ch_15-summary",
+        "growth-and-form-unit-5-efficiency-summary"
+      ]
+    },
+    "growth_and_form/ch_16/index": {
+      "id": "growth_and_form/ch_16/index",
+      "docname": "growth_and_form/ch_16/index",
+      "type": "section",
+      "title": "Chapter XVI: On Form and Mechanical Efficiency",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_16/",
+      "description": "There is a certain large class of morphological problems of which we have not yet spoken, and of which we shall be able to say but little. Nevertheless they are so important, so full of deep theoretical significance, and are so bound up…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_culmann_femur_trajectories.svg",
+      "image_alt": "Culmann's curved Fairbairn crane showing orthogonal principal compression and tension trajectories beside Meyer's cancellous trabecular arch system in the human femur (Fig. 335).",
+      "labels": [
+        "growth-and-form-ch_16",
+        "growth-and-form-ch_16-en",
+        "growth-and-form-ch-16",
+        "thompson-1917-ch-16"
+      ]
+    },
+    "growth_and_form/ch_16/notes": {
+      "id": "growth_and_form/ch_16/notes",
+      "docname": "growth_and_form/ch_16/notes",
+      "type": "section",
+      "title": "Chapter XVI: On Form and Mechanical Efficiency — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_16/notes.html",
+      "description": "Link to Projective Duality: Culmann’s graphic statics roots stress trajectories in projective reciprocity (Pappus, Synagoge Book VII).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_culmann_femur_trajectories.svg",
+      "image_alt": "Culmann's curved Fairbairn crane showing orthogonal principal compression and tension trajectories beside Meyer's cancellous trabecular arch system in the human femur (Fig. 335).",
+      "labels": [
+        "growth-and-form-ch_16-notes"
+      ]
+    },
+    "growth_and_form/ch_16/summary": {
+      "id": "growth_and_form/ch_16/summary",
+      "docname": "growth_and_form/ch_16/summary",
+      "type": "section",
+      "title": "Chapter XVI: On Form and Mechanical Efficiency — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_16/summary.html",
+      "description": "Chapter XVI explores biomechanical structural optimization, graphic statics, and skeletal architecture:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_culmann_femur_trajectories.svg",
+      "image_alt": "Culmann's curved Fairbairn crane showing orthogonal principal compression and tension trajectories beside Meyer's cancellous trabecular arch system in the human femur (Fig. 335).",
+      "labels": [
+        "growth-and-form-ch_16-summary"
+      ]
+    },
+    "growth_and_form/ch_17/index": {
+      "id": "growth_and_form/ch_17/index",
+      "docname": "growth_and_form/ch_17/index",
+      "type": "section",
+      "title": "Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_17/",
+      "description": "ON THE THEORY OF TRANSFORMATIONS, OR THE COMPARISON OF RELATED FORMS 1",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_transform_affine_shear.svg",
+      "image_alt": "Rectangular Cartesian grid inscribing Argyropelecus Olfersi deformed by a 70-degree oblique affine shear into Sternoptyx diaphana (Figs. 373-374).",
+      "labels": [
+        "growth-and-form-ch_17",
+        "growth-and-form-ch_17-en",
+        "growth-and-form-ch-17",
+        "growth-and-form-unit-6-transformations-en",
+        "thompson-1917-epilogue",
+        "thompson-1917-ch-17"
+      ]
+    },
+    "growth_and_form/ch_17/notes": {
+      "id": "growth_and_form/ch_17/notes",
+      "docname": "growth_and_form/ch_17/notes",
+      "type": "section",
+      "title": "Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms — Notes & Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_17/notes.html",
+      "description": "Erlangen Program in Morphology: Defines taxonomic affinity as equivalence under smooth low-degree homeomorphisms.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_transform_affine_shear.svg",
+      "image_alt": "Rectangular Cartesian grid inscribing Argyropelecus Olfersi deformed by a 70-degree oblique affine shear into Sternoptyx diaphana (Figs. 373-374).",
+      "labels": [
+        "growth-and-form-ch_17-notes",
+        "growth-and-form-unit-6-transformations-notes"
+      ]
+    },
+    "growth_and_form/ch_17/summary": {
+      "id": "growth_and_form/ch_17/summary",
+      "docname": "growth_and_form/ch_17/summary",
+      "type": "section",
+      "title": "Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms — Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/ch_17/summary.html",
+      "description": "Chapter XVII and the Epilogue present the climax of On Growth and Form—the Method of Coordinates and the philosophy of mathematical morphology:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_transform_affine_shear.svg",
+      "image_alt": "Rectangular Cartesian grid inscribing Argyropelecus Olfersi deformed by a 70-degree oblique affine shear into Sternoptyx diaphana (Figs. 373-374).",
+      "labels": [
+        "growth-and-form-ch_17-summary",
+        "growth-and-form-unit-6-transformations-summary"
+      ]
+    },
+    "growth_and_form/concordance": {
+      "id": "growth_and_form/concordance",
+      "docname": "growth_and_form/concordance",
+      "type": "section",
+      "title": "Thompson–Hambidge–GEOMETOR Master Concordance",
+      "url": "https://geometor.github.io/thompson/growth_and_form/concordance.html",
+      "description": "Structured cross-repository concordance mapping Sir D’Arcy Wentworth Thompson’s On Growth and Form (Cambridge University Press, 1st ed., 1917) across the GEOMETOR Digital Scriptorium and symbolic geometry ecosystem.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Thompson–Hambidge–GEOMETOR Master Concordance",
+      "labels": [
+        "concordance",
+        "concordance-epigraph-aquinas-newton",
+        "concordance-similitude-square-cube",
+        "concordance-growth-rate-curves",
+        "concordance-cell-internal-mitosis-field",
+        "concordance-delaunay-surfaces-cells",
+        "concordance-adsorption-gibbs-thomson",
+        "concordance-plateau-fermat-120",
+        "concordance-maraldi-honeycomb-kelvin",
+        "concordance-tissues-cleavage-sachs-errera",
+        "concordance-radiolaria-platonic-skeletons",
+        "concordance-geodetics-helical-vessels",
+        "concordance-equiangular-spiral-gnomon",
+        "concordance-foraminifera-spiral-shells",
+        "concordance-horns-teeth-tusks-torsion",
+        "concordance-phyllotaxis-fibonacci-tait",
+        "concordance-egg-shapes-peristalsis",
+        "concordance-eggs-femur-mechanical-efficiency",
+        "concordance-coordinate-transformations"
+      ]
+    },
+    "growth_and_form/glossary": {
+      "id": "growth_and_form/glossary",
+      "docname": "growth_and_form/glossary",
+      "type": "section",
+      "title": "Morphological & Geometric Glossary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/glossary.html",
+      "description": "A linear coordinate transformation tilting rectangular axes through an oblique angle ω while preserving parallelism and collinearity ratios—exemplified by Thompson’s 70° deformation of Argyropelecus Olfersi into Sternoptyx diaphana (Ch.…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Morphological & Geometric Glossary",
+      "labels": [
+        "glossary",
+        "term-affine-shear",
+        "term-catenoid",
+        "term-coaxial-transformation",
+        "term-commensurable-in-square",
+        "term-divergence-angle",
+        "term-dynamic-symmetry",
+        "term-equiangular-spiral",
+        "term-fermat-torricelli-point",
+        "term-genetic-spiral",
+        "term-gnomon",
+        "term-golden-triangle",
+        "term-maraldi-angle",
+        "term-mean-curvature",
+        "term-method-of-coordinates",
+        "term-nodoid",
+        "term-orthogonal-trajectories",
+        "term-parastichy",
+        "term-phyllotaxis",
+        "term-plateau-laws",
+        "term-quadrance",
+        "term-reciprocal-rectangle",
+        "term-rhombic-dodecahedron",
+        "term-root-rectangle",
+        "term-similitude",
+        "term-spicule",
+        "term-spread",
+        "term-square-cube-law",
+        "term-static-symmetry",
+        "term-surface-tension",
+        "term-tetrakaidecahedron",
+        "term-trabeculae",
+        "term-unduloid",
+        "term-whirling-square-rectangle"
+      ]
+    },
+    "growth_and_form/index": {
+      "id": "growth_and_form/index",
+      "docname": "growth_and_form/index",
+      "type": "book",
+      "title": "On Growth and Form",
+      "url": "https://geometor.github.io/thompson/growth_and_form/",
+      "subtitle": "Sir D’Arcy Wentworth Thompson (Cambridge, 1917)",
+      "description": "Sir D’Arcy Wentworth Thompson’s classic mathematical and physical analysis of biological morphology, scaling laws, surface tension, cellular foams, equiangular spirals, phyllotaxis, bone architecture, and coordinate transformations.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/figures/fig_galileo_scaling.svg",
+      "image_alt": "Geometrically similar cubes of linear scale L = 1, 2, 3 and Galileo's square-cube scaling curves S ~ L^2 vs V ~ L^3.",
+      "facets": {
+        "author": "Sir D’Arcy Wentworth Thompson",
+        "year": "1917",
+        "year_sort": 1917,
+        "year_display": "1917"
+      },
+      "labels": [
+        "growth-and-form-index"
+      ]
+    },
+    "growth_and_form/people/aquinas": {
+      "id": "growth_and_form/people/aquinas",
+      "docname": "growth_and_form/people/aquinas",
+      "type": "person",
+      "title": "Aquinas",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/aquinas.html",
+      "description": "St. Thomas Aquinas (1225 – 1274) — Scholastic Philosopher & Theologian (Doctor Angelicus)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Aquinas",
+      "facets": {
+        "death_year": "1274",
+        "death_year_sort": 1274,
+        "death_label": "1274",
+        "lifespan": "1225 – 1274",
+        "site_url": "https://geometor.github.io/aquinas/",
+        "github_url": "https://github.com/geometor/aquinas"
+      },
+      "labels": [
+        "person-aquinas"
+      ]
+    },
+    "growth_and_form/people/archimedes": {
+      "id": "growth_and_form/people/archimedes",
+      "docname": "growth_and_form/people/archimedes",
+      "type": "person",
+      "title": "Archimedes",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/archimedes.html",
+      "description": "Archimedes of Syracuse (c. 287 – c. 212 BC) — Ancient Greek Geometer, Physicist & Hydrostatician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Archimedes",
+      "facets": {
+        "death_year": "-212",
+        "death_year_sort": -212,
+        "death_label": "212 BC",
+        "lifespan": "c. 287 – c. 212 BC",
+        "site_url": "https://geometor.github.io/archimedes/",
+        "github_url": "https://github.com/geometor/archimedes"
+      },
+      "labels": [
+        "person-archimedes"
+      ]
+    },
+    "growth_and_form/people/aristotle": {
+      "id": "growth_and_form/people/aristotle",
+      "docname": "growth_and_form/people/aristotle",
+      "type": "person",
+      "title": "Aristotle",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/aristotle.html",
+      "description": "Aristotle (384 – 322 BC) — Ancient Greek Philosopher & Founder of Comparative Biology",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Aristotle",
+      "facets": {
+        "death_year": "-322",
+        "death_year_sort": -322,
+        "death_label": "322 BC",
+        "lifespan": "384 – 322 BC",
+        "site_url": "https://geometor.github.io/aristotle/",
+        "github_url": "https://github.com/geometor/aristotle"
+      },
+      "labels": [
+        "person-aristotle"
+      ]
+    },
+    "growth_and_form/people/bernoulli-jakob": {
+      "id": "growth_and_form/people/bernoulli-jakob",
+      "docname": "growth_and_form/people/bernoulli-jakob",
+      "type": "person",
+      "title": "Bernoulli Jakob",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/bernoulli-jakob.html",
+      "description": "Jakob Bernoulli (1654 – 1705) — Swiss Mathematician (Author of Spira Mirabilis)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Bernoulli Jakob",
+      "facets": {
+        "death_year": "1705",
+        "death_year_sort": 1705,
+        "death_label": "1705",
+        "lifespan": "1654 – 1705"
+      },
+      "labels": [
+        "person-bernoulli-jakob"
+      ]
+    },
+    "growth_and_form/people/boscovich": {
+      "id": "growth_and_form/people/boscovich",
+      "docname": "growth_and_form/people/boscovich",
+      "type": "person",
+      "title": "Boscovich",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/boscovich.html",
+      "description": "Roger Joseph Boscovich (Ruđer Bošković) (1711 – 1787) — Ragusan Jesuit Mathematician, Physicist & Astronomer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Boscovich",
+      "facets": {
+        "lifespan": "Ruđer Bošković"
+      },
+      "labels": [
+        "person-boscovich"
+      ]
+    },
+    "growth_and_form/people/braun": {
+      "id": "growth_and_form/people/braun",
+      "docname": "growth_and_form/people/braun",
+      "type": "person",
+      "title": "Braun",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/braun.html",
+      "description": "Alexander Braun (1805 – 1877) — German Botanist & Co-Founder of Spiral Phyllotaxis",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Braun",
+      "facets": {
+        "death_year": "1877",
+        "death_year_sort": 1877,
+        "death_label": "1877",
+        "lifespan": "1805 – 1877"
+      },
+      "labels": [
+        "person-braun"
+      ]
+    },
+    "growth_and_form/people/bravais": {
+      "id": "growth_and_form/people/bravais",
+      "docname": "growth_and_form/people/bravais",
+      "type": "person",
+      "title": "Bravais",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/bravais.html",
+      "description": "Auguste Bravais (1811 – 1863) — French Physicist, Crystallographer & Botanist",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Bravais",
+      "facets": {
+        "death_year": "1863",
+        "death_year_sort": 1863,
+        "death_label": "1863",
+        "lifespan": "1811 – 1863"
+      },
+      "labels": [
+        "person-bravais"
+      ]
+    },
+    "growth_and_form/people/church": {
+      "id": "growth_and_form/people/church",
+      "docname": "growth_and_form/people/church",
+      "type": "person",
+      "title": "Church",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/church.html",
+      "description": "Arthur Harry Church (1865 – 1937) — British Botanist & Morphological Illustrator (Oxford)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Church",
+      "facets": {
+        "death_year": "1937",
+        "death_year_sort": 1937,
+        "death_label": "1937",
+        "lifespan": "1865 – 1937"
+      },
+      "labels": [
+        "person-church"
+      ]
+    },
+    "growth_and_form/people/culmann": {
+      "id": "growth_and_form/people/culmann",
+      "docname": "growth_and_form/people/culmann",
+      "type": "person",
+      "title": "Culmann",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/culmann.html",
+      "description": "Karl Culmann (1821 – 1881) — Swiss Structural Engineer & Pioneer of Graphic Statics",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Culmann",
+      "facets": {
+        "death_year": "1881",
+        "death_year_sort": 1881,
+        "death_label": "1881",
+        "lifespan": "1821 – 1881"
+      },
+      "labels": [
+        "person-culmann"
+      ]
+    },
+    "growth_and_form/people/descartes": {
+      "id": "growth_and_form/people/descartes",
+      "docname": "growth_and_form/people/descartes",
+      "type": "person",
+      "title": "Descartes",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/descartes.html",
+      "description": "René Descartes (1596 – 1650) — French Philosopher & Creator of Analytic Geometry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Descartes",
+      "facets": {
+        "death_year": "1650",
+        "death_year_sort": 1650,
+        "death_label": "1650",
+        "lifespan": "1596 – 1650"
+      },
+      "labels": [
+        "person-descartes"
+      ]
+    },
+    "growth_and_form/people/durer": {
+      "id": "growth_and_form/people/durer",
+      "docname": "growth_and_form/people/durer",
+      "type": "person",
+      "title": "Durer",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/durer.html",
+      "description": "Albrecht Dürer (1471 – 1528) — German Renaissance Artist, Engraver & Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Durer",
+      "facets": {
+        "death_year": "1528",
+        "death_year_sort": 1528,
+        "death_label": "1528",
+        "lifespan": "1471 – 1528",
+        "site_url": "https://geometor.github.io/durer/",
+        "github_url": "https://github.com/geometor/durer"
+      },
+      "labels": [
+        "person-durer"
+      ]
+    },
+    "growth_and_form/people/euclid": {
+      "id": "growth_and_form/people/euclid",
+      "docname": "growth_and_form/people/euclid",
+      "type": "person",
+      "title": "Euclid",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/euclid.html",
+      "description": "Euclid of Alexandria (fl. c. 300 BC) — Ancient Greek Geometer (Author of the Elements)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Euclid",
+      "facets": {
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "300 BC",
+        "lifespan": "fl. c. 300 BC",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "growth_and_form/people/fidler": {
+      "id": "growth_and_form/people/fidler",
+      "docname": "growth_and_form/people/fidler",
+      "type": "person",
+      "title": "Fidler",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/fidler.html",
+      "description": "Thomas Claxton Fidler (1841 – 1917) — British Civil Engineer & Colleague of Thompson at Dundee",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Fidler",
+      "facets": {
+        "death_year": "1917",
+        "death_year_sort": 1917,
+        "death_label": "1917",
+        "lifespan": "1841 – 1917"
+      },
+      "labels": [
+        "person-fidler"
+      ]
+    },
+    "growth_and_form/people/galileo": {
+      "id": "growth_and_form/people/galileo",
+      "docname": "growth_and_form/people/galileo",
+      "type": "person",
+      "title": "Galileo",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/galileo.html",
+      "description": "Galileo Galilei (1564 – 1642) — Italian Physicist, Astronomer & Founder of Scaling Mechanics",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Galileo",
+      "facets": {
+        "death_year": "1642",
+        "death_year_sort": 1642,
+        "death_label": "1642",
+        "lifespan": "1564 – 1642"
+      },
+      "labels": [
+        "person-galileo"
+      ]
+    },
+    "growth_and_form/people/goethe": {
+      "id": "growth_and_form/people/goethe",
+      "docname": "growth_and_form/people/goethe",
+      "type": "person",
+      "title": "Goethe",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/goethe.html",
+      "description": "Johann Wolfgang von Goethe (1749 – 1832) — German Poet, Naturalist & Coiner of ‘Morphologie’",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Goethe",
+      "facets": {
+        "death_year": "1832",
+        "death_year_sort": 1832,
+        "death_label": "1832",
+        "lifespan": "1749 – 1832"
+      },
+      "labels": [
+        "person-goethe"
+      ]
+    },
+    "growth_and_form/people/haeckel": {
+      "id": "growth_and_form/people/haeckel",
+      "docname": "growth_and_form/people/haeckel",
+      "type": "person",
+      "title": "Haeckel",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/haeckel.html",
+      "description": "Ernst Haeckel (1834 – 1919) — German Zoologist & Author of the Challenger Radiolaria Report",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Haeckel",
+      "facets": {
+        "death_year": "1919",
+        "death_year_sort": 1919,
+        "death_label": "1919",
+        "lifespan": "1834 – 1919"
+      },
+      "labels": [
+        "person-haeckel"
+      ]
+    },
+    "growth_and_form/people/hales": {
+      "id": "growth_and_form/people/hales",
+      "docname": "growth_and_form/people/hales",
+      "type": "person",
+      "title": "Hales",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/hales.html",
+      "description": "Stephen Hales (1677 – 1761) — English Physiologist, Clergyman & Pioneer of Quantitative Biology",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Hales",
+      "facets": {
+        "death_year": "1761",
+        "death_year_sort": 1761,
+        "death_label": "1761",
+        "lifespan": "1677 – 1761"
+      },
+      "labels": [
+        "person-hales"
+      ]
+    },
+    "growth_and_form/people/hambidge": {
+      "id": "growth_and_form/people/hambidge",
+      "docname": "growth_and_form/people/hambidge",
+      "type": "person",
+      "title": "Hambidge",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/hambidge.html",
+      "description": "Jay Hambidge (1867 – 1924) — Canadian-American Artist, Scholar of Greek Design & Theorist of Dynamic Symmetry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Hambidge",
+      "facets": {
+        "death_year": "1924",
+        "death_year_sort": 1924,
+        "death_label": "1924",
+        "lifespan": "1867 – 1924",
+        "site_url": "https://geometor.github.io/hambidge/",
+        "github_url": "https://github.com/geometor/hambidge"
+      },
+      "labels": [
+        "person-hambidge"
+      ]
+    },
+    "growth_and_form/people/hero": {
+      "id": "growth_and_form/people/hero",
+      "docname": "growth_and_form/people/hero",
+      "type": "person",
+      "title": "Hero",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/hero.html",
+      "description": "Hero of Alexandria (fl. c. AD 60) — Greco-Roman Mathematician & Engineer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Hero",
+      "facets": {
+        "lifespan": "fl. c. AD 60",
+        "site_url": "https://geometor.github.io/heron/",
+        "github_url": "https://github.com/geometor/heron"
+      },
+      "labels": [
+        "person-hero"
+      ]
+    },
+    "growth_and_form/people/hofmeister": {
+      "id": "growth_and_form/people/hofmeister",
+      "docname": "growth_and_form/people/hofmeister",
+      "type": "person",
+      "title": "Hofmeister",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/hofmeister.html",
+      "description": "Wilhelm Hofmeister (1824 – 1877) — German Botanist",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Hofmeister",
+      "facets": {
+        "death_year": "1877",
+        "death_year_sort": 1877,
+        "death_label": "1877",
+        "lifespan": "1824 – 1877"
+      },
+      "labels": [
+        "person-hofmeister"
+      ]
+    },
+    "growth_and_form/people/index": {
+      "id": "growth_and_form/people/index",
+      "docname": "growth_and_form/people/index",
+      "type": "section",
+      "title": "People",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "growth_and_form/people/kant": {
+      "id": "growth_and_form/people/kant",
+      "docname": "growth_and_form/people/kant",
+      "type": "person",
+      "title": "Kant",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/kant.html",
+      "description": "Immanuel Kant (1724 – 1804) — German Philosopher",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Kant",
+      "facets": {
+        "death_year": "1804",
+        "death_year_sort": 1804,
+        "death_label": "1804",
+        "lifespan": "1724 – 1804"
+      },
+      "labels": [
+        "person-kant"
+      ]
+    },
+    "growth_and_form/people/kelvin": {
+      "id": "growth_and_form/people/kelvin",
+      "docname": "growth_and_form/people/kelvin",
+      "type": "person",
+      "title": "Kelvin",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/kelvin.html",
+      "description": "William Thomson, Baron Kelvin (1824 – 1907) — British Mathematical Physicist",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Kelvin",
+      "facets": {
+        "death_year": "1907",
+        "death_year_sort": 1907,
+        "death_label": "1907",
+        "lifespan": "1824 – 1907"
+      },
+      "labels": [
+        "person-kelvin"
+      ]
+    },
+    "growth_and_form/people/kepler": {
+      "id": "growth_and_form/people/kepler",
+      "docname": "growth_and_form/people/kepler",
+      "type": "person",
+      "title": "Kepler",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/kepler.html",
+      "description": "Johannes Kepler (1571 – 1630) — German Astronomer & Geometer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Kepler",
+      "facets": {
+        "death_year": "1630",
+        "death_year_sort": 1630,
+        "death_label": "1630",
+        "lifespan": "1571 – 1630",
+        "site_url": "https://geometor.github.io/kepler/",
+        "github_url": "https://github.com/geometor/kepler"
+      },
+      "labels": [
+        "person-kepler"
+      ]
+    },
+    "growth_and_form/people/koenig": {
+      "id": "growth_and_form/people/koenig",
+      "docname": "growth_and_form/people/koenig",
+      "type": "person",
+      "title": "Koenig",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/koenig.html",
+      "description": "Johann Samuel König (1712 – 1757) — German-Swiss Mathematician & Student of Johann Bernoulli",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Koenig",
+      "facets": {
+        "death_year": "1757",
+        "death_year_sort": 1757,
+        "death_label": "1757",
+        "lifespan": "1712 – 1757"
+      },
+      "labels": [
+        "person-koenig"
+      ]
+    },
+    "growth_and_form/people/leonardo": {
+      "id": "growth_and_form/people/leonardo",
+      "docname": "growth_and_form/people/leonardo",
+      "type": "person",
+      "title": "Leonardo",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/leonardo.html",
+      "description": "Leonardo da Vinci (1452 – 1519) — Italian Renaissance Polymath, Anatomist & Illustrator of De Divina Proportione",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Leonardo",
+      "facets": {
+        "death_year": "1519",
+        "death_year_sort": 1519,
+        "death_label": "1519",
+        "lifespan": "1452 – 1519"
+      },
+      "labels": [
+        "person-leonardo"
+      ]
+    },
+    "growth_and_form/people/maclaurin": {
+      "id": "growth_and_form/people/maclaurin",
+      "docname": "growth_and_form/people/maclaurin",
+      "type": "person",
+      "title": "Maclaurin",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/maclaurin.html",
+      "description": "Colin Maclaurin (1698 – 1746) — Scottish Mathematician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Maclaurin",
+      "facets": {
+        "death_year": "1746",
+        "death_year_sort": 1746,
+        "death_label": "1746",
+        "lifespan": "1698 – 1746"
+      },
+      "labels": [
+        "person-maclaurin"
+      ]
+    },
+    "growth_and_form/people/maraldi": {
+      "id": "growth_and_form/people/maraldi",
+      "docname": "growth_and_form/people/maraldi",
+      "type": "person",
+      "title": "Maraldi",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/maraldi.html",
+      "description": "Giacomo Filippo Maraldi (1665 – 1729) — Franco-Italian Astronomer at the Paris Observatory",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Maraldi",
+      "facets": {
+        "death_year": "1729",
+        "death_year_sort": 1729,
+        "death_label": "1729",
+        "lifespan": "1665 – 1729"
+      },
+      "labels": [
+        "person-maraldi"
+      ]
+    },
+    "growth_and_form/people/meyer": {
+      "id": "growth_and_form/people/meyer",
+      "docname": "growth_and_form/people/meyer",
+      "type": "person",
+      "title": "Meyer",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/meyer.html",
+      "description": "Georg Hermann von Meyer (1815 – 1892) — German Anatomist at the University of Zürich",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Meyer",
+      "facets": {
+        "death_year": "1892",
+        "death_year_sort": 1892,
+        "death_label": "1892",
+        "lifespan": "1815 – 1892"
+      },
+      "labels": [
+        "person-meyer"
+      ]
+    },
+    "growth_and_form/people/moseley": {
+      "id": "growth_and_form/people/moseley",
+      "docname": "growth_and_form/people/moseley",
+      "type": "person",
+      "title": "Moseley",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/moseley.html",
+      "description": "Henry Moseley (1801 – 1872) — English Mathematician, Clergyman & Naval Engineer",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Moseley",
+      "facets": {
+        "death_year": "1872",
+        "death_year_sort": 1872,
+        "death_label": "1872",
+        "lifespan": "1801 – 1872"
+      },
+      "labels": [
+        "person-moseley"
+      ]
+    },
+    "growth_and_form/people/newton": {
+      "id": "growth_and_form/people/newton",
+      "docname": "growth_and_form/people/newton",
+      "type": "person",
+      "title": "Newton",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/newton.html",
+      "description": "Sir Isaac Newton (1642 – 1727) — English Mathematician & Natural Philosopher",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Newton",
+      "facets": {
+        "death_year": "1727",
+        "death_year_sort": 1727,
+        "death_label": "1727",
+        "lifespan": "1642 – 1727"
+      },
+      "labels": [
+        "person-newton"
+      ]
+    },
+    "growth_and_form/people/pacioli": {
+      "id": "growth_and_form/people/pacioli",
+      "docname": "growth_and_form/people/pacioli",
+      "type": "person",
+      "title": "Pacioli",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/pacioli.html",
+      "description": "Fra Luca Pacioli (c. 1447 – 1517) — Italian Franciscan Mathematician (Author of De Divina Proportione)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Pacioli",
+      "facets": {
+        "death_year": "1517",
+        "death_year_sort": 1517,
+        "death_label": "1517",
+        "lifespan": "c. 1447 – 1517",
+        "site_url": "https://geometor.github.io/pacioli/",
+        "github_url": "https://github.com/geometor/pacioli"
+      },
+      "labels": [
+        "person-pacioli"
+      ]
+    },
+    "growth_and_form/people/pappus": {
+      "id": "growth_and_form/people/pappus",
+      "docname": "growth_and_form/people/pappus",
+      "type": "person",
+      "title": "Pappus",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/pappus.html",
+      "description": "Pappus of Alexandria (fl. c. AD 320) — Late Antique Alexandrian Geometer (Author of the Synagoge)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Pappus",
+      "facets": {
+        "death_year": "320",
+        "death_year_sort": 320,
+        "death_label": "320",
+        "lifespan": "fl. c. AD 320",
+        "site_url": "https://geometor.github.io/pappus/",
+        "github_url": "https://github.com/geometor/pappus"
+      },
+      "labels": [
+        "person-pappus"
+      ]
+    },
+    "growth_and_form/people/plateau": {
+      "id": "growth_and_form/people/plateau",
+      "docname": "growth_and_form/people/plateau",
+      "type": "person",
+      "title": "Plateau",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/plateau.html",
+      "description": "Joseph Antoine Ferdinand Plateau (1801 – 1883) — Belgian Experimental Physicist",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Plateau",
+      "facets": {
+        "death_year": "1883",
+        "death_year_sort": 1883,
+        "death_label": "1883",
+        "lifespan": "1801 – 1883"
+      },
+      "labels": [
+        "person-plateau"
+      ]
+    },
+    "growth_and_form/people/reaumur": {
+      "id": "growth_and_form/people/reaumur",
+      "docname": "growth_and_form/people/reaumur",
+      "type": "person",
+      "title": "Reaumur",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/reaumur.html",
+      "description": "René-Antoine Ferchault de Réaumur (1683 – 1757) — French Entomologist, Physicist & Academician",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Reaumur",
+      "facets": {
+        "death_year": "1757",
+        "death_year_sort": 1757,
+        "death_label": "1757",
+        "lifespan": "1683 – 1757"
+      },
+      "labels": [
+        "person-reaumur"
+      ]
+    },
+    "growth_and_form/people/schimper": {
+      "id": "growth_and_form/people/schimper",
+      "docname": "growth_and_form/people/schimper",
+      "type": "person",
+      "title": "Schimper",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/schimper.html",
+      "description": "Karl Friedrich Schimper (1803 – 1867) — German Botanist & Naturalist",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Schimper",
+      "facets": {
+        "death_year": "1867",
+        "death_year_sort": 1867,
+        "death_label": "1867",
+        "lifespan": "1803 – 1867"
+      },
+      "labels": [
+        "person-schimper"
+      ]
+    },
+    "growth_and_form/people/tait": {
+      "id": "growth_and_form/people/tait",
+      "docname": "growth_and_form/people/tait",
+      "type": "person",
+      "title": "Tait",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/tait.html",
+      "description": "Peter Guthrie Tait (1831 – 1901) — Scottish Mathematical Physicist (University of Edinburgh)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Tait",
+      "facets": {
+        "death_year": "1901",
+        "death_year_sort": 1901,
+        "death_label": "1901",
+        "lifespan": "1831 – 1901"
+      },
+      "labels": [
+        "person-tait"
+      ]
+    },
+    "growth_and_form/people/thompson": {
+      "id": "growth_and_form/people/thompson",
+      "docname": "growth_and_form/people/thompson",
+      "type": "person",
+      "title": "Thompson",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/thompson.html",
+      "description": "Sir D’Arcy Wentworth Thompson (1860 – 1948) — Scottish Biologist, Mathematician & Classical Scholar",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Thompson",
+      "facets": {
+        "death_year": "1948",
+        "death_year_sort": 1948,
+        "death_label": "1948",
+        "lifespan": "1860 – 1948",
+        "site_url": "https://geometor.github.io/thompson/",
+        "github_url": "https://github.com/geometor/thompson"
+      },
+      "labels": [
+        "person-thompson"
+      ]
+    },
+    "growth_and_form/people/turing": {
+      "id": "growth_and_form/people/turing",
+      "docname": "growth_and_form/people/turing",
+      "type": "person",
+      "title": "Turing",
+      "url": "https://geometor.github.io/thompson/growth_and_form/people/turing.html",
+      "description": "Alan Mathison Turing (1912 – 1954) — British Mathematician, Logician & Theoretical Biologist",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Turing",
+      "facets": {
+        "death_year": "1954",
+        "death_year_sort": 1954,
+        "death_label": "1954",
+        "lifespan": "1912 – 1954"
+      },
+      "labels": [
+        "person-turing"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Sir D’Arcy Wentworth Thompson",
+      "url": "https://geometor.github.io/thompson/",
+      "description": "Sir D’Arcy Wentworth Thompson (1860–1948) saw living organisms as diagrams of physical forces—shaped by surface tension, scaling laws, honeycombs of minimal area, equiangular spirals, and continuous coordinate deformations. His 1917…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Sir D'Arcy Wentworth Thompson Medallion"
+    },
+    "log/26.316-130000": {
+      "id": "log/26.316-130000",
+      "docname": "log/26.316-130000",
+      "type": "log",
+      "title": "Initial Digital Scriptorium Book Codex: On Growth and Form (1917) & Dynamic Symmetry (1920)",
+      "url": "https://geometor.github.io/thompson/log/26.316-130000.html",
+      "description": "Established geometor.thompson as a 3-track synchronized Book Codex uniting D’Arcy Wentworth Thompson’s On Growth and Form (Cambridge University Press, First Edition, 1917, xv + 793 pp., 17 chapters) with Jay Hambidge’s The Elements of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Initial Digital Scriptorium Book Codex: On Growth and Form (1917) & Dynamic Symmetry (1920)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.316-130000",
+        "tags": [
+          "thompson",
+          "hambidge",
+          "gnomon",
+          "phyllotaxis",
+          "spiral",
+          "transformations"
+        ],
+        "categories": [
+          "scriptorium",
+          "codex",
+          "morphology"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/thompson/log/",
+      "description": "Chronological curation, transcription, and verification log for geometor.thompson.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/geometor/thompson/cli/index": {
+      "id": "modules/api/geometor/thompson/cli/index",
+      "docname": "modules/api/geometor/thompson/cli/index",
+      "type": "article",
+      "title": "geometor.thompson.cli",
+      "url": "https://geometor.github.io/thompson/modules/api/geometor/thompson/cli/",
+      "description": "Command-line interface for geometor-thompson.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "geometor.thompson.cli"
+    },
+    "modules/api/geometor/thompson/compile_codex/index": {
+      "id": "modules/api/geometor/thompson/compile_codex/index",
+      "docname": "modules/api/geometor/thompson/compile_codex/index",
+      "type": "article",
+      "title": "geometor.thompson.compile_codex",
+      "url": "https://geometor.github.io/thompson/modules/api/geometor/thompson/compile_codex/",
+      "description": "Compile the 3-track synchronized Book Codex (docsrc/growth_and_form/) for geometor-thompson.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "geometor.thompson.compile_codex"
+    },
+    "modules/api/geometor/thompson/concordance/index": {
+      "id": "modules/api/geometor/thompson/concordance/index",
+      "docname": "modules/api/geometor/thompson/concordance/index",
+      "type": "article",
+      "title": "geometor.thompson.concordance",
+      "url": "https://geometor.github.io/thompson/modules/api/geometor/thompson/concordance/",
+      "description": "Structured loader, query engine, and SHA-256 validator for the Thompson–Hambidge Codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "geometor.thompson.concordance"
+    },
+    "modules/api/geometor/thompson/parser_1917/index": {
+      "id": "modules/api/geometor/thompson/parser_1917/index",
+      "docname": "modules/api/geometor/thompson/parser_1917/index",
+      "type": "article",
+      "title": "geometor.thompson.parser_1917",
+      "url": "https://geometor.github.io/thompson/modules/api/geometor/thompson/parser_1917/",
+      "description": "Deterministic parser for the 1917 Cambridge First Edition of On Growth and Form.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "geometor.thompson.parser_1917"
+    },
+    "modules/api/geometor/thompson/units_data/index": {
+      "id": "modules/api/geometor/thompson/units_data/index",
+      "docname": "modules/api/geometor/thompson/units_data/index",
+      "type": "article",
+      "title": "geometor.thompson.units_data",
+      "url": "https://geometor.github.io/thompson/modules/api/geometor/thompson/units_data/",
+      "description": "Structured chapter specifications and scholarly apparatus for On Growth and Form (1917).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "geometor.thompson.units_data"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/thompson/modules/",
+      "description": "GEOMETOR Digital Scriptorium edition of D’Arcy Wentworth Thompson’s On Growth and Form (1917).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/thompson/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/thompson-1917-pg55264": {
+      "id": "sources/thompson-1917-pg55264",
+      "docname": "sources/thompson-1917-pg55264",
+      "type": "source_record",
+      "title": "On Growth and Form (1st ed., 1917)",
+      "url": "https://geometor.github.io/thompson/sources/thompson-1917-pg55264.html",
+      "description": "1917 Cambridge 1st edition text via Project Gutenberg #55264.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On Growth and Form (1st ed., 1917)",
+      "facets": {
+        "author": "D’Arcy Wentworth Thompson",
+        "year": "1917",
+        "year_sort": 1917,
+        "year_display": "1917",
+        "era": "Project Gutenberg",
+        "site_url": "https://www.gutenberg.org/ebooks/55264",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "source-thompson-1917-pg55264"
+      ]
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/thompson/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "about": "about/index",
+    "about-index": "about/index",
+    "about-thompson": "about/index",
+    "bibliography": "growth_and_form/bibliography",
+    "cite-aquinas-depot": "growth_and_form/bibliography",
+    "cite-archimedes-spirals": "growth_and_form/bibliography",
+    "cite-aristotle-cat": "growth_and_form/bibliography",
+    "cite-aristotle-hist-anim": "growth_and_form/bibliography",
+    "cite-bernoulli-1692": "growth_and_form/bibliography",
+    "cite-boscovich-1760": "growth_and_form/bibliography",
+    "cite-bravais-1837": "growth_and_form/bibliography",
+    "cite-church-1904": "growth_and_form/bibliography",
+    "cite-culmann-1866": "growth_and_form/bibliography",
+    "cite-durer-1528": "growth_and_form/bibliography",
+    "cite-euclid-elements": "growth_and_form/bibliography",
+    "cite-fidler-1887": "growth_and_form/bibliography",
+    "cite-galileo-1638": "growth_and_form/bibliography",
+    "cite-haeckel-1887": "growth_and_form/bibliography",
+    "cite-hambidge-1920-diagonal": "growth_and_form/bibliography",
+    "cite-hambidge-1920-vase": "growth_and_form/bibliography",
+    "cite-heath-1908": "growth_and_form/bibliography",
+    "cite-hero-def": "growth_and_form/bibliography",
+    "cite-hofmeister-1868": "growth_and_form/bibliography",
+    "cite-kelvin-1887": "growth_and_form/bibliography",
+    "cite-kepler-1611": "growth_and_form/bibliography",
+    "cite-maclaurin-1743": "growth_and_form/bibliography",
+    "cite-maraldi-1712": "growth_and_form/bibliography",
+    "cite-meyer-1867": "growth_and_form/bibliography",
+    "cite-moseley-1838": "growth_and_form/bibliography",
+    "cite-pacioli-1509": "growth_and_form/bibliography",
+    "cite-pappus-synagoge": "growth_and_form/bibliography",
+    "cite-plateau-1873": "growth_and_form/bibliography",
+    "cite-tait-1872": "growth_and_form/bibliography",
+    "cite-thompson-1911": "growth_and_form/bibliography",
+    "cite-thompson-1915": "growth_and_form/bibliography",
+    "cite-thompson-1917": "growth_and_form/bibliography",
+    "cite-turing-1952": "growth_and_form/bibliography",
+    "growth-and-form-ch_01": "growth_and_form/ch_01/index",
+    "growth-and-form-ch_01-en": "growth_and_form/ch_01/index",
+    "growth-and-form-ch-1": "growth_and_form/ch_01/index",
+    "growth-and-form-unit-1-magnitude-en": "growth_and_form/ch_01/index",
+    "thompson-1917-prefatory": "growth_and_form/ch_01/index",
+    "thompson-1917-epigraphs": "growth_and_form/ch_01/index",
+    "thompson-1917-ch-1": "growth_and_form/ch_01/index",
+    "growth-and-form-ch_01-notes": "growth_and_form/ch_01/notes",
+    "growth-and-form-unit-1-magnitude-notes": "growth_and_form/ch_01/notes",
+    "growth-and-form-ch_01-summary": "growth_and_form/ch_01/summary",
+    "growth-and-form-unit-1-magnitude-summary": "growth_and_form/ch_01/summary",
+    "growth-and-form-ch_02": "growth_and_form/ch_02/index",
+    "growth-and-form-ch_02-en": "growth_and_form/ch_02/index",
+    "growth-and-form-ch-2": "growth_and_form/ch_02/index",
+    "thompson-1917-ch-2": "growth_and_form/ch_02/index",
+    "growth-and-form-ch_02-notes": "growth_and_form/ch_02/notes",
+    "growth-and-form-ch_02-summary": "growth_and_form/ch_02/summary",
+    "growth-and-form-ch_03": "growth_and_form/ch_03/index",
+    "growth-and-form-ch_03-en": "growth_and_form/ch_03/index",
+    "growth-and-form-ch-3": "growth_and_form/ch_03/index",
+    "thompson-1917-ch-3": "growth_and_form/ch_03/index",
+    "growth-and-form-ch_03-notes": "growth_and_form/ch_03/notes",
+    "growth-and-form-ch_03-summary": "growth_and_form/ch_03/summary",
+    "growth-and-form-ch_04": "growth_and_form/ch_04/index",
+    "growth-and-form-ch_04-en": "growth_and_form/ch_04/index",
+    "growth-and-form-ch-4": "growth_and_form/ch_04/index",
+    "thompson-1917-ch-4": "growth_and_form/ch_04/index",
+    "growth-and-form-ch_04-notes": "growth_and_form/ch_04/notes",
+    "growth-and-form-ch_04-summary": "growth_and_form/ch_04/summary",
+    "growth-and-form-ch_05": "growth_and_form/ch_05/index",
+    "growth-and-form-ch_05-en": "growth_and_form/ch_05/index",
+    "growth-and-form-ch-5": "growth_and_form/ch_05/index",
+    "growth-and-form-unit-2-cells-tissues-en": "growth_and_form/ch_05/index",
+    "thompson-1917-ch-5": "growth_and_form/ch_05/index",
+    "growth-and-form-ch_05-notes": "growth_and_form/ch_05/notes",
+    "growth-and-form-unit-2-cells-tissues-notes": "growth_and_form/ch_05/notes",
+    "growth-and-form-ch_05-summary": "growth_and_form/ch_05/summary",
+    "growth-and-form-unit-2-cells-tissues-summary": "growth_and_form/ch_05/summary",
+    "growth-and-form-ch_06": "growth_and_form/ch_06/index",
+    "growth-and-form-ch_06-en": "growth_and_form/ch_06/index",
+    "growth-and-form-ch-6": "growth_and_form/ch_06/index",
+    "thompson-1917-ch-6": "growth_and_form/ch_06/index",
+    "growth-and-form-ch_06-notes": "growth_and_form/ch_06/notes",
+    "growth-and-form-ch_06-summary": "growth_and_form/ch_06/summary",
+    "growth-and-form-ch_07": "growth_and_form/ch_07/index",
+    "growth-and-form-ch_07-en": "growth_and_form/ch_07/index",
+    "growth-and-form-ch-7": "growth_and_form/ch_07/index",
+    "thompson-1917-ch-7": "growth_and_form/ch_07/index",
+    "growth-and-form-ch_07-notes": "growth_and_form/ch_07/notes",
+    "growth-and-form-ch_07-summary": "growth_and_form/ch_07/summary",
+    "growth-and-form-ch_08": "growth_and_form/ch_08/index",
+    "growth-and-form-ch_08-en": "growth_and_form/ch_08/index",
+    "growth-and-form-ch-8": "growth_and_form/ch_08/index",
+    "thompson-1917-ch-8": "growth_and_form/ch_08/index",
+    "growth-and-form-ch_08-notes": "growth_and_form/ch_08/notes",
+    "growth-and-form-ch_08-summary": "growth_and_form/ch_08/summary",
+    "growth-and-form-ch_09": "growth_and_form/ch_09/index",
+    "growth-and-form-ch_09-en": "growth_and_form/ch_09/index",
+    "growth-and-form-ch-9": "growth_and_form/ch_09/index",
+    "thompson-1917-ch-9": "growth_and_form/ch_09/index",
+    "growth-and-form-ch_09-notes": "growth_and_form/ch_09/notes",
+    "growth-and-form-ch_09-summary": "growth_and_form/ch_09/summary",
+    "growth-and-form-ch_10": "growth_and_form/ch_10/index",
+    "growth-and-form-ch_10-en": "growth_and_form/ch_10/index",
+    "growth-and-form-ch-10": "growth_and_form/ch_10/index",
+    "thompson-1917-ch-10": "growth_and_form/ch_10/index",
+    "growth-and-form-ch_10-notes": "growth_and_form/ch_10/notes",
+    "growth-and-form-ch_10-summary": "growth_and_form/ch_10/summary",
+    "growth-and-form-ch_11": "growth_and_form/ch_11/index",
+    "growth-and-form-ch_11-en": "growth_and_form/ch_11/index",
+    "growth-and-form-ch-11": "growth_and_form/ch_11/index",
+    "growth-and-form-unit-3-equiangular-spiral-en": "growth_and_form/ch_11/index",
+    "thompson-1917-ch-11": "growth_and_form/ch_11/index",
+    "growth-and-form-ch_11-notes": "growth_and_form/ch_11/notes",
+    "growth-and-form-unit-3-equiangular-spiral-notes": "growth_and_form/ch_11/notes",
+    "growth-and-form-ch_11-summary": "growth_and_form/ch_11/summary",
+    "growth-and-form-unit-3-equiangular-spiral-summary": "growth_and_form/ch_11/summary",
+    "growth-and-form-ch_12": "growth_and_form/ch_12/index",
+    "growth-and-form-ch_12-en": "growth_and_form/ch_12/index",
+    "growth-and-form-ch-12": "growth_and_form/ch_12/index",
+    "thompson-1917-ch-12": "growth_and_form/ch_12/index",
+    "growth-and-form-ch_12-notes": "growth_and_form/ch_12/notes",
+    "growth-and-form-ch_12-summary": "growth_and_form/ch_12/summary",
+    "growth-and-form-ch_13": "growth_and_form/ch_13/index",
+    "growth-and-form-ch_13-en": "growth_and_form/ch_13/index",
+    "growth-and-form-ch-13": "growth_and_form/ch_13/index",
+    "thompson-1917-ch-13": "growth_and_form/ch_13/index",
+    "growth-and-form-ch_13-notes": "growth_and_form/ch_13/notes",
+    "growth-and-form-ch_13-summary": "growth_and_form/ch_13/summary",
+    "growth-and-form-ch_14": "growth_and_form/ch_14/index",
+    "growth-and-form-ch_14-en": "growth_and_form/ch_14/index",
+    "growth-and-form-ch-14": "growth_and_form/ch_14/index",
+    "growth-and-form-unit-4-phyllotaxis-en": "growth_and_form/ch_14/index",
+    "thompson-1917-ch-14": "growth_and_form/ch_14/index",
+    "growth-and-form-ch_14-notes": "growth_and_form/ch_14/notes",
+    "growth-and-form-unit-4-phyllotaxis-notes": "growth_and_form/ch_14/notes",
+    "growth-and-form-ch_14-summary": "growth_and_form/ch_14/summary",
+    "growth-and-form-unit-4-phyllotaxis-summary": "growth_and_form/ch_14/summary",
+    "growth-and-form-ch_15": "growth_and_form/ch_15/index",
+    "growth-and-form-ch_15-en": "growth_and_form/ch_15/index",
+    "growth-and-form-ch-15": "growth_and_form/ch_15/index",
+    "growth-and-form-unit-5-efficiency-en": "growth_and_form/ch_15/index",
+    "thompson-1917-ch-15": "growth_and_form/ch_15/index",
+    "growth-and-form-ch_15-notes": "growth_and_form/ch_15/notes",
+    "growth-and-form-unit-5-efficiency-notes": "growth_and_form/ch_15/notes",
+    "growth-and-form-ch_15-summary": "growth_and_form/ch_15/summary",
+    "growth-and-form-unit-5-efficiency-summary": "growth_and_form/ch_15/summary",
+    "growth-and-form-ch_16": "growth_and_form/ch_16/index",
+    "growth-and-form-ch_16-en": "growth_and_form/ch_16/index",
+    "growth-and-form-ch-16": "growth_and_form/ch_16/index",
+    "thompson-1917-ch-16": "growth_and_form/ch_16/index",
+    "growth-and-form-ch_16-notes": "growth_and_form/ch_16/notes",
+    "growth-and-form-ch_16-summary": "growth_and_form/ch_16/summary",
+    "growth-and-form-ch_17": "growth_and_form/ch_17/index",
+    "growth-and-form-ch_17-en": "growth_and_form/ch_17/index",
+    "growth-and-form-ch-17": "growth_and_form/ch_17/index",
+    "growth-and-form-unit-6-transformations-en": "growth_and_form/ch_17/index",
+    "thompson-1917-epilogue": "growth_and_form/ch_17/index",
+    "thompson-1917-ch-17": "growth_and_form/ch_17/index",
+    "growth-and-form-ch_17-notes": "growth_and_form/ch_17/notes",
+    "growth-and-form-unit-6-transformations-notes": "growth_and_form/ch_17/notes",
+    "growth-and-form-ch_17-summary": "growth_and_form/ch_17/summary",
+    "growth-and-form-unit-6-transformations-summary": "growth_and_form/ch_17/summary",
+    "concordance": "growth_and_form/concordance",
+    "concordance-epigraph-aquinas-newton": "growth_and_form/concordance",
+    "concordance-similitude-square-cube": "growth_and_form/concordance",
+    "concordance-growth-rate-curves": "growth_and_form/concordance",
+    "concordance-cell-internal-mitosis-field": "growth_and_form/concordance",
+    "concordance-delaunay-surfaces-cells": "growth_and_form/concordance",
+    "concordance-adsorption-gibbs-thomson": "growth_and_form/concordance",
+    "concordance-plateau-fermat-120": "growth_and_form/concordance",
+    "concordance-maraldi-honeycomb-kelvin": "growth_and_form/concordance",
+    "concordance-tissues-cleavage-sachs-errera": "growth_and_form/concordance",
+    "concordance-radiolaria-platonic-skeletons": "growth_and_form/concordance",
+    "concordance-geodetics-helical-vessels": "growth_and_form/concordance",
+    "concordance-equiangular-spiral-gnomon": "growth_and_form/concordance",
+    "concordance-foraminifera-spiral-shells": "growth_and_form/concordance",
+    "concordance-horns-teeth-tusks-torsion": "growth_and_form/concordance",
+    "concordance-phyllotaxis-fibonacci-tait": "growth_and_form/concordance",
+    "concordance-egg-shapes-peristalsis": "growth_and_form/concordance",
+    "concordance-eggs-femur-mechanical-efficiency": "growth_and_form/concordance",
+    "concordance-coordinate-transformations": "growth_and_form/concordance",
+    "glossary": "growth_and_form/glossary",
+    "term-affine-shear": "growth_and_form/glossary",
+    "term-catenoid": "growth_and_form/glossary",
+    "term-coaxial-transformation": "growth_and_form/glossary",
+    "term-commensurable-in-square": "growth_and_form/glossary",
+    "term-divergence-angle": "growth_and_form/glossary",
+    "term-dynamic-symmetry": "growth_and_form/glossary",
+    "term-equiangular-spiral": "growth_and_form/glossary",
+    "term-fermat-torricelli-point": "growth_and_form/glossary",
+    "term-genetic-spiral": "growth_and_form/glossary",
+    "term-gnomon": "growth_and_form/glossary",
+    "term-golden-triangle": "growth_and_form/glossary",
+    "term-maraldi-angle": "growth_and_form/glossary",
+    "term-mean-curvature": "growth_and_form/glossary",
+    "term-method-of-coordinates": "growth_and_form/glossary",
+    "term-nodoid": "growth_and_form/glossary",
+    "term-orthogonal-trajectories": "growth_and_form/glossary",
+    "term-parastichy": "growth_and_form/glossary",
+    "term-phyllotaxis": "growth_and_form/glossary",
+    "term-plateau-laws": "growth_and_form/glossary",
+    "term-quadrance": "growth_and_form/glossary",
+    "term-reciprocal-rectangle": "growth_and_form/glossary",
+    "term-rhombic-dodecahedron": "growth_and_form/glossary",
+    "term-root-rectangle": "growth_and_form/glossary",
+    "term-similitude": "growth_and_form/glossary",
+    "term-spicule": "growth_and_form/glossary",
+    "term-spread": "growth_and_form/glossary",
+    "term-square-cube-law": "growth_and_form/glossary",
+    "term-static-symmetry": "growth_and_form/glossary",
+    "term-surface-tension": "growth_and_form/glossary",
+    "term-tetrakaidecahedron": "growth_and_form/glossary",
+    "term-trabeculae": "growth_and_form/glossary",
+    "term-unduloid": "growth_and_form/glossary",
+    "term-whirling-square-rectangle": "growth_and_form/glossary",
+    "growth-and-form-index": "growth_and_form/index",
+    "person-aquinas": "growth_and_form/people/aquinas",
+    "person-archimedes": "growth_and_form/people/archimedes",
+    "person-aristotle": "growth_and_form/people/aristotle",
+    "person-bernoulli-jakob": "growth_and_form/people/bernoulli-jakob",
+    "person-boscovich": "growth_and_form/people/boscovich",
+    "person-braun": "growth_and_form/people/braun",
+    "person-bravais": "growth_and_form/people/bravais",
+    "person-church": "growth_and_form/people/church",
+    "person-culmann": "growth_and_form/people/culmann",
+    "person-descartes": "growth_and_form/people/descartes",
+    "person-durer": "growth_and_form/people/durer",
+    "person-euclid": "growth_and_form/people/euclid",
+    "person-fidler": "growth_and_form/people/fidler",
+    "person-galileo": "growth_and_form/people/galileo",
+    "person-goethe": "growth_and_form/people/goethe",
+    "person-haeckel": "growth_and_form/people/haeckel",
+    "person-hales": "growth_and_form/people/hales",
+    "person-hambidge": "growth_and_form/people/hambidge",
+    "person-hero": "growth_and_form/people/hero",
+    "person-hofmeister": "growth_and_form/people/hofmeister",
+    "persons": "growth_and_form/people/index",
+    "person-kant": "growth_and_form/people/kant",
+    "person-kelvin": "growth_and_form/people/kelvin",
+    "person-kepler": "growth_and_form/people/kepler",
+    "person-koenig": "growth_and_form/people/koenig",
+    "person-leonardo": "growth_and_form/people/leonardo",
+    "person-maclaurin": "growth_and_form/people/maclaurin",
+    "person-maraldi": "growth_and_form/people/maraldi",
+    "person-meyer": "growth_and_form/people/meyer",
+    "person-moseley": "growth_and_form/people/moseley",
+    "person-newton": "growth_and_form/people/newton",
+    "person-pacioli": "growth_and_form/people/pacioli",
+    "person-pappus": "growth_and_form/people/pappus",
+    "person-plateau": "growth_and_form/people/plateau",
+    "person-reaumur": "growth_and_form/people/reaumur",
+    "person-schimper": "growth_and_form/people/schimper",
+    "person-tait": "growth_and_form/people/tait",
+    "person-thompson": "growth_and_form/people/thompson",
+    "person-turing": "growth_and_form/people/turing",
+    "sources": "sources/index",
+    "source-thompson-1917-pg55264": "sources/thompson-1917-pg55264",
+    "usage": "usage/index"
+  }
+}
