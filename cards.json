@@ -829,19 +829,44 @@
         "cite-thompson-1917"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/thompson/concordance.html",
+      "url": "https://geometor.github.io/thompson/concordance/",
       "kicker": "GEOMETOR • thompson",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following thompson.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "thompson-concordance",
+        "thompson-concordance"
+      ]
+    },
+    "concordance/turing-1952": {
+      "id": "concordance/turing-1952",
+      "docname": "concordance/turing-1952",
+      "type": "reference",
+      "title": "Turing 1952",
+      "url": "https://geometor.github.io/thompson/concordance/turing-1952.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Alan Mathison Turing (1952) — The Chemical Basis of Morphogenesis Alan Mathison Turing — The Chemical Basis of Morphogenesis Philosophical Transactions of the Royal Society of London, Series B, Vol. 237, No.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Turing 1952",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "turing_1952"
+      },
+      "labels": [
         "cite-turing-1952"
       ]
     },
@@ -3093,6 +3118,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "thompson_1917_pg55264"
+      },
       "labels": [
         "source-thompson-1917-pg55264"
       ]
@@ -3150,8 +3178,8 @@
     "cite-thompson-1911": "bibliography/thompson-1911",
     "cite-thompson-1915": "bibliography/thompson-1915",
     "cite-thompson-1917": "bibliography/thompson-1917",
-    "thompson-concordance": "concordance",
-    "cite-turing-1952": "concordance",
+    "thompson-concordance": "concordance/index",
+    "cite-turing-1952": "concordance/turing-1952",
     "growth-and-form-ch_01": "growth_and_form/ch_01/index",
     "growth-and-form-ch_01-en": "growth_and_form/ch_01/index",
     "growth-and-form-ch-1": "growth_and_form/ch_01/index",
