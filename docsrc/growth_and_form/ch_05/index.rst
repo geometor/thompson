@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. V
 :order: 5
 :folio: pp. 201–276
+:folios: pp. 201–276
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_05:
@@ -516,9 +517,6 @@ If we look then, upon the spherical form of the cell as its true condition of sy
 ----
 
 But these cases which we have just dealt with, lead us to another consideration. In a semi-permeable membrane, through which water passes freely in and out, the conditions of a liquid surface are greatly modified; and, in the ideal or ultimate case, there is neither surface nor surface tension at all. And this would lead us somewhat to reconsider our position, and to enquire whether the true surface tension of a liquid film is actually responsible for *all* that we have ascribed to it, or whether certain of the phenomena which we have assigned to that cause may not in part be due to the contractility of definite and elastic membranes. But to investigate this question, in particular cases, is rather for the physiologist: and the morphologist may go on his way, paying little heed to what is no doubt a difficulty. In surface tension we have the production of a film with the properties of an elastic membrane, and with the special peculiarity that contraction continues with the same energy however far the process may have already gone; while the ordinary elastic membrane contracts to a certain extent, and contracts no more. But within wide limits the essential phenomena are the same in both cases. Our fundamental equations apply to both cases alike. And accordingly, so long as our purpose is *morphological*, so long as what we seek to explain is regularity and definiteness of form, it matters little if we should happen, here or there, to confuse surface tension with elasticity, the contractile forces manifested at a liquid surface with those which come into play at the complex internal surfaces of an elastic solid.
-
-.. folio:: p. 277
-   :page: 277
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

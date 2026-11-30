@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. XI
 :order: 11
 :folio: pp. 493–586
+:folios: pp. 493–586, p. 523, p. 540, p. 541, p. 544, p. 546, p. 559, p. 564
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_11:
@@ -354,9 +355,6 @@ In a number of such opercula, Moseley measured the breadths of the successive wh
               2·32             2·30             2·30             2·24
     1·28              ·85             1·38              ·94
 
-.. folio:: p. 523
-   :page: 523
-
 The ratio is approximately constant, and this spiral also is, therefore, a logarithmic spiral.
 
 But here comes in a very beautiful illustration of that property of the logarithmic spiral which causes its whole shape to remain unchanged, in spite of its apparently unsymmetrical, or unilateral, mode of growth. For the mouth of the tubular shell, into which the operculum has to fit, is growing or widening on all sides: while the operculum is increasing, not by additions made at the same time all round its margin, but by additions made only on one side of it at each successive stage. One edge of the operculum thus remains unaltered as it is advanced into each new position, and as it is placed in a newly formed section of the tube, similar to but greater than the last. Nevertheless, the two apposed structures, the chamber and its plug, at all times fit one another to perfection. The mechanical problem (by no means an easy one), is thus solved: “How to shape a tube of a variable section, so that a piston driven along it shall, by one side of its margin, coincide continually with its surface as it advances, provided only that the piston be made at the same time continually to revolve in its own plane.”
@@ -604,9 +602,6 @@ Very elaborate measurements of a number of Ammonites have been made by Naumann [
                                                ──────
                                           Mean 86° 15′
 
-.. folio:: p. 540
-   :page: 540
-
 *intuslabiatus*; these measurements Grabau gives for every 45° of arc, but I have only set forth one quarter of these measurements, that is to say, the breadths of successive whorls measured along one diameter on both sides of the pole. The ratio between *alternate* measurements is therefore the same ratio as Moseley adopted, namely the ratio of breadth between *contiguous whorls* along a radius vector. I have then added to these observed values the corresponding calculated values of the angle α, as obtained from our usual formula.
 
 There is considerable irregularity in the ratios derived from these measurements, but it will be seen that this irregularity only implies a variation of the angle of the spiral between about 85° and 87°; and the values fluctuate pretty regularly about the mean, which is 86° 15′. Considering the difficulty of measuring the whorls, especially towards the centre, and in particular the difficulty of determining with precise accuracy the position of the pole, it is clear that in such a case as this we are scarcely justified in asserting that the law of the logarithmic spiral is departed from.
@@ -635,9 +630,6 @@ In some cases, however, it is undoubtedly departed from. Here for instance is an
         19·35                 —                  —   —
                                                 ──────
                                            Mean 83° 22′
-
-.. folio:: p. 541
-   :page: 541
 
 increase as we pass from the centre of the coil outwards, and consequently for the values of the angle α to diminish. The case is precisely comparable to that of a cone with slightly curving sides: in which, that is to say, there is a slight acceleration of growth in a transverse as compared with the longitudinal direction.
 
@@ -710,9 +702,6 @@ The case in which λ\ *e*\ :sup:`2π cot α` = 1, or −log λ = 2π cot α log 
          70                            ·1016
          65                            ·0534
 
-.. folio:: p. 544
-   :page: 544
-
 We see, accordingly, that in plane spirals whose constant angle lies, say, between 65° and 70°, we can only obtain contact between consecutive whorls if the rate of growth of the inner border of the tube be a small fraction,—a tenth or a twentieth—of that of the outer border. In spirals whose constant angle is 80°, contact is attained when the respective rates of growth are, approximately, as 3 to 1; while in spirals of constant angle from about 85° to 89°, contact is attained when the rates of growth are in the ratio of from about 3/5 to 9/10.
 
 .. admonition:: 1917 Source Illustration
@@ -772,9 +761,6 @@ As regards the angle of retardation, β, in the formula
 and in the case
 
 | *r′* = *e*\ :sup:`(2π − β)cot α`, or −log λ = (2π − β)cot α,
-
-.. folio:: p. 546
-   :page: 546
 
 it is evident that when β = 2π, that will mean that λ = 1. In other words, the outer and inner borders of the tube are identical, and the tube is constituted by one continuous line.
 
@@ -980,9 +966,6 @@ For this formula I have worked out the following table. [p. 558]
      50·0     8   0    15  35    22  35    28  50    38  45    45  55    52   1    54  18    56  28    57  42    58   6
     100·0     6  50    13  20    19  30    25   5    34  20    41  15    47  35    49  45    52   3    53  20    53  46
 
-.. folio:: p. 559
-   :page: 559
-
 From this table, by interpolation, we may easily fill in the approximate values of α, as soon as we have determined the apical angle θ and measured the ratio *R*; as follows:
 
 | *R*        θ      α
@@ -1056,9 +1039,6 @@ Or, changing the origin to the vertex of the figure
 Then, transferring to polar coordinates, where *r* ⋅ cos θ = *x*, *r* ⋅ sin θ = *y*, we have
 
 | (\ *r* ⋅ cos\ :sup:`2` θ)/\ *a*\ :sup:`2` − (2 cos θ)/\ *a* + (\ *r* ⋅ sin θ)/\ *b*\ :sup:`2` = 0,
-
-.. folio:: p. 564
-   :page: 564
 
 | which is equivalent to
 
@@ -1254,9 +1234,6 @@ But there is a vast range of possibilities in regard to every one of these facto
 In nature, we find these forms presenting themselves with but little relation to the character of the creature by which they are produced. Spiral forms of certain particular kinds are common to Gastropods and to Cephalopods, and to diverse families of each; while outside the class of molluscs altogether, among the Foraminifera and among the worms (as in Spirorbis, Spirographis, and in the Dentalium-like shell of Ditrupa), we again meet with similar and corresponding forms.
 
 Again, we find the same forms, or forms which (save for external ornament) are mathematically identical, repeating themselves in all periods of the world’s geological history; and, irrespective of climate or local conditions, we see them mixed up, one with another, in the depths and on the shores of every sea. It is hard indeed (to my mind) to see where Natural Selection necessarily enters in, or to admit that it has had any share whatsoever in the production of these varied conformations. Unless indeed we use the term Natural Selection in a sense so wide as to deprive it of any purely biological significance; and so recognise as a sort of natural selection whatsoever nexus of causes suffices to differentiate between the likely and the unlikely, the scarce and the frequent, the easy and the hard: and leads accordingly, under the peculiar conditions, limitations and restraints which we call “ordinary circumstances,” one type of crystal, one form of cloud, one chemical compound, to be of frequent occurrence and another to be rare.
-
-.. folio:: p. 587
-   :page: 587
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

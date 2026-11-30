@@ -39,24 +39,10 @@ Table of Contents
 
 .. collection::
    :sort: order
-
-   ch_01/index
-   ch_02/index
-   ch_03/index
-   ch_04/index
-   ch_05/index
-   ch_06/index
-   ch_07/index
-   ch_08/index
-   ch_09/index
-   ch_10/index
-   ch_11/index
-   ch_12/index
-   ch_13/index
-   ch_14/index
-   ch_15/index
-   ch_16/index
-   ch_17/index
+   :docs: ch_01/index, ch_02/index, ch_03/index, ch_04/index, ch_05/index,
+      ch_06/index, ch_07/index, ch_08/index, ch_09/index, ch_10/index,
+      ch_11/index, ch_12/index, ch_13/index, ch_14/index, ch_15/index,
+      ch_16/index, ch_17/index
 
 ----
 
@@ -73,55 +59,39 @@ Scholarly Apparatus
    :hidden:
    :caption: On Growth and Form (1917)
 
-   ch_01/index
+   summary
    ch_01/summary
    ch_01/notes
-   ch_02/index
    ch_02/summary
    ch_02/notes
-   ch_03/index
    ch_03/summary
    ch_03/notes
-   ch_04/index
    ch_04/summary
    ch_04/notes
-   ch_05/index
    ch_05/summary
    ch_05/notes
-   ch_06/index
    ch_06/summary
    ch_06/notes
-   ch_07/index
    ch_07/summary
    ch_07/notes
-   ch_08/index
    ch_08/summary
    ch_08/notes
-   ch_09/index
    ch_09/summary
    ch_09/notes
-   ch_10/index
    ch_10/summary
    ch_10/notes
-   ch_11/index
    ch_11/summary
    ch_11/notes
-   ch_12/index
    ch_12/summary
    ch_12/notes
-   ch_13/index
    ch_13/summary
    ch_13/notes
-   ch_14/index
    ch_14/summary
    ch_14/notes
-   ch_15/index
    ch_15/summary
    ch_15/notes
-   ch_16/index
    ch_16/summary
    ch_16/notes
-   ch_17/index
    ch_17/summary
    ch_17/notes
 

@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. VII
 :order: 7
 :folio: pp. 293–345
+:folios: pp. 293–345
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_07:
@@ -467,9 +468,6 @@ Before we leave for the present the subject of the segmenting [p. 344] egg, we m
 The former problem is comparatively easy, as regards the tendency of a segmentation cavity to *enlarge*, when once it has been established. We may then assume that subdivision of the cells is due to the appearance of a new-formed septum within each cell, that this septum has a tendency to shrink under surface tension, and that these changes will be accompanied on the whole by a diminution of surface energy in the system. This being so, it may be shewn that the volume of the divided cells must be less than it was prior to division, or in other words that part of their contents must exude during the process of segmentation [#fn384]_. Accordingly, the case where the segmentation cavity enlarges and the embryo developes into a hollow blastosphere may, under the circumstances, be simply described as the case where that outflow or exudation from the cells of the blastoderm is directed on the whole inwards.
 
 The physical forces involved in the invagination of the cell-layer to form the gastrula have been repeatedly discussed [#fn385]_, but the true explanation seems as yet to be by no means clear. The case, however, is probably not a very difficult one, provided that we may assume a difference of osmotic pressure at the two poles of the blastosphere, that is to say between the cells which are being differentiated into outer and inner, into epiblast and hypoblast. It is plain that a blastosphere, or hollow vesicle bounded by a layer of vesicles, is under very different physical conditions from a single, simple vesicle or bubble. The blastosphere has no effective surface tension of its own, such as to exert pressure on [p. 345] its contents or bring the whole into a spherical form; nor will local variations of surface energy be directly capable of affecting the form of the system. But if the substance of our blastosphere be sufficiently viscous, then osmotic forces may set up currents which, reacting on the external fluid pressure, may easily cause modifications of shape; and the particular case of invagination itself will not be difficult to account for on this assumption of non-uniform exudation and imbibition.
-
-.. folio:: p. 346
-   :page: 346
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. IV
 :order: 4
 :folio: pp. 156–200
+:folios: pp. 156–200
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_04:
@@ -305,9 +306,6 @@ Whitman, Adam Sedgwick [#fn259]_, and others have lost no opportunity of warning
 Hofmeister and Sachs have taught us that in the plant the growth of the mass, the growth of the organ, is the primary fact, that “cell formation is a phenomenon very general in organic life, but still only of secondary significance.” “Comparative embryology” says Whitman, “reminds us at every turn that the organism dominates cell-formation, using for the same purpose one, several, or many cells, massing its material and directing its movements and shaping its organs, as if cells did not exist [#fn261]_.” So Rauber declared that, in the whole world of organisms, “das Ganze liefert die Theile, nicht die Theile das Ganze: letzteres setzt die Theile zusammen, nicht diese jenes [#fn262]_.” And on the botanical side De Bary has summed up the matter in an aphorism, “Die Pflanze bildet Zellen, nicht die Zelle bildet Pflanzen.”
 
 Discussed almost wholly from the concrete, or morphological point of view, the question has for the most part been made to turn on whether actual protoplasmic continuity can be demonstrated between one cell and another, whether the organism be an actual reticulum, or syncytium. But from the dynamical point of view the question is much simpler. We then deal not with material continuity, not with little bridges of connecting protoplasm, but with a continuity of forces, a comprehensive field of force, which runs through and through the entire organism and is by no means restricted in its passage to a protoplasmic continuum. And such a continuous field of force, somehow shaping the whole organism, independently of the number, magnitude and form of the individual cells, which enter, like a froth, into its fabric, seems to me certainly and obviously to exist. As Whitman says, “the fact that physiological unity is not broken by cell-boundaries is confirmed in so many ways that it must be accepted as one of the fundamental truths of biology [#fn263]_.”
-
-.. folio:: p. 201
-   :page: 201
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------
