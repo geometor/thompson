@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. VI
 :order: 6
 :folio: pp. 277–292
+:folios: pp. 277–292
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_06:
@@ -93,9 +94,6 @@ And now to return, for a moment, to the question of cell-form. When we assert th
 Such localised accumulations can as yet only be demonstrated in the case of a very few substances, and of a single one in particular; and these are substances whose presence does not produce, but whose concentration tends to follow, a weakening of surface tension. The physical cause of the localised inequalities of surface tension remains unknown. We may assume, if we please, that it is due to the prior accumulation, or local production, of chemical bodies which would have this direct effect; though we are by no means limited to this hypothesis.
 
 But in spite of some remaining difficulties and uncertainties, we have arrived at the conclusion, as regards unicellular organisms, that not only their general configuration but also *their departures from symmetry* may be correlated with the molecular forces manifested in their fluid or semi-fluid surfaces.
-
-.. folio:: p. 293
-   :page: 293
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

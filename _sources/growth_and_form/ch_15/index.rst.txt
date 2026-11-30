@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. XV
 :order: 15
 :folio: pp. 652–669
+:folios: pp. 652–669
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_15:
@@ -138,9 +139,6 @@ Now it is easy to shew that if, in Fig. 330, the route *ADP* and *AEP* (two cont
 But if *L* be the loss of energy per unit distance in the wide tube *AB*, and *L′* be the corresponding loss of energy in the narrow tube *DP*, etc., then *lL* = *l*\ :sub:`2` *L′*, because, as we have assumed, the loss of energy on the route *DP* is equal to that on the whole route *DEP*. Therefore *lL* = *lL′* cos *x*\ :sub:`2`, and cos *x*\ :sub:`2` = *L*\ /\ *L′*. That is to say, the most favourable angle of branching will be such that the cosine of the angle is equal to the ratio of the loss of energy which the blood undergoes, per unit of length, in the main vessel, as compared with that which it undergoes in the branch.
 
 While these statements are so far true, and while they undoubtedly cover a great number of observed facts, yet it is plain that, as in all such cases, we must regard them not as a complete explanation, but as *factors* in a complicated phenomenon: not forgetting that (as the most learned of all students of the heart and arteries, Dr Thomas Young, said in his Croonian lecture [#fn605]_) all such questions as these, and all matters connected with the muscular and elastic powers of the blood-vessels, “belong to the most refined departments of hydraulics.” Some other explanation must be sought in order to account for a phenomenon which particularly impressed John Hunter’s mind, namely the gradually altering angle at which the successive intercostal arteries are given off from the thoracic aorta: the special interest of this case arising from the regularity and symmetry of the series, for “there is not another set of arteries in the body whose origins are so much the same, whose offices are so much the same, whose distances from their origin to the place of use, and whose uses [? sizes] [#fn606]_ are so much the same.”
-
-.. folio:: p. 670
-   :page: 670
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

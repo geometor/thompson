@@ -2119,6 +2119,21 @@
         "person-turing"
       ]
     },
+    "growth_and_form/summary": {
+      "id": "growth_and_form/summary",
+      "docname": "growth_and_form/summary",
+      "type": "summary",
+      "title": "On Growth and Form — Book Summary",
+      "url": "https://geometor.github.io/thompson/growth_and_form/summary.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Sir D’Arcy Wentworth Thompson’s On Growth and Form (thompson:1917, Cambridge University Press, First Edition, xv + 793 pp., 17 chapters) advances a unified thesis of dynamical morphology: the spatial form of any living organism or part of…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On Growth and Form — Book Summary",
+      "labels": [
+        "growth-and-form-summary"
+      ]
+    },
     "index": {
       "id": "index",
       "docname": "index",
@@ -2158,6 +2173,34 @@
           "scriptorium",
           "codex",
           "morphology"
+        ]
+      }
+    },
+    "log/26.334-095000/index": {
+      "id": "log/26.334-095000/index",
+      "docname": "log/26.334-095000/index",
+      "type": "log",
+      "title": "Wave 2 Codex Purity, Frontmatter Folios & Book Summary (v0.1.5)",
+      "url": "https://geometor.github.io/thompson/log/26.334-095000/",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Brought geometor.thompson to full publish audit-book --strict compliance (issues=0 | advisories=0) and 100% clean primary-source folio provenance for the 1917 On Growth and Form Book Codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Wave 2 Codex Purity, Frontmatter Folios & Book Summary (v0.1.5)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.334-095000",
+        "tags": [
+          "thompson",
+          "wave2",
+          "folios",
+          "summary",
+          "book-audit"
+        ],
+        "categories": [
+          "scriptorium",
+          "codex",
+          "audit"
         ]
       }
     },
@@ -2555,6 +2598,7 @@
     "person-tait": "growth_and_form/people/tait",
     "person-thompson": "growth_and_form/people/thompson",
     "person-turing": "growth_and_form/people/turing",
+    "growth-and-form-summary": "growth_and_form/summary",
     "sources": "sources/index",
     "source-thompson-1917-pg55264": "sources/thompson-1917-pg55264",
     "usage": "usage/index"

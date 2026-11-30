@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. XII
 :order: 12
 :folio: pp. 587–611
+:folios: pp. 587–611, p. 598, p. 601
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_12:
@@ -109,9 +110,6 @@ The law of increase by which each chamber bears a constant ratio of magnitude to
 | *V*\ :sub:`2` = *q*\ (\ *V*\ :sub:`0` + *V*\ :sub:`1`) = *q*\ (\ *V*\ :sub:`0` + *q* *V*\ :sub:`0`)
 | = *q* *V*\ :sub:`0`\ (1 + *q*) and *V*\ :sub:`2`\ /\ *V*\ :sub:`1` = 1 + *q*.
 
-.. folio:: p. 598
-   :page: 598
-
 This ratio of 1/(1 + *q*) is easily shewn to be the constant ratio running through the whole series, from chamber to chamber; and if this ratio of volumes be constant, so also are the ratios of corresponding surfaces, and of corresponding linear dimensions, provided always that the successive increments, or successive chambers, are similar in form.
 
 We have still to discuss the similarity of form and the symmetry of position which characterise the successive chambers, and which, together with the law of continued proportionality of size, are the distinctive characters and the indispensable conditions of a series of “gnomons.”
@@ -129,9 +127,6 @@ According to Rhumbler, this “law of the constant angle” is the fundamental p
 .. admonition:: 1917 Source Illustration
 
    Fig. 315. *Cristellaria reniformis*, d’Orb.
-
-.. folio:: p. 601
-   :page: 601
 
 In the molecular growth of a crystal, although we must of necessity assume that each molecule settles down in a position of minimum potential energy, we find it very hard indeed to explain precisely, even in simple cases and after all the labours of modern crystallographers, why this or that position is actually a place of minimum potential. In the case of our little Foraminifer (just as in the case of the crystal), let us then be content to assert that each drop or bead of protoplasm takes up a position of minimum potential energy, in relation to all the circumstances of the case; and let us not attempt, in the present state of our knowledge, to define that position of minimum potential by reference to angle of contact or any other particular condition of equilibrium. In most cases the whole exposed surface, on some portion of which the drop must come to rest, is an extremely complicated one, and the forces involved constitute a system which, in its entirety, is more complicated still; but from the symmetry of the case and the continuity of the whole phenomenon, we are entitled to believe that the conditions are just the same, or very nearly the same, time after time, from one chamber to another: as the one chamber is conformed so will the next tend to be, and as the one is situated relatively to the system so will its successor tend to be situated in turn. The physical law of minimum potential (including also the law of minimal area) is all that we need in order to explain, *in general terms*, the continued similarity of one chamber to another; and the physiological law of growth, by which a continued proportionality of size tends to run through the series of successive chambers, impresses upon this series of similar increments the form of a logarithmic spiral.
 
@@ -186,9 +181,6 @@ The physicist explains in terms of the properties of matter, and classifies acco
 In the order of physical and mathematical complexity there is no question of the sequence of historic time. The forces that bring about the sphere, the cylinder or the ellipsoid are the same yesterday and to-morrow. A snow-crystal is the same to-day as when the first snows fell. The physical forces which mould the forms of Orbulina, of Astrorhiza, of Lagena or of Nodosaria to-day were still the same, and for aught we have reason to believe the physical conditions under which they worked were not appreciably different, in that yesterday which we call the Cretaceous epoch; or, for aught we know, throughout all that duration of time which is marked, but not measured, by the geological record.
 
 In a word, the minuteness of our organism brings its conformation as a whole within the range of the molecular forces; the laws of its growth and form appear to lie on simple lines; what Bergson calls [#fn559]_ the “ideal kinship” is plain and certain, but the “material affiliation” is problematic and obscure; and, in the end and upshot, it seems to me by no means certain that the biologist’s usual mode of reasoning is appropriate to the case, or that the concept of continuous historical evolution must necessarily, or may safely and legitimately, be employed.
-
-.. folio:: p. 612
-   :page: 612
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------
