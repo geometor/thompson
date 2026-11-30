@@ -9,6 +9,9 @@
 :author: Sir D'Arcy Wentworth Thompson
 :year: 1917
 :excerpt: Sir D'Arcy Wentworth Thompson's classic mathematical and physical analysis of biological morphology, scaling laws, surface tension, cellular foams, equiangular spirals, phyllotaxis, bone architecture, and coordinate transformations.
+:kicker: Cambridge University Press · 1917 · 17 Chapters · 3 Synchronized Tracks
+:description: The complete first edition (xv + 793 pp., 408 figures) examining magnitude and scaling, cellular tissues.
+:card_image: _static/figures/fig_nautilus_chambered_spiral.svg
 
 .. _growth-and-form-index:
 

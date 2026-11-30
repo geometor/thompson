@@ -17,25 +17,9 @@ Sir D'Arcy Wentworth Thompson
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_nautilus_chambered_spiral.svg
-         :alt: Chambered Nautilus logarithmic spiral and constant tangent angle diagram
-         :target: growth_and_form/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Cambridge University Press · 1917 · 17 Chapters · 3 Synchronized Tracks
-
-      **On Growth and Form** — The complete first edition (``xv + 793 pp.``, 408 figures) examining magnitude and scaling, cellular tissues and Plateau's soap films, honeycomb tessellations, logarithmic spirals, phyllotaxis, bone stress trajectories, and the Theory of Transformations.
-
-      .. container:: home-actions
-
-         * :doc:`Open On Growth and Form → <growth_and_form/index>`
-         * :doc:`Chapter XI: Equiangular Spiral → <growth_and_form/ch_11/index>`
-         * :doc:`Chapter XVII: Transformations → <growth_and_form/ch_17/index>`
+.. card:: growth_and_form/index
+   :layout: hero
+   :highlights: Chapter XI: Equiangular Spiral <growth_and_form/ch_11/index>, Chapter XVII: Transformations <growth_and_form/ch_17/index>
 
 Key Features
 ------------
