@@ -1,0 +1,19 @@
+:type: reference
+:author: Peter Guthrie Tait
+:year: 1872
+:citation_key: tait_1872
+:description: Peter Guthrie Tait — On Phyllotaxis Proceedings of the Royal Society of Edinburgh, Vol. 7, pp. 391–394, Royal Society of Edinburgh, 1872. Demonstrates geometrically how overlapping cylindrical parastichy…
+
+.. _cite-tait-1872:
+
+On Phyllotaxis
+==============
+
+**Peter Guthrie Tait** — *On Phyllotaxis*
+   Proceedings of the Royal Society of Edinburgh, Vol. 7, pp. 391–394, Royal Society of Edinburgh, 1872.
+
+   Demonstrates geometrically how overlapping cylindrical parastichy lattices generate Fibonacci recurrence numbers (Ch. XIV, pp. 643–645, Fig. 325).
+
+.. citation-formats::
+
+.. backlinks::

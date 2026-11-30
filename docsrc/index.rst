@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`Master Concordance <growth_and_form/concordance>` — Cross-repository links across twelve GEOMETOR treatises
-      * :doc:`People <growth_and_form/people/index>` & :doc:`Bibliography <growth_and_form/bibliography>` — Naturalists, engineers, and primary 1917 references
+      * :doc:`People <growth_and_form/people/index>` & :doc:`Bibliography </bibliography/index>` — Naturalists, engineers, and primary 1917 references
       * :doc:`Technical Glossary <growth_and_form/glossary>` — Terms of capillarity, gnomons, graphic statics, and transformations
 
    .. container:: home-col
@@ -74,3 +74,5 @@ Reference & Project
    usage/index
    modules/index
    log/index
+   concordance
+   bibliography/index
