@@ -28,51 +28,820 @@
         "about-thompson"
       ]
     },
-    "growth_and_form/bibliography": {
-      "id": "growth_and_form/bibliography",
-      "docname": "growth_and_form/bibliography",
-      "type": "section",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/thompson/growth_and_form/bibliography.html",
+    "bibliography/aquinas-depot": {
+      "id": "bibliography/aquinas-depot",
+      "docname": "bibliography/aquinas-depot",
+      "type": "reference",
+      "title": "Quaestiones Disputatae de Potentia Dei",
+      "url": "https://geometor.github.io/thompson/bibliography/aquinas-depot.html",
       "kicker": "GEOMETOR • thompson",
-      "description": "Quaestio III, Articulus 11 (‘Cum formarum naturalium et corporalium esse non consistat nisi in unione ad materiam…’), Rome / Paris (quoted in Thompson 1917 Epigraph), c. 1265.",
-      "description_source": "fallback",
+      "description": "St. Thomas Aquinas — Quaestiones Disputatae de Potentia Dei Quaestio III, Articulus 11 (‘Cum formarum naturalium et corporalium esse non consistat nisi in unione ad materiam…’), Rome / Paris (quoted in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Quaestiones Disputatae de Potentia Dei",
+      "facets": {
+        "author": "St. Thomas Aquinas",
+        "year": "1265",
+        "year_sort": 1265,
+        "year_display": "1265",
+        "edition_year": "1917"
+      },
+      "bib": {
+        "citation_key": "aquinas_depot"
+      },
+      "labels": [
+        "cite-aquinas-depot"
+      ]
+    },
+    "bibliography/archimedes-spirals": {
+      "id": "bibliography/archimedes-spirals",
+      "docname": "bibliography/archimedes-spirals",
+      "type": "reference",
+      "title": "On Spirals (De Lineis Spiralibus)",
+      "url": "https://geometor.github.io/thompson/bibliography/archimedes-spirals.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Archimedes of Syracuse — On Spirals (De Lineis Spiralibus) Definitions & Propositions 1–28, Critical ed. J. L. Heiberg (Teubner); English ed. T. L. Heath (Cambridge, 1897), c. 225 BCE. Defines the uniform…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On Spirals (De Lineis Spiralibus)",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-225",
+        "year_sort": -225,
+        "year_label": "ca. 225 BCE",
+        "year_display": "ca. 225 BCE",
+        "edition_year": "1897"
+      },
+      "bib": {
+        "citation_key": "archimedes_spirals"
+      },
+      "labels": [
+        "cite-archimedes-spirals"
+      ]
+    },
+    "bibliography/aristotle-cat": {
+      "id": "bibliography/aristotle-cat",
+      "docname": "bibliography/aristotle-cat",
+      "type": "reference",
+      "title": "Categoriae (Categories)",
+      "url": "https://geometor.github.io/thompson/bibliography/aristotle-cat.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Aristotle — Categoriae (Categories) Ch. 14, 15a29–33, Corpus Aristotelicum (Bekker pagination), c. 350 BCE. States that a square, when a gnomon is placed around it, is increased in size (auxanetai) without being…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Categoriae (Categories)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-350",
+        "year_sort": -350,
+        "year_label": "ca. 350 BCE",
+        "year_display": "ca. 350 BCE"
+      },
+      "bib": {
+        "citation_key": "aristotle_cat"
+      },
+      "labels": [
+        "cite-aristotle-cat"
+      ]
+    },
+    "bibliography/aristotle-hist-anim": {
+      "id": "bibliography/aristotle-hist-anim",
+      "docname": "bibliography/aristotle-hist-anim",
+      "type": "reference",
+      "title": "Historia Animalium (History of Animals)",
+      "url": "https://geometor.github.io/thompson/bibliography/aristotle-hist-anim.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Aristotle — Historia Animalium (History of Animals) Translated by D’Arcy Wentworth Thompson (The Works of Aristotle, Vol. IV), Clarendon Press, Oxford, 1910 (orig. c. 343 BCE). Thompson’s own landmark English…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Historia Animalium (History of Animals)",
+      "facets": {
+        "author": "Aristotle",
+        "year": "-343",
+        "year_sort": -343,
+        "year_label": "ca. 343 BCE",
+        "year_display": "ca. 343 BCE",
+        "edition_year": "1910"
+      },
+      "bib": {
+        "citation_key": "aristotle_hist_anim"
+      },
+      "labels": [
+        "cite-aristotle-hist-anim"
+      ]
+    },
+    "bibliography/bernoulli-1692": {
+      "id": "bibliography/bernoulli-1692",
+      "docname": "bibliography/bernoulli-1692",
+      "type": "reference",
+      "title": "Lineae Cycloidales, Evolutae, Ant-Evolutae, Causticae, Anti-Causticae, Peri-Causticae (Spira Mirabilis)",
+      "url": "https://geometor.github.io/thompson/bibliography/bernoulli-1692.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Jakob Bernoulli — Lineae Cycloidales, Evolutae, Ant-Evolutae, Causticae, Anti-Causticae, Peri-Causticae (Spira Mirabilis) Acta Eruditorum, May 1692, pp. 207–213, Leipzig, 1692. Demonstrates the invariance of the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Lineae Cycloidales, Evolutae, Ant-Evolutae, Causticae, Anti-Causticae, Peri-Causticae (Spira Mirabilis)",
+      "facets": {
+        "author": "Jakob Bernoulli",
+        "year": "1692",
+        "year_sort": 1692,
+        "year_display": "1692"
+      },
+      "bib": {
+        "citation_key": "bernoulli_1692"
+      },
+      "labels": [
+        "cite-bernoulli-1692"
+      ]
+    },
+    "bibliography/boscovich-1760": {
+      "id": "bibliography/boscovich-1760",
+      "docname": "bibliography/boscovich-1760",
+      "type": "reference",
+      "title": "Supplement on the Cells of Bees (in Benedict Stay, Philosophiae recentioris versibus traditae libri X, Tom. II)",
+      "url": "https://geometor.github.io/thompson/bibliography/boscovich-1760.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Roger Joseph Boscovich — Supplement on the Cells of Bees (in Benedict Stay, Philosophiae recentioris versibus traditae libri X, Tom. II) Annot. in Lib. V, Pagliarini, Rome, 1760. Examines Maraldi’s honeycomb…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Supplement on the Cells of Bees (in Benedict Stay, Philosophiae recentioris versibus traditae libri X, Tom. II)",
+      "facets": {
+        "author": "Roger Joseph Boscovich",
+        "year": "1760",
+        "year_sort": 1760,
+        "year_display": "1760"
+      },
+      "bib": {
+        "citation_key": "boscovich_1760"
+      },
+      "labels": [
+        "cite-boscovich-1760"
+      ]
+    },
+    "bibliography/bravais-1837": {
+      "id": "bibliography/bravais-1837",
+      "docname": "bibliography/bravais-1837",
+      "type": "reference",
+      "title": "Essai sur la disposition des feuilles curvisériées",
+      "url": "https://geometor.github.io/thompson/bibliography/bravais-1837.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Louis Bravais & Auguste Bravais — Essai sur la disposition des feuilles curvisériées Annales des Sciences Naturelles (Botanique), 2e série, Tome 7, pp. 42–110, Crochard, Paris, 1837. Establishes cylindrical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Essai sur la disposition des feuilles curvisériées",
+      "facets": {
+        "author": "Louis Bravais & Auguste Bravais",
+        "year": "1837",
+        "year_sort": 1837,
+        "year_display": "1837"
+      },
+      "bib": {
+        "citation_key": "bravais_1837"
+      },
+      "labels": [
+        "cite-bravais-1837"
+      ]
+    },
+    "bibliography/church-1904": {
+      "id": "bibliography/church-1904",
+      "docname": "bibliography/church-1904",
+      "type": "reference",
+      "title": "On the Relation of Phyllotaxis to Mechanical Laws",
+      "url": "https://geometor.github.io/thompson/bibliography/church-1904.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Arthur Harry Church — On the Relation of Phyllotaxis to Mechanical Laws Parts I–III (pp. 1–353), Williams & Norgate, London, 1904. Models apical phyllotaxis via orthogonal families of logarithmic spirals; cited…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On the Relation of Phyllotaxis to Mechanical Laws",
+      "facets": {
+        "author": "Arthur Harry Church",
+        "year": "1904",
+        "year_sort": 1904,
+        "year_display": "1904",
+        "edition_year": "1919"
+      },
+      "bib": {
+        "citation_key": "church_1904"
+      },
+      "labels": [
+        "cite-church-1904"
+      ]
+    },
+    "bibliography/culmann-1866": {
+      "id": "bibliography/culmann-1866",
+      "docname": "bibliography/culmann-1866",
+      "type": "reference",
+      "title": "Die graphische Statik",
+      "url": "https://geometor.github.io/thompson/bibliography/culmann-1866.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Karl Culmann — Die graphische Statik 1st ed., Zürich, Meyer & Zeller, Zürich, 1866. Foundational treatise of graphic statics whose Fairbairn crane stress trajectories match the cancellous trabeculae of the human…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Die graphische Statik",
+      "facets": {
+        "author": "Karl Culmann",
+        "year": "1866",
+        "year_sort": 1866,
+        "year_display": "1866"
+      },
+      "bib": {
+        "citation_key": "culmann_1866"
+      },
+      "labels": [
+        "cite-culmann-1866"
+      ]
+    },
+    "bibliography/durer-1528": {
+      "id": "bibliography/durer-1528",
+      "docname": "bibliography/durer-1528",
+      "type": "reference",
+      "title": "Hierinn sind begriffen vier Bücher von menschlicher Proportion",
+      "url": "https://geometor.github.io/thompson/bibliography/durer-1528.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Albrecht Dürer — Hierinn sind begriffen vier Bücher von menschlicher Proportion Books III–IV, Hieronymus Andreae (Formschneider), Nuremberg, 1528. Introduces rectilinear, oblique, and circular coordinate…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Hierinn sind begriffen vier Bücher von menschlicher Proportion",
+      "facets": {
+        "author": "Albrecht Dürer",
+        "year": "1528",
+        "year_sort": 1528,
+        "year_display": "1528"
+      },
+      "bib": {
+        "citation_key": "durer_1528"
+      },
+      "labels": [
+        "cite-durer-1528"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Stoicheia)",
+      "url": "https://geometor.github.io/thompson/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Euclid of Alexandria — Elements (Stoicheia) Books II (Def. 2, Prop. 11), IV (Prop. 10), VI (Def. 1 & 3, Prop. 30), X (Def. 1–4), XI, XIII, Critical ed. J. L. Heiberg (Teubner, 1883–1888), c. 300 BCE. Classical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Elements (Stoicheia)",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1888"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/fidler-1887": {
+      "id": "bibliography/fidler-1887",
+      "docname": "bibliography/fidler-1887",
+      "type": "reference",
+      "title": "A Practical Treatise on Bridge-Construction: Being a Text-Book on the Design and Construction of Bridges in Iron and Steel",
+      "url": "https://geometor.github.io/thompson/bibliography/fidler-1887.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Thomas Claxton Fidler — A Practical Treatise on Bridge-Construction: Being a Text-Book on the Design and Construction of Bridges in Iron and Steel Cantilever & Girder Stress Diagrams, Charles Griffin & Co.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "A Practical Treatise on Bridge-Construction: Being a Text-Book on the Design and Construction of Bridges in Iron and Steel",
+      "facets": {
+        "author": "Thomas Claxton Fidler",
+        "year": "1887",
+        "year_sort": 1887,
+        "year_display": "1887"
+      },
+      "bib": {
+        "citation_key": "fidler_1887"
+      },
+      "labels": [
+        "cite-fidler-1887"
+      ]
+    },
+    "bibliography/galileo-1638": {
+      "id": "bibliography/galileo-1638",
+      "docname": "bibliography/galileo-1638",
+      "type": "reference",
+      "title": "Discorsi e Dimostrazioni Matematiche, intorno à due nuove scienze",
+      "url": "https://geometor.github.io/thompson/bibliography/galileo-1638.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Galileo Galilei — Discorsi e Dimostrazioni Matematiche, intorno à due nuove scienze Giornata Seconda (Strength of Beams & Scaling of Bones), Elsevirii, Leiden, 1638. Formulates the Square-Cube Law governing…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Discorsi e Dimostrazioni Matematiche, intorno à due nuove scienze",
+      "facets": {
+        "author": "Galileo Galilei",
+        "year": "1638",
+        "year_sort": 1638,
+        "year_display": "1638"
+      },
+      "bib": {
+        "citation_key": "galileo_1638"
+      },
+      "labels": [
+        "cite-galileo-1638"
+      ]
+    },
+    "bibliography/haeckel-1887": {
+      "id": "bibliography/haeckel-1887",
+      "docname": "bibliography/haeckel-1887",
+      "type": "reference",
+      "title": "Report on the Radiolaria Collected by H.M.S. Challenger during the Years 1873–1876",
+      "url": "https://geometor.github.io/thompson/bibliography/haeckel-1887.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Ernst Haeckel — Report on the Radiolaria Collected by H.M.S. Challenger during the Years 1873–1876 Zoology, Vol. XVIII (2 parts + 140 plates), H.M. Stationery Office, London, 1887. Monumental Challenger…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Report on the Radiolaria Collected by H.M.S. Challenger during the Years 1873–1876",
+      "facets": {
+        "author": "Ernst Haeckel",
+        "year": "1873",
+        "year_sort": 1873,
+        "year_display": "1873",
+        "edition_year": "1887"
+      },
+      "bib": {
+        "citation_key": "haeckel_1887"
+      },
+      "labels": [
+        "cite-haeckel-1887"
+      ]
+    },
+    "bibliography/hambidge-1920-diagonal": {
+      "id": "bibliography/hambidge-1920-diagonal",
+      "docname": "bibliography/hambidge-1920-diagonal",
+      "type": "reference",
+      "title": "The Diagonal: An Illustrated Monthly Magazine Devoted to the Explanation of the Rediscovered Principles of Greek Design (‘The",
+      "url": "https://geometor.github.io/thompson/bibliography/hambidge-1920-diagonal.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Jay Hambidge — The Diagonal: An Illustrated Monthly Magazine Devoted to the Explanation of the Rediscovered Principles of Greek Design (‘The Elements of Dynamic Symmetry’) Vol. I, Nos. 1–12, Yale University…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "The Diagonal: An Illustrated Monthly Magazine Devoted to the Explanation of the Rediscovered Principles of Greek Design (‘The",
+      "facets": {
+        "author": "Jay Hambidge",
+        "year": "1919",
+        "year_sort": 1919,
+        "year_display": "1919",
+        "edition_year": "1920"
+      },
+      "bib": {
+        "citation_key": "hambidge_1920_diagonal"
+      },
+      "labels": [
+        "cite-hambidge-1920-diagonal"
+      ]
+    },
+    "bibliography/hambidge-1920-vase": {
+      "id": "bibliography/hambidge-1920-vase",
+      "docname": "bibliography/hambidge-1920-vase",
+      "type": "reference",
+      "title": "Dynamic Symmetry: The Greek Vase",
+      "url": "https://geometor.github.io/thompson/bibliography/hambidge-1920-vase.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Jay Hambidge — Dynamic Symmetry: The Greek Vase Chs. I–III (Static vs. Dynamic Symmetry, Phyllotaxis, Root-Five & Whirling-Square Rectangles), Yale University Press, New Haven & New York, 1920. Connects…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Dynamic Symmetry: The Greek Vase",
+      "facets": {
+        "author": "Jay Hambidge",
+        "year": "1920",
+        "year_sort": 1920,
+        "year_display": "1920"
+      },
+      "bib": {
+        "citation_key": "hambidge_1920_vase"
+      },
+      "labels": [
+        "cite-hambidge-1920-vase"
+      ]
+    },
+    "bibliography/heath-1908": {
+      "id": "bibliography/heath-1908",
+      "docname": "bibliography/heath-1908",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary",
+      "url": "https://geometor.github.io/thompson/bibliography/heath-1908.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Sir Thomas Little Heath — The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary Vol. I (Book II Def. 2, pp. 370–372); Vol. II (Book IV.10, VI.30); Vol. III…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements, Translated from the Text of Heiberg with Introduction and Commentary",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "heath_1908"
+      },
+      "labels": [
+        "cite-heath-1908"
+      ]
+    },
+    "bibliography/hero-def": {
+      "id": "bibliography/hero-def",
+      "docname": "bibliography/hero-def",
+      "type": "reference",
+      "title": "Definitiones (Heronis Alexandrini Opera quae supersunt omnia, Vol. IV, ed. J. L. Heiberg)",
+      "url": "https://geometor.github.io/thompson/bibliography/hero-def.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Hero of Alexandria — Definitiones (Heronis Alexandrini Opera quae supersunt omnia, Vol. IV, ed. J. L. Heiberg) Def. 58, B. G. Teubner, Leipzig, c. CE 60 (ed. 1912). Preserves the generalized Greek definition of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Definitiones (Heronis Alexandrini Opera quae supersunt omnia, Vol. IV, ed. J. L. Heiberg)",
+      "facets": {
+        "author": "Hero of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "hero_def"
+      },
+      "labels": [
+        "cite-hero-def"
+      ]
+    },
+    "bibliography/hofmeister-1868": {
+      "id": "bibliography/hofmeister-1868",
+      "docname": "bibliography/hofmeister-1868",
+      "type": "reference",
+      "title": "Allgemeine Morphologie der Gewächse",
+      "url": "https://geometor.github.io/thompson/bibliography/hofmeister-1868.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Wilhelm Hofmeister — Allgemeine Morphologie der Gewächse Handbuch der physiologischen Botanik, Bd. I, Abt. 2, Wilhelm Engelmann, Leipzig, 1868. Formulates Hofmeister’s mechanical gap-rule for leaf primordia at…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Allgemeine Morphologie der Gewächse",
+      "facets": {
+        "author": "Wilhelm Hofmeister",
+        "year": "1868",
+        "year_sort": 1868,
+        "year_display": "1868"
+      },
+      "bib": {
+        "citation_key": "hofmeister_1868"
+      },
+      "labels": [
+        "cite-hofmeister-1868"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/thompson/bibliography/",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Works cited and referenced inside the original treatises (through 1948).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-aquinas-depot",
-        "cite-archimedes-spirals",
-        "cite-aristotle-cat",
-        "cite-aristotle-hist-anim",
-        "cite-bernoulli-1692",
-        "cite-boscovich-1760",
-        "cite-bravais-1837",
-        "cite-church-1904",
-        "cite-culmann-1866",
-        "cite-durer-1528",
-        "cite-euclid-elements",
-        "cite-fidler-1887",
-        "cite-galileo-1638",
-        "cite-haeckel-1887",
-        "cite-hambidge-1920-diagonal",
-        "cite-hambidge-1920-vase",
-        "cite-heath-1908",
-        "cite-hero-def",
-        "cite-hofmeister-1868",
-        "cite-kelvin-1887",
-        "cite-kepler-1611",
-        "cite-maclaurin-1743",
-        "cite-maraldi-1712",
-        "cite-meyer-1867",
-        "cite-moseley-1838",
-        "cite-pacioli-1509",
-        "cite-pappus-synagoge",
-        "cite-plateau-1873",
-        "cite-tait-1872",
-        "cite-thompson-1911",
-        "cite-thompson-1915",
-        "cite-thompson-1917",
+        "bibliography"
+      ]
+    },
+    "bibliography/kelvin-1887": {
+      "id": "bibliography/kelvin-1887",
+      "docname": "bibliography/kelvin-1887",
+      "type": "reference",
+      "title": "On the Division of Space with Minimum Partitional Area",
+      "url": "https://geometor.github.io/thompson/bibliography/kelvin-1887.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Sir William Thomson (Lord Kelvin) — On the Division of Space with Minimum Partitional Area Philosophical Magazine, 5th series, Vol. 24, No. 151, pp. 503–514, Taylor & Francis, London, 1887. Demonstrates the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On the Division of Space with Minimum Partitional Area",
+      "facets": {
+        "author": "Sir William Thomson (Lord Kelvin)",
+        "year": "1887",
+        "year_sort": 1887,
+        "year_display": "1887"
+      },
+      "bib": {
+        "citation_key": "kelvin_1887"
+      },
+      "labels": [
+        "cite-kelvin-1887"
+      ]
+    },
+    "bibliography/kepler-1611": {
+      "id": "bibliography/kepler-1611",
+      "docname": "bibliography/kepler-1611",
+      "type": "reference",
+      "title": "Strena seu De Nive Sexangula (The Six-Cornered Snowflake)",
+      "url": "https://geometor.github.io/thompson/bibliography/kepler-1611.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Johannes Kepler — Strena seu De Nive Sexangula (The Six-Cornered Snowflake) On Bee Cells, Pomegranate Packing & the Rhombic Dodecahedron, Godfrey Tampach, Frankfurt am Main, 1611. First geometric description of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Strena seu De Nive Sexangula (The Six-Cornered Snowflake)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1611",
+        "year_sort": 1611,
+        "year_display": "1611"
+      },
+      "bib": {
+        "citation_key": "kepler_1611"
+      },
+      "labels": [
+        "cite-kepler-1611"
+      ]
+    },
+    "bibliography/maclaurin-1743": {
+      "id": "bibliography/maclaurin-1743",
+      "docname": "bibliography/maclaurin-1743",
+      "type": "reference",
+      "title": "Of the Bases of the Cells wherein the Bees deposite their Honey",
+      "url": "https://geometor.github.io/thompson/bibliography/maclaurin-1743.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Colin Maclaurin — Of the Bases of the Cells wherein the Bees deposite their Honey Philosophical Transactions of the Royal Society, Vol. 42, No. 471, pp. 565–571, Royal Society, London, 1743. Proves purely by…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Of the Bases of the Cells wherein the Bees deposite their Honey",
+      "facets": {
+        "author": "Colin Maclaurin",
+        "year": "1743",
+        "year_sort": 1743,
+        "year_display": "1743"
+      },
+      "bib": {
+        "citation_key": "maclaurin_1743"
+      },
+      "labels": [
+        "cite-maclaurin-1743"
+      ]
+    },
+    "bibliography/maraldi-1712": {
+      "id": "bibliography/maraldi-1712",
+      "docname": "bibliography/maraldi-1712",
+      "type": "reference",
+      "title": "Observations sur les Abeilles",
+      "url": "https://geometor.github.io/thompson/bibliography/maraldi-1712.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Giacomo Filippo Maraldi — Observations sur les Abeilles Histoire et Mémoires de l’Académie Royale des Sciences (année 1712), pp. 299–335, Imprimerie Royale, Paris, 1712. Empirical measurement of the rhombic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Observations sur les Abeilles",
+      "facets": {
+        "author": "Giacomo Filippo Maraldi",
+        "year": "1712",
+        "year_sort": 1712,
+        "year_display": "1712"
+      },
+      "bib": {
+        "citation_key": "maraldi_1712"
+      },
+      "labels": [
+        "cite-maraldi-1712"
+      ]
+    },
+    "bibliography/meyer-1867": {
+      "id": "bibliography/meyer-1867",
+      "docname": "bibliography/meyer-1867",
+      "type": "reference",
+      "title": "Die Architektur der Spongiosa",
+      "url": "https://geometor.github.io/thompson/bibliography/meyer-1867.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Georg Hermann von Meyer — Die Architektur der Spongiosa Archiv für Anatomie, Physiologie und wissenschaftliche Medicin (Reicherts und Du Bois-Reymonds Archiv), pp. 615–628, Veit & Comp., Leipzig, 1867. Reveals…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Die Architektur der Spongiosa",
+      "facets": {
+        "author": "Georg Hermann von Meyer",
+        "year": "1867",
+        "year_sort": 1867,
+        "year_display": "1867"
+      },
+      "bib": {
+        "citation_key": "meyer_1867"
+      },
+      "labels": [
+        "cite-meyer-1867"
+      ]
+    },
+    "bibliography/moseley-1838": {
+      "id": "bibliography/moseley-1838",
+      "docname": "bibliography/moseley-1838",
+      "type": "reference",
+      "title": "On the Geometrical Forms of Turbinated and Discoid Shells",
+      "url": "https://geometor.github.io/thompson/bibliography/moseley-1838.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Henry Moseley — On the Geometrical Forms of Turbinated and Discoid Shells Philosophical Transactions of the Royal Society of London, Vol. 128, pp. 351–370, Royal Society, London, 1838. Classic analytical study…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On the Geometrical Forms of Turbinated and Discoid Shells",
+      "facets": {
+        "author": "Henry Moseley",
+        "year": "1838",
+        "year_sort": 1838,
+        "year_display": "1838"
+      },
+      "bib": {
+        "citation_key": "moseley_1838"
+      },
+      "labels": [
+        "cite-moseley-1838"
+      ]
+    },
+    "bibliography/pacioli-1509": {
+      "id": "bibliography/pacioli-1509",
+      "docname": "bibliography/pacioli-1509",
+      "type": "reference",
+      "title": "De Divina Proportione (illustrations by Leonardo da Vinci)",
+      "url": "https://geometor.github.io/thompson/bibliography/pacioli-1509.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Fra Luca Pacioli — De Divina Proportione (illustrations by Leonardo da Vinci) Pars Prima (Divine Proportion φ & Platonic Polyhedra), Paganino Paganini, Venice, 1509. Renaissance treatise on extreme and mean…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "De Divina Proportione (illustrations by Leonardo da Vinci)",
+      "facets": {
+        "author": "Fra Luca Pacioli",
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509"
+      },
+      "bib": {
+        "citation_key": "pacioli_1509"
+      },
+      "labels": [
+        "cite-pacioli-1509"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection, ed. F. Hultsch)",
+      "url": "https://geometor.github.io/thompson/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Pappus of Alexandria — Synagoge (Mathematical Collection, ed. F. Hultsch) Book V Preface (On the Sagacity of Bees & Isoperimetry); Book VII (Domain of Analysis & Cross-Ratio), Weidmann, Berlin, c. CE 320 (ed.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection, ed. F. Hultsch)",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1878"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/plateau-1873": {
+      "id": "bibliography/plateau-1873",
+      "docname": "bibliography/plateau-1873",
+      "type": "reference",
+      "title": "Statique expérimentale et théorique des liquides soumis aux seules forces moléculaires",
+      "url": "https://geometor.github.io/thompson/bibliography/plateau-1873.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Joseph Antoine Ferdinand Plateau — Statique expérimentale et théorique des liquides soumis aux seules forces moléculaires Tomes I–II, F. Clemm, Ghent & Gauthier-Villars, Paris, 1873. Definitive treatise on soap…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Statique expérimentale et théorique des liquides soumis aux seules forces moléculaires",
+      "facets": {
+        "author": "Joseph Antoine Ferdinand Plateau",
+        "year": "1873",
+        "year_sort": 1873,
+        "year_display": "1873"
+      },
+      "bib": {
+        "citation_key": "plateau_1873"
+      },
+      "labels": [
+        "cite-plateau-1873"
+      ]
+    },
+    "bibliography/tait-1872": {
+      "id": "bibliography/tait-1872",
+      "docname": "bibliography/tait-1872",
+      "type": "reference",
+      "title": "On Phyllotaxis",
+      "url": "https://geometor.github.io/thompson/bibliography/tait-1872.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Peter Guthrie Tait — On Phyllotaxis Proceedings of the Royal Society of Edinburgh, Vol. 7, pp. 391–394, Royal Society of Edinburgh, 1872. Demonstrates geometrically how overlapping cylindrical parastichy…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On Phyllotaxis",
+      "facets": {
+        "author": "Peter Guthrie Tait",
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872"
+      },
+      "bib": {
+        "citation_key": "tait_1872"
+      },
+      "labels": [
+        "cite-tait-1872"
+      ]
+    },
+    "bibliography/thompson-1911": {
+      "id": "bibliography/thompson-1911",
+      "docname": "bibliography/thompson-1911",
+      "type": "reference",
+      "title": "Magnalia Naturae; or, The Greater Problems of Biology",
+      "url": "https://geometor.github.io/thompson/bibliography/thompson-1911.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "D’Arcy Wentworth Thompson — Magnalia Naturae; or, The Greater Problems of Biology Presidential Address to Section D (Zoology), British Association for the Advancement of Science, Portsmouth (also Science, Vol.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Magnalia Naturae; or, The Greater Problems of Biology",
+      "facets": {
+        "author": "D’Arcy Wentworth Thompson",
+        "year": "1911",
+        "year_sort": 1911,
+        "year_display": "1911"
+      },
+      "bib": {
+        "citation_key": "thompson_1911"
+      },
+      "labels": [
+        "cite-thompson-1911"
+      ]
+    },
+    "bibliography/thompson-1915": {
+      "id": "bibliography/thompson-1915",
+      "docname": "bibliography/thompson-1915",
+      "type": "reference",
+      "title": "Morphology and Mathematics",
+      "url": "https://geometor.github.io/thompson/bibliography/thompson-1915.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "D’Arcy Wentworth Thompson — Morphology and Mathematics Transactions of the Royal Society of Edinburgh, Vol. 50, Part IV, No. 27, pp. 857–895, Robert Grant & Son, Edinburgh, 1915. First publication of Thompson’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Morphology and Mathematics",
+      "facets": {
+        "author": "D’Arcy Wentworth Thompson",
+        "year": "1915",
+        "year_sort": 1915,
+        "year_display": "1915",
+        "edition_year": "1917"
+      },
+      "bib": {
+        "citation_key": "thompson_1915"
+      },
+      "labels": [
+        "cite-thompson-1915"
+      ]
+    },
+    "bibliography/thompson-1917": {
+      "id": "bibliography/thompson-1917",
+      "docname": "bibliography/thompson-1917",
+      "type": "reference",
+      "title": "On Growth and Form",
+      "url": "https://geometor.github.io/thompson/bibliography/thompson-1917.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "D’Arcy Wentworth Thompson — On Growth and Form First Edition, xv + 793 pp., 408 figures, Cambridge University Press, Cambridge, 1917. Authoritative 1917 First Edition reproduced in this Digital Scriptorium Book…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On Growth and Form",
+      "facets": {
+        "author": "D’Arcy Wentworth Thompson",
+        "year": "1917",
+        "year_sort": 1917,
+        "year_display": "1917"
+      },
+      "bib": {
+        "citation_key": "thompson_1917"
+      },
+      "labels": [
+        "cite-thompson-1917"
+      ]
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/thompson/concordance.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following thompson.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "thompson-concordance",
         "cite-turing-1952"
       ]
     },
@@ -2348,40 +3117,41 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-thompson": "about/index",
-    "bibliography": "growth_and_form/bibliography",
-    "cite-aquinas-depot": "growth_and_form/bibliography",
-    "cite-archimedes-spirals": "growth_and_form/bibliography",
-    "cite-aristotle-cat": "growth_and_form/bibliography",
-    "cite-aristotle-hist-anim": "growth_and_form/bibliography",
-    "cite-bernoulli-1692": "growth_and_form/bibliography",
-    "cite-boscovich-1760": "growth_and_form/bibliography",
-    "cite-bravais-1837": "growth_and_form/bibliography",
-    "cite-church-1904": "growth_and_form/bibliography",
-    "cite-culmann-1866": "growth_and_form/bibliography",
-    "cite-durer-1528": "growth_and_form/bibliography",
-    "cite-euclid-elements": "growth_and_form/bibliography",
-    "cite-fidler-1887": "growth_and_form/bibliography",
-    "cite-galileo-1638": "growth_and_form/bibliography",
-    "cite-haeckel-1887": "growth_and_form/bibliography",
-    "cite-hambidge-1920-diagonal": "growth_and_form/bibliography",
-    "cite-hambidge-1920-vase": "growth_and_form/bibliography",
-    "cite-heath-1908": "growth_and_form/bibliography",
-    "cite-hero-def": "growth_and_form/bibliography",
-    "cite-hofmeister-1868": "growth_and_form/bibliography",
-    "cite-kelvin-1887": "growth_and_form/bibliography",
-    "cite-kepler-1611": "growth_and_form/bibliography",
-    "cite-maclaurin-1743": "growth_and_form/bibliography",
-    "cite-maraldi-1712": "growth_and_form/bibliography",
-    "cite-meyer-1867": "growth_and_form/bibliography",
-    "cite-moseley-1838": "growth_and_form/bibliography",
-    "cite-pacioli-1509": "growth_and_form/bibliography",
-    "cite-pappus-synagoge": "growth_and_form/bibliography",
-    "cite-plateau-1873": "growth_and_form/bibliography",
-    "cite-tait-1872": "growth_and_form/bibliography",
-    "cite-thompson-1911": "growth_and_form/bibliography",
-    "cite-thompson-1915": "growth_and_form/bibliography",
-    "cite-thompson-1917": "growth_and_form/bibliography",
-    "cite-turing-1952": "growth_and_form/bibliography",
+    "cite-aquinas-depot": "bibliography/aquinas-depot",
+    "cite-archimedes-spirals": "bibliography/archimedes-spirals",
+    "cite-aristotle-cat": "bibliography/aristotle-cat",
+    "cite-aristotle-hist-anim": "bibliography/aristotle-hist-anim",
+    "cite-bernoulli-1692": "bibliography/bernoulli-1692",
+    "cite-boscovich-1760": "bibliography/boscovich-1760",
+    "cite-bravais-1837": "bibliography/bravais-1837",
+    "cite-church-1904": "bibliography/church-1904",
+    "cite-culmann-1866": "bibliography/culmann-1866",
+    "cite-durer-1528": "bibliography/durer-1528",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-fidler-1887": "bibliography/fidler-1887",
+    "cite-galileo-1638": "bibliography/galileo-1638",
+    "cite-haeckel-1887": "bibliography/haeckel-1887",
+    "cite-hambidge-1920-diagonal": "bibliography/hambidge-1920-diagonal",
+    "cite-hambidge-1920-vase": "bibliography/hambidge-1920-vase",
+    "cite-heath-1908": "bibliography/heath-1908",
+    "cite-hero-def": "bibliography/hero-def",
+    "cite-hofmeister-1868": "bibliography/hofmeister-1868",
+    "bibliography": "bibliography/index",
+    "cite-kelvin-1887": "bibliography/kelvin-1887",
+    "cite-kepler-1611": "bibliography/kepler-1611",
+    "cite-maclaurin-1743": "bibliography/maclaurin-1743",
+    "cite-maraldi-1712": "bibliography/maraldi-1712",
+    "cite-meyer-1867": "bibliography/meyer-1867",
+    "cite-moseley-1838": "bibliography/moseley-1838",
+    "cite-pacioli-1509": "bibliography/pacioli-1509",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-plateau-1873": "bibliography/plateau-1873",
+    "cite-tait-1872": "bibliography/tait-1872",
+    "cite-thompson-1911": "bibliography/thompson-1911",
+    "cite-thompson-1915": "bibliography/thompson-1915",
+    "cite-thompson-1917": "bibliography/thompson-1917",
+    "thompson-concordance": "concordance",
+    "cite-turing-1952": "concordance",
     "growth-and-form-ch_01": "growth_and_form/ch_01/index",
     "growth-and-form-ch_01-en": "growth_and_form/ch_01/index",
     "growth-and-form-ch-1": "growth_and_form/ch_01/index",
