@@ -25,3 +25,4 @@ docsrc/modules/api/
 *.pdf
 resources/growth_and_form/raw_scans/
 scratch/
+docsrc/_static/social/*.png.sha
