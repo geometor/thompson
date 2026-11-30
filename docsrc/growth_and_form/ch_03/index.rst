@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. III
 :order: 3
 :folio: pp. 50–155
+:folios: pp. 50–155, p. 82, p. 92, p. 96, p. 99, p. 103, p. 141, p. 142
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_03:
@@ -376,9 +377,6 @@ Just as there is a marked difference in “phase” between the growth-curves of
     Correlation (B)     ·25    ·11    ·08    ·25    ·18    ·18    ·48    ·29   −·42   −·44
                 (G)     ·44    ·14    ·24    ·47    ·18   −·18   −·42   −·39   −·63    ·11
 
-.. folio:: p. 82
-   :page: 82
-
 A minor, but very curious point brought out by the same investigators is that, if instead of stature we deal with height in the sitting posture (or, practically speaking, with length of trunk or back), then the correlations between this height and its annual increment are throughout negative. In other words, there would seem to be a general tendency for the long trunks to grow slowly throughout the whole period under investigation. It is a well-known anatomical fact that tallness is in the main due not to length of body but to length of limb.
 
 The whole phenomenon of variability in regard to magnitude and to rate of increment is in the highest degree suggestive: inasmuch as it helps further to remind and to impress upon us that specific rate of growth is the real physiological factor which we want to get at, of which specific magnitude, dimensions and form, and all the variations of these, are merely the concrete and visible resultant. But the problems of variability, though they are intimately related to the general problem of growth, carry us very soon beyond our present limitations.
@@ -487,9 +485,6 @@ Thus, if *W* be the brain-weight (in grammes), and *A* be the age, or *S* the st
 
 | *W* = 1487·8 − 1·94  *A* = 915·06 + 2·86  *S*.
 
-.. folio:: p. 92
-   :page: 92
-
 These equations are applicable to ages between fifteen and eighty; if we take narrower limits, say between fifteen and fifty, we can get a closer agreement by using somewhat altered constants. In the two sexes, and in different races, these empirical constants will be greatly changed [#fn123]_. Donaldson has further shewn that the correlation between brain-weight and body-weight is very much closer in the rat than in man [#fn124]_.
 
 The falling ratio of weight of brain to body with increase of size or age finds its parallel in comparative anatomy, in the general law that the larger the animal the less is the relative weight of the brain.
@@ -576,9 +571,6 @@ On the growing root of a bean, ten narrow zones were marked off, starting from t
      9th       0·2
     10th       0·1
 
-.. folio:: p. 96
-   :page: 96
-
 .. admonition:: 1917 Source Illustration
 
    Fig. 20. Rate of growth in successive zones near the tip of the bean-root.
@@ -631,9 +623,6 @@ We have seen that a slow but definite change of form is a common accompaniment o
         43            732              92·1                  92·5
         44            800              93·9                  94·0
         45            875              96·0                   —
-
-.. folio:: p. 99
-   :page: 99
 
 Now while this *k* may be spoken of as a “constant,” having a certain mean value specific to each species of organism, and depending on the form of the organism, any change to which it may be subject will be a very delicate index of progressive changes of form; for we know that our measurements of length are, on the average, very accurate, and weighing is a still more delicate method of comparison than any linear measurement.
 
@@ -720,9 +709,6 @@ As a final illustration of the rate of growth, and of unequal growth in various 
 
 | † Cornevin, Ch., Études sur la croissance, \_Arch. de
 | Physiol. norm. et pathol.\_ (5), IV, p. 477, 1892.
-
-.. folio:: p. 103
-   :page: 103
 
 long at birth in comparison with other dimensions of the body. It is somewhat curious, however, that this ratio seems to fall off a little in the third year of growth, the animal continuing to grow in height to a marked degree after growth in length has become very slow. The ratio between height and weight is by much the most variable of our three ratios; the coefficient *W*\ /\ *H*\ :sup:`3` steadily increases, and is more than twice as great at three years old as it was at birth. This illustrates the important, but obvious fact, that the coefficient *k* is most variable in the case of that dimension which grows most uniformly, that is to say most nearly in proportion to the general bulk of the animal. In short, the successive values of *k*, as determined (at successive epochs) for one dimension, are a measure of the *variability* of the others.
 
@@ -1075,9 +1061,6 @@ have been an intervening “latent period,” during which no growth
 
    Fig. 36. Mean daily increments, corresponding to Fig. 35.
 
-.. folio:: p. 141
-   :page: 141
-
 occurred, between the time of injury and the first measurement of regenerative growth; or, for all we yet know, regeneration may have begun at once, but with a velocity much less than that which it afterwards attained. This apparently trifling difference would correspond to a very great difference in the nature of the phenomenon, and would lead to a very striking difference in the curve which we have next to draw.
 
 The curve already drawn (Fig. 35) illustrates, as we have seen, the relation of length to time, i.e. *L*\ /\ *T* = *V*. The second (Fig. 36) represents the rate of change of velocity; it sets *V* against *T*;
@@ -1147,9 +1130,6 @@ The curve already drawn (Fig. 35) illustrates, as we have seen, the relation of 
     29       6·50
                          ·03        ·48
     30       6·53
-
-.. folio:: p. 142
-   :page: 142
 
 and *V*\ /\ *T* or *L*\ /\ *T*\ :sup:`2`, represents (as we have learned) the *acceleration* of growth, this being simply the “differential coefficient,” the first derivative of the former curve.
 
@@ -1303,9 +1283,6 @@ In all its aspects, and not least in its relation to form, the growth of organis
 The differences of form, and changes of form, which are brought about by varying rates (or “laws”) of growth, are essentially the same phenomenon whether they be, so to speak, episodes in the life-history of the individual, or manifest themselves as the normal and distinctive characteristics of what we call separate species of the race. From one form, or ratio of magnitude, to another there is but one straight and direct road of transformation, be the journey taken fast or slow; and if the transformation take place at all, it will in all likelihood proceed in the self-same way, whether it occur within the life-time of an individual or during the long ancestral history of a race. No small part of what is known as Wolff’s or von Baer’s law, that the individual organism tends to pass through the phases characteristic of its ancestors, or that the life-history of the individual tends to recapitulate the ancestral history of its race, lies wrapped up in this simple account of the relation between rate of growth and form.
 
 But enough of this discussion. Let us leave for a while the subject of the growth of the organism, and attempt to study the conformation, within and without, of the individual cell.
-
-.. folio:: p. 156
-   :page: 156
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

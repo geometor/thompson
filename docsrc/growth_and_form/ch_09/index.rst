@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. IX
 :order: 9
 :folio: pp. 411–487
+:folios: pp. 411–487, p. 484
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_09:
@@ -428,9 +429,6 @@ If we construct such a polyhedron, and set it in the position of Fig. 232, *B*, 
 
    Fig. 234. The same, diagrammatic.
 
-.. folio:: p. 484
-   :page: 484
-
 Within any polyhedron we may always inscribe another polyhedron, whose corners correspond in number to the sides or facets of the original figure, or (in alternative cases) to a certain number of these sides; and a similar result is obtained by bevelling off the corners of the original polyhedron. We may obtain a precisely similar symmetrical result if (in such a case as these Radiolarians which we are describing), we imagine the radial spines to be interconnected by tangential rods, instead of by the complete facets which we have just been dealing with. In our complicated polyhedron with its twenty radial spines arranged in the manner described there are various symmetrical ways in which we may imagine these interconnecting bars to be arranged. The most symmetrical of these is one in which the whole surface is divided into eighteen rhomboidal areas, obtained by systematically connecting each group of four adjacent radii. This figure has eighteen faces (\ *F*), twenty corners (\ *C*), and therefore thirty-six edges (\ *E*), in conformity with Euler’s theorem, *F* + *C* = *E* + 2.
 
 .. admonition:: 1917 Source Illustration
@@ -446,9 +444,6 @@ The phenomenon of “fluid crystallisation” is found in a number of chemical b
 Such an hypothesis as this had been gradually extruded from the theories of mathematical crystallography [#fn491]_; and it had come to be believed that the symmetrical conformation of a homogeneous crystalline structure was sufficiently explained by the mere mechanical fitting together of appropriate structural units along the easiest and simplest lines of “close packing”: just as [p. 486] a pile of oranges becomes definite, both in outward form and inward structural arrangement, without the play of any *specific* directive force. But while our conceptions of the tactical arrangement of crystalline molecules remain the same as before, and our hypotheses of “modes of packing” or of “space-lattices” remain as useful as ever for the definition and explanation of the molecular arrangements, an entirely new theoretical conception is introduced when we find such space-lattices maintained in what has hitherto been considered the molecular freedom of a liquid field; and we are constrained, accordingly, to postulate a specific molecular force, or “Gestaltungskraft” (not unlike Kepler’s “facultas formatrix”), to account for the phenomenon.
 
 Now just as some sort of specific “Gestaltungskraft” had been of old the *deus ex machina* accounting for all crystalline phenomena (\ *gnara totius geometriæ, et in ea exercita*, as Kepler said), and as such an hypothesis, after being dethroned and repudiated, has now fought its way back and has made good its right to be heard, so it may be also in biology. We begin by an easy and general assumption of *specific properties*, by which each organism assumes its own specific form; we learn later (as it is the purpose of this book to shew) that throughout the whole range of organic morphology there are innumerable phenomena of form which are not peculiar to living things, but which are more or less simple manifestations of ordinary physical law. But every now and then we come to certain deep-seated signs of protoplasmic symmetry or polarisation, which seem to lie beyond the reach of the ordinary physical forces. It by no means follows that the forces in question are not essentially physical forces, more obscure and less familiar to us than the rest; and this would seem to be the crucial lesson for us to draw from Lehmann’s surprising and most beautiful discovery. For Lehmann seems actually to have demonstrated, in non-living, chemical bodies, the existence of just such a determinant, just such a “Gestaltungskraft,” as would be of infinite help to us if we might postulate it for the explanation (for instance) of our Radiolarian’s axial symmetry. But further than this we cannot go; for such analogy as we seem to see in the Lehmann phenomenon soon evades us, and refuses to be pressed home. Not only is it the case, as we have already [p. 487] seen, that certain of the geometric forms assumed by the symmetrical Radiolarian shells are just such as the “space-lattice” theory would seem to be inapplicable to, but it is in other ways obvious that symmetry of *crystallisation*, whether liquid or solid, has no close parallel, but only a series of analogies, in the protoplasmic symmetry of the living cell.
-
-.. folio:: p. 488
-   :page: 488
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

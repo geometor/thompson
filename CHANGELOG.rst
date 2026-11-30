@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.1.5 (2026-11-30)
+------------------
+
+- Removed duplicate ``ch_01/index``–``ch_17/index`` entries from the hidden ``.. toctree::`` in ``docsrc/growth_and_form/index.rst`` while retaining ``.. collection::`` with explicit ``:docs:`` and companion ``summary``/``notes`` entries.
+- Migrated all 36 inline ``.. folio::`` directives across ``docsrc/growth_and_form/ch_01``–``ch_17`` into ``:folio:``/``:folios:`` frontmatter for the Book Codex bottom navigation bar, pruning stray next-chapter markers and dead Hambidge source references from ``resources/growth_and_form/folio_map.json``.
+- Authored the book-level analytical synopsis ``docsrc/growth_and_form/summary.rst`` (``:layout: book``), achieving ``issues=0 | advisories=0`` on ``publish audit-book --strict``.
+
 0.1.4 (2026-11-15)
 ------------------
 

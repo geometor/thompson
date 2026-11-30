@@ -1,5 +1,5 @@
 {
-  "_work": "D'Arcy Wentworth Thompson - On Growth and Form (Cambridge, 1917) & Jay Hambidge Companion (Yale, 1919-1920)",
+  "_work": "D'Arcy Wentworth Thompson - On Growth and Form (Cambridge, 1917)",
   "_schema": "geometor:folio_map:v1",
   "folios": {
     "p. 16": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L1417",
@@ -38,11 +38,9 @@
     "p. 670": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L22179",
     "p. 719": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L23718",
     "p. 778": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L25331",
-    "Vase pp. 7–8": "resources/growth_and_form/sources/ia_dynamicsymmetry00hamb_yale_1920.txt#L180",
-    "Diagonal p. 1": "resources/growth_and_form/sources/ia_diagonal1191unse_hambidge_1920.txt#L41",
-    "Diagonal pp. 3–5": "resources/growth_and_form/sources/ia_diagonal1191unse_hambidge_1920.txt#L139",
-    "Diagonal pp. 15–17": "resources/growth_and_form/sources/ia_diagonal1191unse_hambidge_1920.txt#L689",
-    "Diagonal pp. 18–21": "resources/growth_and_form/sources/ia_diagonal1191unse_hambidge_1920.txt#L889",
+    "pp. v–vi": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L55",
+    "p. xvi": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L917",
+    "pp. 1–15": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L951",
     "pp. v–vi, 1–15": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L55",
     "pp. 16–49": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L1417",
     "pp. 50–155": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt#L2546",

@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. II
 :order: 2
 :folio: pp. 16–49
+:folios: pp. 16–49
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_02:
@@ -241,9 +242,6 @@ While the Brownian movement may thus simulate in a deceptive way the active move
 There is yet another very remarkable phenomenon which may come into play in the case of the minutest of organisms; and this is their relation to the rays of light, as Arrhenius has told us. On the waves of a beam of light, a very minute particle (\ *in vacuo*) should be actually caught up, and carried along with an immense velocity; and this “radiant pressure” exercises its most powerful influence on bodies which (if they be of spherical form) are just about ·00016 mm., or ·16 µ in diameter. This is just about the size, as we have seen, of some of our smallest known protozoa and bacteria, while we have some reason to believe that others yet unseen, and perhaps the spores of many, are smaller still. Now we have seen that such minute particles fall with extreme slowness in air, even at ordinary atmospheric pressures: our organism measuring ·16 µ would fall but 83 metres in a year, which is as much as to say that its weight offers practically no impediment to its transference, by the slightest current, to the very highest regions of the atmosphere. Beyond the atmosphere, however, it cannot go, until some new force enable it to resist the attraction of terrestrial gravity, which the viscosity of an atmosphere is no longer at hand to oppose. But it is conceivable that our particle *may* go yet farther, and actually break loose from the bonds of earth. For in the upper regions of the atmosphere, say fifty miles high, it will come in contact with the rays and flashes of the Northern Lights, which consist (as Arrhenius maintains) of a fine dust, or cloud of vapour-drops, laden with a charge of negative electricity, and projected outwards from the sun. As soon as our particle acquires a charge of negative electricity it will begin to be repelled by the similarly laden auroral particles, and the amount of charge necessary to enable a particle of given size (such as our little monad of ·16 µ) to resist the attraction of gravity may be calculated, and is found to be such as the actual conditions can easily supply. Finally, when once set free from the entanglement of the earth’s [p. 49] atmosphere, the particle may be propelled by the “radiant pressure” of light, with a velocity which will carry it.—like Uriel gliding on a sunbeam,—as far as the orbit of Mars in twenty days, of Jupiter in eighty days, and as far as the nearest fixed star in three thousand years! This, and much more, is Arrhenius’s contribution towards the acceptance of Lord Kelvin’s hypothesis that life may be, and may have been, disseminated across the bounds of space, throughout the solar system and the whole universe!
 
 It may well be that we need attach no great practical importance to this bold conception; for even though stellar space be shewn to be *mare liberum* to minute material travellers, we may be sure that those which reach a stellar or even a planetary bourne are infinitely, or all but infinitely, few. But whether or no, the remote possibilities of the case serve to illustrate in a very vivid way the profound differences of physical property and potentiality which are associated in the scale of magnitude with simple differences of degree.
-
-.. folio:: p. 50
-   :page: 50
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

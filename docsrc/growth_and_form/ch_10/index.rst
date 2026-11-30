@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. X
 :order: 10
 :folio: pp. 488–492
+:folios: pp. 488–492
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_10:
@@ -39,9 +40,6 @@ Lastly, a very instructive case is furnished by the arrangement of the muscular 
 In the heart we have a similar, but more complicated phenomenon. Its musculature consists, in great part, of the original simple system of circular and longitudinal muscles which enveloped the original arterial tubes, which tubes, after a process of local thickening, expansion, and especially *twisting*, came together to constitute the composite, or double, mammalian heart; and these systems of muscular fibres, geodetic to begin with, remain geodetic (in the sense in which we are using the word) after all the twisting to which the primitive cylindrical tube or tubes have been subjected. That is to say, these fibres still run their shortest possible course, from start to finish, over the complicated curved surface of the organ; and it is only because they do so that their contraction, or longitudinal shortening, is able to produce its direct effect, as Borelli well understood, in the contraction or systole of the heart [#fn493]_. [p. 492]
 
 As a parenthetic corollary to the case of the spiral pattern upon the wall of a cylindrical cell, we may consider for a moment the spiral line which many small organisms tend to follow in their path of locomotion [#fn494]_. The helicoid spiral, traced around the wall of our cylinder, may be explained as a composition of two velocities, one a uniform velocity in the direction of the axis of the cylinder, the other a uniform velocity in a circle perpendicular to the axis. In a somewhat analogous fashion, the smaller ciliated organisms, such as the ciliate and flagellate Infusoria, the Rotifers, the swarm-spores of various Protists, and so forth, have a tendency to combine a direct with a revolving path in their ordinary locomotion. The means of locomotion which they possess in their cilia are at best somewhat primitive and inefficient; they have no apparent means of steering, or modifying their direction; and, if their course tended to swerve ever so little to one side, the result would be to bring them round and round again in an approximately circular path (such as a man astray on the prairie is said to follow), with little or no progress in a definite longitudinal direction. But as a matter of fact, either through the direct action of their cilia or by reason of a more or less unsymmetrical form of the body, all these creatures tend more or less to *rotate* about their long axis while they swim. And this axial rotation, just as in the case of a rifle-bullet, causes their natural swerve, which is always in the same direction as regards their own bodies, to be in a continually changing direction as regards space: in short, to make a spiral course around, and more or less approximate to, a straight axial line.
-
-.. folio:: p. 493
-   :page: 493
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

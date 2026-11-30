@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. VIII
 :order: 8
 :folio: pp. 346–410
+:folios: pp. 346–410, p. 361, p. 362
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_08:
@@ -146,9 +147,6 @@ The area of the portion *PMN*
 
 | = ½\ *a*\ :sup:`2`\ (cot\ :sup:`2` θ − (cos\ :sup:`3` θ)/(sin θ)).
 
-.. folio:: p. 361
-   :page: 361
-
 And the area of the portion *PNA*
 
 | = ½\ *a*\ :sup:`2`\ (π/2 − θ) − ½\ *ON* ⋅ *NP*
@@ -187,9 +185,6 @@ We may solve this equation by constructing a table (of which the following is a 
         38′   ·7854   ·6045   1·4478    1·2671     ·0002
         39′   ·7854   ·6048   1·4469    1·2661    −·0002
         40′   ·7854   ·6051   1·4460    1·2652    −·0005
-
-.. folio:: p. 362
-   :page: 362
 
 We see accordingly that the equation is solved (as accurately as need be) when θ is an angle somewhat over 34° 38′, or say 34° 38½′. That is to say, a quadrant of a circle is bisected by a circular arc cutting the side and the periphery of the quadrant at right angles, when the arc is such as to include (90° − 34° 38′), i.e. 55° 22′ of the quadrantal arc.
 
@@ -610,9 +605,6 @@ A curious and beautiful case, apparently aberrant but which would doubtless be f
 ----
 
 The foregoing account deals only with a few elementary phenomena, and may seem to fall far short of an attempt to deal in general with “the forms of tissues.” But it is the principle involved, and not its ultimate and very complex results, that we can alone [p. 410] attempt to grapple with. The stock-in-trade of mathematical physics, in all the subjects with which that science deals, is for the most part made up of simple, or simplified, cases of phenomena which in their actual and concrete manifestations are usually too complex for mathematical analysis; and when we attempt to apply its methods to our biological and histological phenomena, in a preliminary and elementary way, we need not wonder if we be limited to illustrations which are obviously of a simple kind, and which cover but a small part of the phenomena with which the histologist has become familiar. But it is only relatively that these phenomena to which we have found the method applicable are to be deemed simple and few. They go already far beyond the simplest phenomena of all, such as we see in the dividing Protococcus, and in the first stages, two-celled or four-celled, of the segmenting egg. They carry us into stages where the cells are already numerous, and where the whole conformation has become by no means easy to depict or visualise, without the help and guidance which the phenomena of surface-tension, the laws of equilibrium and the principle of minimal areas are at hand to supply. And so far as we have gone, and so far as we can discern, we see no sign of the guiding principles failing us, or of the simple laws ceasing to hold good.
-
-.. folio:: p. 411
-   :page: 411
 
 Authorial Endnotes (1917 Edition)
 ---------------------------------

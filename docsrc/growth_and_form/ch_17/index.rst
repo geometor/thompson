@@ -3,6 +3,7 @@
 :breadcrumb_title: Ch. XVII
 :order: 17
 :folio: pp. 719–779
+:folios: pp. 719–779, p. 778
 :tracks: English: index | Summary: summary | Notes: notes
 
 .. _growth-and-form-ch_17:
@@ -474,9 +475,6 @@ Let us imagine a common “round” fish, and a common “flat” fish, such as 
 Simple Cartesian co-ordinates will not suffice very well to compare the haddock with the plaice, for the deformation undergone by the former in comparison with the latter is more on the lines of that by which we have compared our Antigonia with our Polyprion; that is to say, the expansion is greater towards the middle of the fish’s length, and dwindles away towards either end. But again simplifying our illustration to the utmost, and being content with a rough comparison, we may assert that, when haddock and plaice are brought to the same standard of length, we can inscribe them both (approximately) in rectangular co-ordinate networks, such that *Y* in the plaice is about twice as great as *y* in the haddock. But if the volumes of the two fishes be equal, this is as much as to say that *xyz* in the one case (or rather the summation of all these values) is equal to *XYZ* in the other; and therefore (since *X* = *x*, and *Y* = 2\ *y*), it follows that *Z* = *z*\ /2. When we have drawn our vertical transverse section of the haddock (or projected that fish in the *yz* plane), we have reason accordingly to anticipate that we can draw a similar projection (or section) of the plaice by simply doubling the *y*’s and halving the *z*’s: and, very approximately, this turns out to be the case. The plaice is (in round numbers) just about twice as broad and also just about half as thick as the haddock; and therefore the ratio of breadth to thickness (or *y* to *z*) is just about four times as great in the one case as in the other.
 
 It is true that this simple, or simplified, illustration carries us but a very little way, and only half prepares us for much greater complications. For instance, we have no right or reason to presume that the equality of weights, or volumes, is a common, much less a general rule. And again, in all cases of more complex deformation, such as that by which we have compared Diodon with the sunfish, we must be prepared for very much more [p. 777] recondite methods of comparison and analysis, leading doubtless to very much more complicated results. In this last case, of Diodon and the sunfish, we have seen that the vertical *expansion* of the latter as compared with the former fish, increases rapidly as we go backwards towards the tail; but we can by no means say that the lateral *compression* increases in like proportion. If anything, it would seem that the said expansion and compression tend to vary inversely; for the Diodon is very thick in front and greatly thinned away behind, while the flattened sunfish is more nearly of the same thickness all the way along. Interesting as the whole subject is we must meanwhile leave it alone; recognising, however, that if the difficulties of description and representation could be overcome, it is by means of such co-ordinates in space that we should at last obtain an adequate and satisfying picture of the processes of deformation and of the directions of growth [#fn663]_.
-
-.. folio:: p. 778
-   :page: 778
 
 .. _thompson-1917-epilogue:
 
