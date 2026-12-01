@@ -5,6 +5,7 @@
 :folio: pp. 50–155
 :folios: pp. 50–155, p. 82, p. 92, p. 96, p. 99, p. 103, p. 141, p. 142
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Analyzes temporal growth velocity curves, sigmoid trajectories, and differential directional growth rates as the ontogenetic drivers of biological shape change.
 
 .. _growth-and-form-ch_03:
 .. _growth-and-form-ch_03-en:

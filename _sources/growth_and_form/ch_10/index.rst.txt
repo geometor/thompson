@@ -5,6 +5,7 @@
 :folio: pp. 488–492
 :folios: pp. 488–492
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Analyzes helical spiral thickenings in plant vessels and Spirogyra chloroplasts as cylindrical geodesics minimizing elastic bending energy.
 
 .. _growth-and-form-ch_10:
 .. _growth-and-form-ch_10-en:

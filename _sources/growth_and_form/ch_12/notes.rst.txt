@@ -26,4 +26,4 @@ Structured Concordance Loci in This Chapter
    Shows how discrete fluid droplet extrusions generate linear, alternating, and equiangular chambered foraminiferal tests.
    *Algebraic Invariants:* ``Discrete gnomonic ratio`` · ``Geometric volume ratio``
 
-   * **geometor/euclid** (*Book IX, Prop. 35 (Sum of Geometric Progression)*): Pulsatile extrusion of successive chambers in Nodosaria, Textularia, and Rotalia forms discrete geometric sequences.
+   * **geometor/euclid** (:ref:`Book IX, Prop. 35 <euclid:ix.35>`, Sum of Geometric Progression): Pulsatile extrusion of successive chambers in Nodosaria, Textularia, and Rotalia forms discrete geometric sequences.

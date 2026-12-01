@@ -5,6 +5,7 @@
 :folio: pp. v–vi
 :folios: pp. v–vi, p. xvi, pp. 1–15
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Establishes the philosophical and physical foundations of mathematical morphology, framing every living organism as a diagram of physical forces acting through space and time.
 
 .. _growth-and-form-ch_01:
 .. _growth-and-form-ch_01-en:
