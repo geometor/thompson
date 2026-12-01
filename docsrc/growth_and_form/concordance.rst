@@ -46,7 +46,7 @@ Principle of Similitude, Galileo's Square-Cube Law, and Scale Regimes
 | **Summary:** Demonstrates why gravity governs terrestrial vertebrates (L³), surface tension and viscosity govern protists and cells (L² and L¹), and Brownian agitation rules bacteria.
 
 * **Exact Invariants:** ``S / S₀ = (L / L₀)²``, ``V / V₀ = (L / L₀)³``, ``S / V ∝ L⁻¹``
-* **geometor/euclid** (*Book VI, Def. 1 & Props. 19–20; Book XI, Prop. 33*): Duplicate ratio of areas (L²) and triplicate ratio of similar solids (L³) supply the exact geometric basis for Galileo's scaling bounds.
+* **geometor/euclid** (:ref:`Book VI, Def. 1 <euclid:vi.def.1>` & :ref:`Props. 19 <euclid:vi.19>`–:ref:`20 <euclid:vi.20>`; :ref:`Book XI, Prop. 33 <euclid:xi.33>`): Duplicate ratio of areas (L²) and triplicate ratio of similar solids (L³) supply the exact geometric basis for Galileo's scaling bounds.
 * **geometor/elements** (*Book VI Similitude DAG*): Formalizes proportional scaling of similar rectilinear and solid figures.
 * **Jay Hambidge (1919–1920):** The Diagonal (1919–1920), Lesson I — invariance of proportional shape versus absolute linear scale
 
@@ -59,7 +59,7 @@ Growth Velocity Curves, Sigmoid Trajectories, and Differential Growth Gradients
 | **Summary:** Analyzes growth velocity curves, Quetelet's stature data, and unequal directional growth rates as the ontogenetic driver of morphological deformation.
 
 * **Exact Invariants:** ``dL/dt``, ``dx/dt ≠ dy/dt``, ``Sigmoid autocatalytic curve``
-* **geometor/euclid** (*Book V (Theory of Abstract Proportions)*): Eudoxian proportional ratios govern differential growth velocities dx/dt and dy/dt across distinct anatomical dimensions.
+* **geometor/euclid** (:ref:`Book V <euclid:book-v>`, Theory of Abstract Proportions): Eudoxian proportional ratios govern differential growth velocities dx/dt and dy/dt across distinct anatomical dimensions.
 * **Jay Hambidge (1919–1920):** The Diagonal (1919–1920) — proportional growth ratios and dynamic progression curves
 
 .. _concordance-cell-internal-mitosis-field:
@@ -131,7 +131,7 @@ Sachs's Orthogonal Law, Errera's Minimal-Area Partitions, and Embryonic Cleavage
 | **Summary:** Demonstrates that embryonic cell cleavage planes obey physical minimal-surface laws (Errera) and rectangular intersection (Sachs).
 
 * **Exact Invariants:** ``Orthogonal trajectories``, ``Minimal partition area``
-* **geometor/euclid** (*Book I, Def. 10 (Right Angles & Perpendicularity)*): Sachs's law of orthogonal partition (90° intersections) governs dividing cellular blastomeres as minimal area partitions.
+* **geometor/euclid** (:ref:`Book I, Def. 10 <euclid:i.def.10>`, Right Angles & Perpendicularity): Sachs's law of orthogonal partition (90° intersections) governs dividing cellular blastomeres as minimal area partitions.
 
 .. _concordance-radiolaria-platonic-skeletons:
 
@@ -142,7 +142,7 @@ Sponge Spicules, Haeckel's Polyhedral Radiolaria, Euler's Formula, and Cell Geod
 | **Summary:** Proves via Euler's theorem that no spherical radiolarian mesh can consist solely of hexagons, and explains tetrahedral/octahedral/icosahedral baskets via symmetrical soap-film partitions.
 
 * **Exact Invariants:** ``V - E + F = 2``, ``∑ (6 - k) F_k = 12 (3-valent spherical net)``
-* **geometor/euclid** (*Book XIII, Props. 13–18 (Construction & Exhaustion of the Five Regular Solids)*): Critiques Haeckel's claim of true hexagonal/octagonal regular lattices on spheres via Euler's polyhedral theorem (12 pentagons mandatory in hexagonal fullerene/radiolarian cages, e.g. Aulonia hexagona).
+* **geometor/euclid** (:ref:`Book XIII <euclid:book-xiii>`, :ref:`Props. 13 <euclid:xiii.13>`–:ref:`18 <euclid:xiii.18>`, Construction & Exhaustion of the Five Regular Solids): Critiques Haeckel's claim of true hexagonal/octagonal regular lattices on spheres via Euler's polyhedral theorem (12 pentagons mandatory in hexagonal fullerene/radiolarian cages, e.g. Aulonia hexagona).
 * **geometor/pacioli** (*De Divina Proportione, Skeletal Polyhedra Plates*): Callimitra and Challenger radiolarian frames physically instantiate skeletal wire-frame polyhedra via adsorbed siliceous deposition along Plateau film edges.
 * **Jay Hambidge (1919–1920):** Dynamic Symmetry: The Greek Vase (1920) — icosahedral/dodecahedral √5 proportions in nature
 
@@ -155,7 +155,7 @@ Cylindrical Geodesics, Elastic Bending Energy, and Plant Thickenings
 | **Summary:** Formulates plant vessel spiral thickenings and Spirogyra ribbons as shortest paths (geodesics) minimizing elastic bending energy.
 
 * **Exact Invariants:** ``Geodesic curvature κ_g = 0``, ``Helical pitch angle``
-* **geometor/euclid** (*Book XI (Geometry of Cylinders and Helices)*): Helical bands in xylem vessels and Spirogyra chloroplasts minimize elastic strain energy along cylindrical geodesics.
+* **geometor/euclid** (:ref:`Book XI <euclid:book-xi>`, Geometry of Cylinders and Helices): Helical bands in xylem vessels and Spirogyra chloroplasts minimize elastic strain energy along cylindrical geodesics.
 
 .. _concordance-equiangular-spiral-gnomon:
 
@@ -166,7 +166,7 @@ Spira Mirabilis, Hero's Theory of the Gnomon, Golden Triangles, and Turbinated S
 | **Summary:** Reveals why Nautilus, ammonites, gastropods, foraminifera, claws, and horns all obey the equiangular spiral: accretion of dead shell or horn at a growing margin without changing shape is mathematically equivalent to gnomonic self-similarity.
 
 * **Exact Invariants:** ``r = a e^(θ cot α)``, ``φ² = φ + 1``, ``φ = (1 + √5)/2``
-* **geometor/euclid** (*Book II, Def. 2 & Prop. 11; Book IV, Prop. 10; Book VI, Prop. 30*): Generalizes Euclid's parallelogrammic gnomon (II Def. 2) via Hero Def. 58 to the whirling-square golden rectangle (II.11, VI.30) and the 36°–72°–72° golden triangle (IV.10).
+* **geometor/euclid** (:ref:`Book II, Def. 2 <euclid:ii.def.2>` & :ref:`Prop. 11 <euclid:ii.11>`; :ref:`Book IV, Prop. 10 <euclid:iv.10>`; :ref:`Book VI, Prop. 30 <euclid:vi.30>`): Generalizes Euclid's parallelogrammic gnomon (:ref:`II Def. 2 <euclid:ii.def.2>`) via Hero *Definitiones* 58 to the whirling-square golden rectangle (:ref:`II.11 <euclid:ii.11>`, :ref:`VI.30 <euclid:vi.30>`) and the 36°–72°–72° golden triangle (:ref:`IV.10 <euclid:iv.10>`).
 * **geometor/aristotle** (*Categories 15a29–33*): Recovers Aristotle's law that gnomonic accretion increases magnitude without altering form (αὐξάνεται μὲν, ἀλλοιοῦται δ' οὔ).
 * **geometor/divine** (*Golden Ratio φ = (1 + √5)/2 & Gnomonic Chains*): Thompson's Figs. 252 and 254 provide the classical morphological realization of recursive φ gnomons.
 * **Jay Hambidge (1919–1920):** The Diagonal (1919–1920), Lesson I & Whirling Squares — direct citation of logarithmic shell growth and square gnomons of the φ rectangle
@@ -180,7 +180,7 @@ Pulsatile Chamber Accretion and Geometric Progressions in Foraminifera
 | **Summary:** Shows how discrete fluid droplet extrusions generate linear, alternating, and equiangular chambered foraminiferal tests.
 
 * **Exact Invariants:** ``Discrete gnomonic ratio``, ``Geometric volume ratio``
-* **geometor/euclid** (*Book IX, Prop. 35 (Sum of Geometric Progression)*): Pulsatile extrusion of successive chambers in Nodosaria, Textularia, and Rotalia forms discrete geometric sequences.
+* **geometor/euclid** (:ref:`Book IX, Prop. 35 <euclid:ix.35>`, Sum of Geometric Progression): Pulsatile extrusion of successive chambers in Nodosaria, Textularia, and Rotalia forms discrete geometric sequences.
 
 .. _concordance-horns-teeth-tusks-torsion:
 
@@ -191,7 +191,7 @@ Differential Accretion, Conical Envelopes, and 3D Spatial Torsion
 | **Summary:** Extends gnomonic accretion to 3D horns, teeth, and tusks where unequal growth rates across the generative margin induce curvature and torsion.
 
 * **Exact Invariants:** ``Spatial torsion τ``, ``Differential marginal growth``
-* **geometor/euclid** (*Book XII (Pyramids, Cones, and Space Curves)*): Moseley's equations of horn curves combine transverse taper with longitudinal curvature and spatial torsion.
+* **geometor/euclid** (:ref:`Book XII <euclid:book-xii>`, Pyramids, Cones, and Space Curves): Moseley's equations of horn curves combine transverse taper with longitudinal curvature and spatial torsion.
 
 .. _concordance-phyllotaxis-fibonacci-tait:
 

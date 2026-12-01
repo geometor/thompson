@@ -5,6 +5,8 @@
 :folio: pp. 346–410
 :folios: pp. 346–410, p. 361, p. 362
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Extends minimal-surface partition laws—Sachs's orthogonal intersections and Errera's minimal partitions—to embryonic cleavage planes and dividing plant tissues.
+:card_image: _static/figures/fig_plateau_fermat_hex.svg
 
 .. _growth-and-form-ch_08:
 .. _growth-and-form-ch_08-en:

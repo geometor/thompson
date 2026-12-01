@@ -5,6 +5,7 @@
 :folio: pp. 277–292
 :folios: pp. 277–292
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Examines Gibbs-Thomson interfacial adsorption thermodynamics to explain how cell membranes, pellicles, and localized mineral deposits arise along fluid boundaries.
 
 .. _growth-and-form-ch_06:
 .. _growth-and-form-ch_06-en:

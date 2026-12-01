@@ -5,6 +5,7 @@
 :folio: pp. 652–669
 :folios: pp. 652–669
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Derives conical, oval, and pyriform avian egg shapes from peristaltic oviduct pressures acting on elastic membranes under hydrostatic equilibrium.
 
 .. _growth-and-form-ch_15:
 .. _growth-and-form-ch_15-en:

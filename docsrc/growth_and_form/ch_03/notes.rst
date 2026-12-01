@@ -27,5 +27,5 @@ Structured Concordance Loci in This Chapter
    Analyzes growth velocity curves, Quetelet's stature data, and unequal directional growth rates as the ontogenetic driver of morphological deformation.
    *Algebraic Invariants:* ``dL/dt`` · ``dx/dt ≠ dy/dt`` · ``Sigmoid autocatalytic curve``
 
-   * **geometor/euclid** (*Book V (Theory of Abstract Proportions)*): Eudoxian proportional ratios govern differential growth velocities dx/dt and dy/dt across distinct anatomical dimensions.
+   * **geometor/euclid** (:ref:`Book V <euclid:book-v>`, Theory of Abstract Proportions): Eudoxian proportional ratios govern differential growth velocities dx/dt and dy/dt across distinct anatomical dimensions.
    * *Dynamic Symmetry Parallel:* The Diagonal (1919–1920) — proportional growth ratios and dynamic progression curves

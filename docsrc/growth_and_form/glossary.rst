@@ -27,7 +27,7 @@ Morphological & Geometric Glossary
 
 .. _term-commensurable-in-square:
 
-**δυνάμει σύμμετροι (dynamei symmetroi)** (Greek (Euclid Book X, Def. 2) · *Commensurable in Square / Commensurable in Power*)
+**δυνάμει σύμμετροι (dynamei symmetroi)** (Greek (:ref:`Euclid Book X, Def. 2 <euclid:x.def.2>`) · *Commensurable in Square / Commensurable in Power*)
    Magnitudes whose linear lengths are irrational with respect to one another (such as 1 and √2, √3, √5) yet whose squares (quadrances) have exact integer ratios (1 : 2 : 3 : 4 : 5). Identified by Jay Hambidge (1919–1920) as the exact classical origin of 'Dynamic Symmetry'.
 
 .. _term-divergence-angle:
@@ -58,12 +58,12 @@ Morphological & Geometric Glossary
 .. _term-gnomon:
 
 **γνώμων (gnōmōn)** (Greek · *Gnomon / Self-Similar Growth Increment*)
-   Originally the carpenter's L-square surrounding a square to make a larger square (Aristotle, Categories 15a30; Euclid II Def. 2), generalized by Hero of Alexandria (Def. 58) and D'Arcy Thompson (Ch. XI, p. 509) to any figure whose addition to a given figure leaves the composite figure geometrically similar to the original.
+   Originally the carpenter's L-square surrounding a square to make a larger square (Aristotle, Categories 15a30; :ref:`Euclid II Def. 2 <euclid:ii.def.2>`), generalized by Hero of Alexandria (*Definitiones* 58) and D'Arcy Thompson (Ch. XI, p. 509) to any figure whose addition to a given figure leaves the composite figure geometrically similar to the original.
 
 .. _term-golden-triangle:
 
-**Golden / Sublime Triangle (Euclid IV.10)** (English / Euclidean · *36°–72°–72° Isosceles Triangle*)
-   The isosceles triangle constructed in Euclid Elements IV.10 whose base angles are double the vertical angle (72°, 72°, 36°) and whose leg-to-base ratio is φ. Bisecting a base angle partitions it into a similar 36°–72°–72° triangle and an obtuse 108°–36°–36° gnomon (Ch. XI, Fig. 254).
+**Golden / Sublime Triangle** (:ref:`Euclid IV.10 <euclid:iv.10>`) (English / Euclidean · *36°–72°–72° Isosceles Triangle*)
+   The isosceles triangle constructed in :ref:`Euclid Elements IV.10 <euclid:iv.10>` whose base angles are double the vertical angle (72°, 72°, 36°) and whose leg-to-base ratio is φ. Bisecting a base angle partitions it into a similar 36°–72°–72° triangle and an obtuse 108°–36°–36° gnomon (Ch. XI, Fig. 254).
 
 .. _term-maraldi-angle:
 
@@ -108,7 +108,7 @@ Morphological & Geometric Glossary
 .. _term-quadrance:
 
 **Quadrance** (English (Rational Trigonometry) · *Q(A, B) = (x₂ - x₁)² + (y₂ - y₁)²*)
-   Squared Euclidean distance—corresponding directly to Greek dynamis ('square/power', Euclid Book X). In Hambidge's root rectangles (1 × √n), the linear sides are irrational for n = 2, 3, 5, whereas their side quadrances are the consecutive integers Q = 1, 2, 3, 4, 5.
+   Squared Euclidean distance—corresponding directly to Greek dynamis ('square/power', :ref:`Euclid Book X <euclid:book-x>`). In Hambidge's root rectangles (1 × √n), the linear sides are irrational for n = 2, 3, 5, whereas their side quadrances are the consecutive integers Q = 1, 2, 3, 4, 5.
 
 .. _term-reciprocal-rectangle:
 
@@ -128,7 +128,7 @@ Morphological & Geometric Glossary
 .. _term-similitude:
 
 **Principle of Similitude** (English · *Dimensional Scaling of Similar Figures*)
-   The fundamental law of Chapter II (after Euclid VI, Galileo, and Newton): in geometrically similar bodies scaled by linear factor L, areas (surface tension, muscle cross-section, wing area, intestinal absorption) vary as L², whereas volumes and weights (gravity, inertia, metabolic mass) vary as L³.
+   The fundamental law of Chapter II (after :ref:`Euclid Book VI <euclid:book-vi>`, Galileo, and Newton): in geometrically similar bodies scaled by linear factor L, areas (surface tension, muscle cross-section, wing area, intestinal absorption) vary as L², whereas volumes and weights (gravity, inertia, metabolic mass) vary as L³.
 
 .. _term-spicule:
 

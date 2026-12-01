@@ -27,6 +27,6 @@ Structured Concordance Loci in This Chapter
    Proves via Euler's theorem that no spherical radiolarian mesh can consist solely of hexagons, and explains tetrahedral/octahedral/icosahedral baskets via symmetrical soap-film partitions.
    *Algebraic Invariants:* ``V - E + F = 2`` · ``∑ (6 - k) F_k = 12 (3-valent spherical net)``
 
-   * **geometor/euclid** (*Book XIII, Props. 13–18 (Construction & Exhaustion of the Five Regular Solids)*): Critiques Haeckel's claim of true hexagonal/octagonal regular lattices on spheres via Euler's polyhedral theorem (12 pentagons mandatory in hexagonal fullerene/radiolarian cages, e.g. Aulonia hexagona).
+   * **geometor/euclid** (:ref:`Book XIII <euclid:book-xiii>`, :ref:`Props. 13 <euclid:xiii.13>`–:ref:`18 <euclid:xiii.18>`, Construction & Exhaustion of the Five Regular Solids): Critiques Haeckel's claim of true hexagonal/octagonal regular lattices on spheres via Euler's polyhedral theorem (12 pentagons mandatory in hexagonal fullerene/radiolarian cages, e.g. Aulonia hexagona).
    * **geometor/pacioli** (*De Divina Proportione, Skeletal Polyhedra Plates*): Callimitra and Challenger radiolarian frames physically instantiate skeletal wire-frame polyhedra via adsorbed siliceous deposition along Plateau film edges.
    * *Dynamic Symmetry Parallel:* Dynamic Symmetry: The Greek Vase (1920) — icosahedral/dodecahedral √5 proportions in nature

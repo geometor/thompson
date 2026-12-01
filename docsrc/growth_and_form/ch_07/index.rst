@@ -5,6 +5,8 @@
 :folio: pp. 293–345
 :folios: pp. 293–345
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Establishes Plateau's 120-degree triple junctions, Maraldi's tetrahedral honeycomb angle, and Lord Kelvin's minimal-area tetrakaidecahedron as the governing geometry of cellular froths.
+:card_image: _static/figures/fig_maraldi_honeycomb.svg
 
 .. _growth-and-form-ch_07:
 .. _growth-and-form-ch_07-en:

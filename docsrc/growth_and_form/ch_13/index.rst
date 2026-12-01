@@ -5,6 +5,7 @@
 :folio: pp. 612–634
 :folios: pp. 612–634
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Extends gnomonic differential growth to three-dimensional vertebrate horns, teeth, and tusks where unequal marginal growth induces spatial curvature and helicoidal torsion.
 
 .. _growth-and-form-ch_13:
 .. _growth-and-form-ch_13-en:

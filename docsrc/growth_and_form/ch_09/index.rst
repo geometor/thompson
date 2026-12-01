@@ -5,6 +5,8 @@
 :folio: pp. 411–487
 :folios: pp. 411–487, p. 484
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Explains sponge spicules and polyhedral Radiolaria skeletons through interfacial film deposition and proves via Euler's polyhedral theorem why hexagonal spherical meshes require twelve pentagons.
+:card_image: _static/figures/fig_kelvin_tetrakaidecahedron.svg
 
 .. _growth-and-form-ch_09:
 .. _growth-and-form-ch_09-en:

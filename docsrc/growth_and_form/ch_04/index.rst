@@ -5,6 +5,7 @@
 :folio: pp. 156–200
 :folios: pp. 156–200
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Interprets intracellular architecture, mitotic spindles, centrosomes, and karyokinetic asters as physical tension fields and dynamic force lines in protoplasmic colloids.
 
 .. _growth-and-form-ch_04:
 .. _growth-and-form-ch_04-en:
