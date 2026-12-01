@@ -5,6 +5,8 @@
 :folio: pp. 635–651
 :folios: pp. 635–651
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Demystifies botanical phyllotaxis and Fibonacci parastichies through cylindrical packing lattices, continued fractions, and golden-angle divergence without mystical teleology.
+:card_image: _static/figures/fig_phyllotaxis_parastichy.svg
 
 .. _growth-and-form-ch_14:
 .. _growth-and-form-ch_14-en:

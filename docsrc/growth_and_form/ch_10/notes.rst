@@ -26,4 +26,4 @@ Structured Concordance Loci in This Chapter
    Formulates plant vessel spiral thickenings and Spirogyra ribbons as shortest paths (geodesics) minimizing elastic bending energy.
    *Algebraic Invariants:* ``Geodesic curvature κ_g = 0`` · ``Helical pitch angle``
 
-   * **geometor/euclid** (*Book XI (Geometry of Cylinders and Helices)*): Helical bands in xylem vessels and Spirogyra chloroplasts minimize elastic strain energy along cylindrical geodesics.
+   * **geometor/euclid** (:ref:`Book XI <euclid:book-xi>`, Geometry of Cylinders and Helices): Helical bands in xylem vessels and Spirogyra chloroplasts minimize elastic strain energy along cylindrical geodesics.

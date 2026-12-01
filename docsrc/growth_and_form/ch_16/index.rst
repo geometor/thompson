@@ -5,6 +5,8 @@
 :folio: pp. 670–718
 :folios: pp. 670–718
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Demonstrates mechanical efficiency in vertebrate skeletons, matching cancellous femur trabeculae and cantilevered backbones to Culmann's orthogonal stress trajectories and truss diagrams.
+:card_image: _static/figures/fig_culmann_femur_trajectories.svg
 
 .. _growth-and-form-ch_16:
 .. _growth-and-form-ch_16-en:

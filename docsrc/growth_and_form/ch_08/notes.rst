@@ -26,4 +26,4 @@ Structured Concordance Loci in This Chapter
    Demonstrates that embryonic cell cleavage planes obey physical minimal-surface laws (Errera) and rectangular intersection (Sachs).
    *Algebraic Invariants:* ``Orthogonal trajectories`` · ``Minimal partition area``
 
-   * **geometor/euclid** (*Book I, Def. 10 (Right Angles & Perpendicularity)*): Sachs's law of orthogonal partition (90° intersections) governs dividing cellular blastomeres as minimal area partitions.
+   * **geometor/euclid** (:ref:`Book I, Def. 10 <euclid:i.def.10>`, Right Angles & Perpendicularity): Sachs's law of orthogonal partition (90° intersections) governs dividing cellular blastomeres as minimal area partitions.

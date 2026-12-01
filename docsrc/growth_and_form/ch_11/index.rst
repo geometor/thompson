@@ -5,6 +5,8 @@
 :folio: pp. 493–586
 :folios: pp. 493–586, p. 523, p. 540, p. 541, p. 544, p. 546, p. 559, p. 564
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Presents the equiangular logarithmic spiral and Hero's generalized gnomon as the mathematical law of shell, horn, and claw accretion that grows in magnitude without altering form.
+:card_image: _static/figures/fig_golden_gnomon_spiral.svg
 
 .. _growth-and-form-ch_11:
 .. _growth-and-form-ch_11-en:

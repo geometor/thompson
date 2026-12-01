@@ -5,6 +5,8 @@
 :folio: pp. 587–611
 :folios: pp. 587–611, p. 598, p. 601
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Examines discrete chambered shell accretion in the Foraminifera, demonstrating how pulsatile fluid extrusions generate linear, alternating, and logarithmic geometric progressions.
+:card_image: _static/figures/fig_nautilus_chambered_spiral.svg
 
 .. _growth-and-form-ch_12:
 .. _growth-and-form-ch_12-en:

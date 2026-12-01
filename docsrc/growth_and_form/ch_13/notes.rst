@@ -26,4 +26,4 @@ Structured Concordance Loci in This Chapter
    Extends gnomonic accretion to 3D horns, teeth, and tusks where unequal growth rates across the generative margin induce curvature and torsion.
    *Algebraic Invariants:* ``Spatial torsion τ`` · ``Differential marginal growth``
 
-   * **geometor/euclid** (*Book XII (Pyramids, Cones, and Space Curves)*): Moseley's equations of horn curves combine transverse taper with longitudinal curvature and spatial torsion.
+   * **geometor/euclid** (:ref:`Book XII <euclid:book-xii>`, Pyramids, Cones, and Space Curves): Moseley's equations of horn curves combine transverse taper with longitudinal curvature and spatial torsion.

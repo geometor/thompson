@@ -5,6 +5,8 @@
 :folio: pp. 16–49
 :folios: pp. 16–49
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Develops the Principle of Similitude and Galileo's Square-Cube Law, showing how scale separates gravity-ruled vertebrates from capillary-dominated cells and Brownian microbes.
+:card_image: _static/figures/fig_galileo_scaling.svg
 
 .. _growth-and-form-ch_02:
 .. _growth-and-form-ch_02-en:

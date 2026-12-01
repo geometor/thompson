@@ -5,6 +5,8 @@
 :folio: pp. 719–779
 :folios: pp. 719–779, p. 778
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Crowns On Growth and Form with the Theory of Transformations, showing how smooth affine, radial, and coaxial coordinate deformations relate entire organic genera as geometric wholes.
+:card_image: _static/figures/fig_transform_coaxial_mesh.svg
 
 .. _growth-and-form-ch_17:
 .. _growth-and-form-ch_17-en:

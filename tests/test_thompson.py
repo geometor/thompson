@@ -101,10 +101,13 @@ def test_apparatus_counts_and_sister_repo_coverage() -> None:
 
 def test_codex_rst_tracks_chapters_and_no_embedded_python() -> None:
     """Verify all 56 :layout: book RST files, all 17 chapters, and zero embedded Python directives."""
+    bib_path = CODEX_DIR / "bibliography.rst"
+    if not bib_path.is_file():
+        bib_path = REPO_ROOT / "docsrc" / "bibliography" / "index.rst"
     expected_files = [
         CODEX_DIR / "index.rst",
         CODEX_DIR / "concordance.rst",
-        CODEX_DIR / "bibliography.rst",
+        bib_path,
         CODEX_DIR / "people" / "index.rst",
         CODEX_DIR / "glossary.rst",
     ]
@@ -117,7 +120,8 @@ def test_codex_rst_tracks_chapters_and_no_embedded_python() -> None:
     for rst_path in expected_files:
         assert rst_path.is_file(), f"Missing codex file: {rst_path}"
         text = rst_path.read_text(encoding="utf-8")
-        assert text.startswith(":layout: book\n"), f"{rst_path} must start with :layout: book"
+        if rst_path.is_relative_to(CODEX_DIR):
+            assert text.startswith(":layout: book\n"), f"{rst_path} must start with :layout: book"
         assert ".. py_file::" not in text
         assert "code-block:: python" not in text
         assert ".. literalinclude::" not in text

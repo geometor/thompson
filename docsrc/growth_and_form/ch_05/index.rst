@@ -5,6 +5,7 @@
 :folio: pp. 201–276
 :folios: pp. 201–276
 :tracks: English: index | Summary: summary | Notes: notes
+:excerpt: Applies capillary surface tension and the Laplace-Young law to solitary unicellular organisms, classifying them through Plateau and Delaunay surfaces of constant mean curvature.
 
 .. _growth-and-form-ch_05:
 .. _growth-and-form-ch_05-en:
