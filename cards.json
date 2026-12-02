@@ -3092,7 +3092,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/thompson/sources/",
       "kicker": "GEOMETOR • thompson",
-      "description_source": "empty",
+      "description": "On Growth and Form is transcribed directly from Public Domain archival scans indexed in resources/growth_and_form/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
