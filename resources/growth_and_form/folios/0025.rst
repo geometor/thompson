@@ -1,0 +1,27 @@
+:folio: 0025
+:page: 4
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_01
+:section: Chapter I: Introductory
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+*phénomènes de la Vie* [#fn4]_, and abides in much of modern physiology [#fn5]_. Inherited from Hegel, it dominated Oken’s *Naturphilosophie* and lingered among his later disciples, who were wont to liken the course of organic evolution not to the straggling branches of a tree, but to the building of a temple, divinely planned, and the crowning of it with its polished minarets [#fn6]_.
+
+It is retained, somewhat crudely, in modern embryology, by those who see in the early processes of growth a significance “rather prospective than retrospective,” such that the embryonic phenomena must be “referred directly to their usefulness in building the body of the future animal [#fn7]_”:—which is no more, and no less, than to say, with Aristotle, that the organism is the τέλος, or final cause, of its own processes of generation and development. It is writ large in that Entelechy [#fn8]_ which Driesch rediscovered, and which he made known to many who had neither learned of it from Aristotle, nor studied it with Leibniz, nor laughed at it with Voltaire. And, though it is in a very curious way, we are told that teleology was “refounded, reformed or rehabilitated [#fn9]_” by Darwin’s theory of natural selection, whereby “every variety of form and colour was urgently and absolutely called upon to produce its title to existence either as an active useful agent, or as a survival” of such active usefulness in the past. But in this last, and very important case, we have reached a “teleology” without a τέλος,
+
+----
+
+.. [#fn4] **[Note 4]** Cf. p. 162. “La force vitale dirige des phénomènes qu’elle ne produit pas: les agents physiques produisent des phénomènes qu’ils ne dirigent pas.”
+
+.. [#fn5] **[Note 5]** It is now and then conceded with reluctance. Thus Enriques, a learned and philosophic naturalist, writing “della economia di sostanza nelle osse cave” (\ *Arch. f. Entw. Mech.* XX, 1906), says “una certa impronta di teleologismo quà e là è rimasta, mio malgrado, in questo scritto.”
+
+.. [#fn6] **[Note 6]** Cf. Cleland, On Terminal Forms of Life, *J. Anat. and Phys.* XVIII, 1884.
+
+.. [#fn7] **[Note 7]** Conklin, Embryology of Crepidula, *Journ. of Morphol.* XIII, p. 203, 1897; Lillie, F. R., Adaptation in Cleavage, *Woods Holl Biol. Lectures*, pp. 43–67, 1899.
+
+.. [#fn8] **[Note 8]** I am inclined to trace back Driesch’s teaching of Entelechy to no less a person than Melanchthon. When Bacon (\ *de Augm.* IV, 3) states with disapproval that the soul “has been regarded rather as a function than as a substance,” R. L. Ellis points out that he is referring to Melanchthon’s exposition of the Aristotelian doctrine. For Melanchthon, whose view of the peripatetic philosophy had long great influence in the Protestant Universities, affirmed that, according to the true view of Aristotle’s opinion, the soul is not a substance, but an ἑντελέχεια, or *function*. He defined it as δύναμις *quaedam ciens actiones*—a description all but identical with that of Claude Bernard’s “\ *force vitale*.”
+
+.. [#fn9] **[Note 9]** Ray Lankester, *Encycl. Brit.* (9th ed.), art. “Zoology,” p. 806, 1888.

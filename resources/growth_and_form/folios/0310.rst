@@ -1,0 +1,18 @@
+:folio: 0310
+:page: 289
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_06
+:section: Chapter VI: A Note on Adsorption
+:kind: body
+:status: transcribed
+
+By this means Macallum demonstrated some years ago the unexpected presence of accumulations of potassium (i.e. of chloride or other salts of potassium) localised in particular parts of various cells, both solitary cells and tissue cells; and he arrived at the conclusion that the localised accumulations in question were simply evidences of *concentration* of the dissolved potassium salts, formed and localised in accordance with the Gibbs-Thomson law. In other words, these accumulations, occurring as they actually do in connection with various boundary surfaces, are evidence, when they appear irregularly distributed over such a surface, of inequalities in its surface tension [#fn339]_; and we may safely take it that our potassium salts, like inorganic substances in general, tend to *raise* the surface tension, and will therefore be found concentrating at a portion of the surface whose tension is weak [#fn340]_.
+
+In Professor Macallum’s figure (Fig. 98, 1) of the little green alga Pleurocarpus, we see that one side of the cell is beginning to bulge out in a wide convexity. This bulge is, in the first place, a sign of weakened surface tension on one side of the cell, which as a whole had hitherto been a symmetrical cylinder; in the second place, we see that the bulging area corresponds to the position of a great concentration of the potassic salt; while in the third place, from the physiological point of view, we call the phenomenon the first stage in the process of conjugation. In Fig. 98, 2, of Mesocarpus (a close ally of Spirogyra), we see the same phenomenon admirably exemplified in a later stage. From the adjacent cells distinct outgrowths are being emitted, where the surface tension has been weakened: just as the glass-blower warms and softens a small part of his tube to blow out the softened area into a bubble or diverticulum; and in our Mesocarpus cells (besides a certain amount of potassium rendered visible over the boundary which
+
+----
+
+.. [#fn339] **[Note 339]** Cf. Macallum, Presidential Address, Section I, *Brit. Ass. Rep.* (Sheffield), 1910, p. 744.
+
+.. [#fn340] **[Note 340]** In accordance with a simple *corollary* to the Gibbs-Thomson law.

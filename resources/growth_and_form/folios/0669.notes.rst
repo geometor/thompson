@@ -1,0 +1,6 @@
+:folio: 0669
+:page: 648
+:kind: body
+:unit: ch_14
+
+Archival scan ``0669.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n668``, printed p. 648) — *Chapter XIV: On Leaf-Arrangement, or Phyllotaxis*.

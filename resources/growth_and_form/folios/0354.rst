@@ -1,0 +1,17 @@
+:folio: 0354
+:page: 333
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+whether such physical or mechanical pressure, more or less intermittently exercised, could produce the all but perfectly smooth, plane surfaces and the all but perfectly definite and constant angles which characterise the cell, whether it be constructed of wax or papery pulp. It seems more likely that we have to do with a true surface-tension effect; in other words, that the walls assume their configuration when in a semi-fluid state, while the papery pulp is still liquid, or while the wax is warm under the high temperature of the crowded hive [#fn375]_. Under these circumstances, the direct efforts of the wasp or bee may be supposed to be limited to the making of a tubular cell, as thin as the nature of the material permits, and packing these little cells as close as possible together. It is then easily conceivable that the symmetrical tensions of the adjacent films (though somewhat retarded by viscosity) should suffice to bring the whole system into equilibrium, that is to say into the precise configuration which the comb actually presents. In short, the Maraldi pyramids which terminate the bee’s cell are precisely identical with the facets of a rhombic dodecahedron, such as we have assumed to constitute (and which doubtless under certain conditions do constitute) the surfaces of contact in the interior of a mass of soap-bubbles or of uniform parenchymatous cells; and there is every reason to believe that the physical explanation is identical, and not merely mathematically analogous.
+
+The remarkable passage in which Buffon discusses the bee’s cell and the hexagonal configuration in general is of such historical importance, and tallies so closely with the whole trend of our enquiry, that I will quote it in full: “Dirai-je encore un mot; ces cellules des abeilles, tant vantées, tant admirées, me fournissent une preuve de plus contre l’enthousiasme et l’admiration; cette figure, toute géométrique et toute régulière qu’elle nous paraît, et qu’elle est en effet dans la spéculation, n’est ici qu’un résultat mécanique et assez imparfait qui se trouve souvent dans la nature,
+
+----
+
+.. [#fn375] **[Note 375]** Since writing the above, I see that Müllenhoff gives the same explanation, and declares that the waxen wall is actually a *Flüssigkeitshäutchen*, or liquid film.

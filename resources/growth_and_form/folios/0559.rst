@@ -1,0 +1,43 @@
+:folio: 0559
+:page: 538
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 275. An Ammonite, to shew corrugated surface-pattern.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 276.
+
+\(3) If only the outer edge be available, we have the ordinary geometrical problem,—given an arc of an equiangular spiral, to find its pole and spiral angle. The methods we may employ depend (1) on determining directly the position of the pole, and (2) on determining the radius of curvature.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 277.
+
+The first method is theoretically simple, but difficult in practice; for it requires great accuracy in determining the points. Let *AD*, *DB*, be two tangents drawn to the curve. Then a circle drawn through the points *ABD* will pass through the pole *O*; since the angles *OAD*, *OBE* (the supplement of *OBD*), are equal. The point *O* may be determined by the intersection of two such circles; and the angle *DBO* is then the angle, α, required.
+
+Or we may determine, graphically, at two points, the radii of curvature, ρ\ :sub:`1` ρ\ :sub:`2`. Then, if *s* be the length of the arc between them (which may be determined with fair accuracy by rolling the margin of the shell along a ruler)
+
+| cot α = (ρ\ :sub:`1` − ρ\ :sub:`2`)/\ *s*.
+
+| The following method [#fn516]_, given by Blake, will save actual
+| determination of the radii of curvature.
+
+Measure along a tangent to the curve, the distance, *AC*, at which a certain small offset, *CD*, is made by the curve; and from another point *B*, measure the distance at which the curve makes an equal offset. Then, calling the offset μ; the arc *AB*, *s*; and *AC*, *BE*, respectively *x*\ :sub:`1`, *x*\ :sub:`2`, we have
+
+| ρ\ :sub:`1` = (\ *x*\ :sub:`1`\ :sup:`2` + μ\ :sup:`2`)/2μ, approximately,
+
+| and cot α = (\ *x*\ :sub:`2`\ :sup:`2` − *x*\ :sub:`1`\ :sup:`2`)/2μ\ *s*.
+
+Of all these methods by which the mathematical constants, or specific characters, of a given spiral shell may be determined, the only one of which much use has been made is that which Moseley first employed, namely, the simple method of determining
+
+----
+
+.. [#fn516] **[Note 516]** For an example of this method, see Blake, *l.c.* p. 251.

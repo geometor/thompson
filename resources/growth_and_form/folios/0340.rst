@@ -1,0 +1,17 @@
+:folio: 0340
+:page: 319
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+*lines* of contact, representing *surfaces* of contact in the actual spheres or cylinders; and the equal circles of our diagram will be converted into regular and equal hexagons. The angles of these hexagons, at each of which three hexagons meet, are of course angles of 120°. So far as the form is concerned, so long as we are concerned only with a morphological result and not with a physiological process, the result is precisely the same whatever be the force which brings the bodies together in symmetrical apposition; it is by no means necessary for us, in the first instance, even to enquire whether it be surface tension or mechanical pressure or some other physical force which is the cause, or the main cause, of the phenomenon.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 121. Diagram of hexagonal cells. (After Bonanni.)
+
+The production by mutual interaction of polyhedral cells, which, under conditions of perfect symmetry, become regular hexagons, is very beautifully illustrated by Prof. Bénard’s “\ *tourbillons cellulaires*” (cf. p. 259), and also in some of Leduc’s diffusion experiments. A weak (5 per cent.) solution of gelatine is allowed to set on a plate of glass, and little drops of a 5 or 10 per cent. solution of ferrocyanide of potassium are then placed at regular intervals upon the gelatine. Immediately each little drop becomes the centre, or pole, of a system of diffusion currents,

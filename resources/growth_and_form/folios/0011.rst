@@ -1,0 +1,12 @@
+:folio: 0011
+:page: iv
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_01
+:section: Prefatory Note — Epigraph (Stephen Hales)
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: Epigraph (p. [iv])
+
+“The reasonings about the wonderful and intricate operations of nature are so full of uncertainty, that, as the Wise-man truly observes, *hardly do we guess aright at the things that are upon earth, and with labour do we find the things that are before us*.” Stephen Hales, *Vegetable Staticks* (1727), p. 318, 1738.

@@ -1,0 +1,11 @@
+:folio: 0669
+:page: 648
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_14
+:section: Chapter XIV: On Leaf-Arrangement, or Phyllotaxis
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+which various spirals are implicitly contained, the conspicuousness of one set or another does not depend upon angular divergence. It depends on the relative proportions in length and breadth of the leaves themselves; or, more strictly speaking, on the ratio of the diagonals of the rhomboidal figure by which each leaf-area is circumscribed. When, as in the fir-cone, the scales by mutual compression conform to these rhomboidal outlines, their inclined edges at once guide the eye in the direction of some one particular spiral; and we shall not fail to notice that in such cases the usual

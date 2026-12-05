@@ -1,0 +1,6 @@
+:folio: 0652
+:page: 631
+:kind: body
+:unit: ch_13
+
+Archival scan ``0652.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n651``, printed p. 631) — *Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion*.

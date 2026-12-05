@@ -1,0 +1,22 @@
+:folio: 0133
+:page: 112
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+For an experiment on *Lupinus albus*, quoted by Asa Gray [#fn142]_, I have worked out the corresponding coefficient, but a little more carefully. Its value I find to be 1·16, or very nearly identical with that we have just found for the maize; and the correspondence between the calculated curve and the actual observations is now a close one.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 26. Relation of rate of growth to temperature in Maize. Observed values (after Köppen), and calculated curve.
+
+Since the above paragraphs were written, new data have come to hand. Miss I. Leitch has made careful observations of the rate of growth of rootlets of the Pea; and I have attempted a further analysis of her principal results [#fn143]_. In Fig. 27 are shewn the mean rates of growth (based on about a hundred experiments) at some thirty-four different temperatures between 0·8° and 29·3°, each experiment lasting rather less than twenty-four hours. Working out the mean temperature coefficient for a great many combinations of these values, I obtain a value of 1·092 per C.°, or 2·41 for an interval of 10°, and a mean value for the whole series showing a rate of growth of just about 1 mm. per hour at a temperature of 20°. My curve in Fig. 27 is drawn from these determinations; and it will be seen that, while it is by no means exact at the lower temperatures, and will of course fail us altogether at very high
+
+----
+
+.. [#fn142] **[Note 142]** *Botany*, p. 387.
+
+.. [#fn143] **[Note 143]** Leitch, I., Some Experiments on the Influence of Temperature on the Rate of Growth in *Pisum sativum, Ann. of Botany*, XXX, pp. 25–46, 1916. (Cf. especially Table III, p. 45.)

@@ -1,0 +1,6 @@
+:folio: 0006
+:page: i
+:kind: frontmatter
+:unit: frontmatter
+
+Visually inspected scan ``0006.png`` (leaf ``n5``): unnumbered half-title leaf reading ``GROWTH AND FORM``.

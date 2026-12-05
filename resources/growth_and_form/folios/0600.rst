@@ -1,0 +1,27 @@
+:folio: 0600
+:page: 579
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+elastic membrane. They must then follow the general law, applicable to all elastic membranes under uniform pressure, that the tension varies inversely as the radius of curvature; and we come back once more to our old equation of Laplace, that
+
+| *P* = *T*\ (1/\ *r* + 1/\ *r′*).
+
+Moreover, since the cavity below the septum is practically closed, and is filled either with air or with water, *P* will be constant over the whole area of the septum. And further, we must assume, at least to begin with, that the membrane constituting the incipient septum is homogeneous or isotropic.
+
+Let us take first the case of a straight cone, of circular section, more or less like an Orthoceras; and let us suppose that the septum is attached to the shell in a plane perpendicular to its axis. The septum itself must then obviously be spherical. Moreover the extent of the spherical surface is constant, and easily determined. For obviously, in Fig. 302, the angle *LCL′* equals the supplement of the angle (\ *LOL′*) of the cone; that is to say, the circle of contact subtends an angle at the centre of the spherical surface, which is constant, and which is equal to π − 2θ. The case is not excluded where, owing to an asymmetry of tensions, the septum meets the side walls of the cone at other than a right angle, as in Fig. 303; and here, while the septa still remain portions of spheres, the geometrical construction for the position of their centres is equally easy.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 302.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 303.
+
+If, on the other hand, the attachment of the septum to the inner walls of the cone be in a plane oblique to the axis, then it is evident that the outline of the septum will be an ellipse, and its surface an

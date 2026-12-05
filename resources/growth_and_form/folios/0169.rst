@@ -1,0 +1,30 @@
+:folio: 0169
+:page: 148
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 40. Relation between the percentage amount of tail removed, the percentage restored, and the time required for its restoration. (From M. M. Ellis’s data.)
+
+| *The Rate of Regenerative Growth in Tadpoles’ Tails.*
+
+| (\ *After M. M. Ellis, J. Exp. Zool.* VII, *p.* 421, 1909.)
+
+.. code-block:: text
+
+                Body    Tail   Amount   Per cent.  % amount regenerated in days
+               length  length  removed   of tail   ────────────────────────────
+    Series†     mm.     mm.      mm.     removed     3   6   9  12  15  18  32
+     O       39·575  25·895    3·2      12·36     13  31  44  44  44  44  44
+     P       40·21   26·13     5·28     20·20     10  29  40  44  44  44  44
+     R       39·86   25·70    10·4      40·50      6  20  31  40  48  48  48
+     S       40·34   26·11    14·8      56·7       0  16  33  39  45  48  48
+
+| † Each series gives the mean of 20 experiments.
+
+amount removed; and my diagram is constructed from the four sets of values thus obtained, that is to say from the four sets of experiments which differed from one another in the amount of tail amputated. To these we have to add the general result of a fifth series of experiments, which shewed that when as much as 75 per cent. of the tail was cut off, no regeneration took place at all, but the animal presently died. In our diagram, then, each

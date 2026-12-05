@@ -1,0 +1,6 @@
+:folio: 0531
+:page: 510
+:kind: body
+:unit: ch_11
+
+Archival scan ``0531.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n530``, printed p. 510) — *Chapter XI: The Logarithmic Spiral*. 1917 source illustrations on this folio: Fig. 251, Fig. 252. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_golden_gnomon_spiral.svg``. Authorial footnote(s) transcribed on this folio: Note 501.

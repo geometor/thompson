@@ -1,0 +1,21 @@
+:folio: 0121
+:page: 100
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+apparent coincidence would be to determine the coefficient *k* of the two sexes separately, and to discover whether or not the point of inflection is reached (or sexual maturity is reached) at a smaller size in the male than in the female plaice; but the material for this investigation is at present scanty.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 22. Periodic annual change in the weight-length ratio of Plaice.
+
+A still more curious and more unexpected result appears when we compare the values of *k* for the same fish at different seasons of the year [#fn131]_. When for simplicity’s sake (as in the accompanying table and Fig. 22) we restrict ourselves to fish of one particular size, it is not necessary to determine the value of *k*, because a change in the ratio of length to weight is obvious enough; but when we have small numbers, and various sizes, to deal with, the determination of *k* may help us very much. It will be seen, then, that in the case of plaice the ratio of weight to length exhibits a regular periodic variation with the course of the seasons.
+
+----
+
+.. [#fn131] **[Note 131]** Cf. Lämmel, Ueber periodische Variationen in Organismen, *Biol. Centralbl.* XXII, pp. 368–376, 1903.

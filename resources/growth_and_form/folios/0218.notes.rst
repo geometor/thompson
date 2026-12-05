@@ -1,0 +1,6 @@
+:folio: 0218
+:page: 197
+:kind: body
+:unit: ch_04
+
+Archival scan ``0218.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n217``, printed p. 197) — *Chapter IV: On the Internal Form and Structure of the Cell*.

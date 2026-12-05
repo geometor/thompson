@@ -1,0 +1,23 @@
+:folio: 0615
+:page: 594
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+86°, or just such a spiral as we commonly meet with in the Ammonites [#fn546]_ (cf. p. 539).
+
+In Fusulina, and in some few other Foraminifera (cf. Fig. 310, A), the spire seems to wind evenly on, with little or no external sign of the successive periods of growth, or successive chambers of the shell. The septa which mark off the chambers, and correspond to retardations or cessations in the periodicity of growth, are still to be found in sections of the shell of Fusulina; but they are somewhat irregular and comparatively inconspicuous; the measurements we have just spoken of are taken without reference to the segments or chambers, but only with reference to the whorls, or in other words with direct reference to the vectorial angle.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 310. A, *Cornuspira foliacea*, Phil.; B, *Operculina complanata*, Defr.
+
+The linear dimensions of successive chambers have been
+
+----
+
+.. [#fn546] **[Note 546]** As von Möller is careful to explain, Naumann’s formula for the “cyclocentric conchospiral” is appropriate to this and other spiral Foraminifera, since we have in all these cases a central or initial chamber, approximately spherical, about which the logarithmic spiral is coiled (cf. Fig. 309). In species where the central chamber is especially large, Naumann’s formula is all the more advantageous. But it is plain that it is only required when we are dealing with diameters, or with radii; so long as we are merely comparing the breadths of *successive whorls*, the two formulae come to the same thing.

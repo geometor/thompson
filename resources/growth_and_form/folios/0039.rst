@@ -1,0 +1,24 @@
+:folio: 0039
+:page: 18
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+
+This effect of scale is simply due to the fact that, of the physical forces, some act either directly at the surface of a body, or otherwise in *proportion* to the area of surface; and others, such as gravity, act on all particles, internal and external alike, and exert a force which is proportional to the mass, and so usually to the volume, of the body.
+
+The strength of an iron girder obviously varies with the cross-section of its members, and each cross-section varies as the square of a linear dimension; but the weight of the whole structure varies as the cube of its linear dimensions. And it follows at once that, if we build two bridges geometrically similar, the larger is the weaker of the two [#fn25]_. It was elementary engineering experience such as this that led Herbert Spencer [#fn26]_ to apply the principle of similitude to biology.
+
+The same principle had been admirably applied, in a few clear instances, by Lesage [#fn27]_, a celebrated eighteenth century physician of Geneva, in an unfinished and unpublished work [#fn28]_. Lesage argued, for instance, that the larger ratio of surface to mass would lead in a small animal to excessive transpiration, were the skin as “porous” as our own; and that we may hence account for the hardened or thickened skins of insects and other small terrestrial animals. Again, since the weight of a fruit increases as the cube of its dimensions, while the strength of the stalk increases as the square, it follows that the stalk should grow out of apparent due proportion to the fruit; or alternatively, that tall trees should not bear large fruit on slender branches, and that melons and pumpkins must lie upon the ground. And again, that in quadrupeds a large head must be supported on a neck which is either
+
+----
+
+.. [#fn25] **[Note 25]** The subject is treated from an engineering point of view by Prof. James Thomson, Comparisons of Similar Structures as to Elasticity, Strength, and Stability, *Trans. Inst. Engineers, Scotland*, 1876 (\ *Collected Papers*, 1912, pp. 361–372), and by Prof. A. Barr, *ibid.* 1899; see also Rayleigh, *Nature*, April 22, 1915.
+
+.. [#fn26] **[Note 26]** Cf. Spencer, The Form of the Earth, etc., *Phil. Mag.* XXX, pp. 194–6, 1847; also *Principles of Biology*, pt. II, ch. I, 1864 (p. 123, etc.).
+
+.. [#fn27] **[Note 27]** George Louis Lesage (1724–1803), well known as the author of one of the few attempts to explain gravitation. (Cf. Leray, *Constitution de la Matière*, 1869; Kelvin, *Proc. R. S. E.* VII, p. 577, 1872, etc.; Clerk Maxwell, *Phil. Trans.* vol. 157, p. 50, 1867; art. “Atom,” *Encycl. Brit.* 1875, p. 46.)
+
+.. [#fn28] **[Note 28]** Cf. Pierre Prévost, *Notices de la vie et des écrits de Lesage*, 1805; quoted by Janet, *Causes Finales*, app. III.

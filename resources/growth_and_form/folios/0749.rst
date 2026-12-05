@@ -1,0 +1,41 @@
+:folio: 0749
+:page: 728
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+comprehension is, in many cases, capable of very simple graphic expression. This, after many trials, I believe to be in general the case, bearing always in mind that the occurrence of independent or localised variations must often be considered.
+
+We are dealing in this chapter with the forms of related organisms, in order to shew that the differences between them are as a general rule simple and symmetrical, and just such as might have been brought about by a slight and simple change in the system of forces to which the living and growing organism was exposed. Mathematically speaking, the phenomenon is identical with one met with by the geologist, when he finds a bed of fossils squeezed flat or otherwise symmetrically deformed by the pressures to which they, and the strata which contain them, have been subjected. In the first step towards fossilisation, when the body of a fish or shellfish is silted over and buried, we may take it that the wet sand or mud exercises, approximately, a hydrostatic pressure—that is to say a pressure which is uniform in all directions, and by which the form of the buried object will not be appreciably changed. As the strata consolidate and accumulate, the fossil organisms which they contain will tend to be flattened by the vast superincumbent load, just as the stratum which contains them will also be compressed and will have its molecular arrangement more or less modified [#fn647]_. But the deformation due to direct vertical pressure in a horizontal stratum is not nearly so striking as are the deformations produced by the oblique or shearing stresses to which inclined and folded strata have been exposed, and by which their various “dislocations” have been brought about. And especially in mountain regions, where these dislocations are especially numerous and complicated, the contained fossils are apt to be so curiously and yet so symmetrically deformed (usually by a simple shear) that they may easily be interpreted as so many distinct and separate “species [#fn648]_.” A great number of described species, and here and there a new genus (as the genus Ellipsolithes for an obliquely deformed Goniatite or Nautilus) are said to rest on no other foundation [#fn649]_.
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 352.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 353.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 354.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 355.
+
+If we begin by drawing a net of rectangular equidistant co-ordinates (about the axes *x* and *y*), we may alter or *deform* this
+
+----
+
+.. [#fn647] **[Note 647]** Cf. Sorby, *Quart. Journ. Geol. Soc.* (\ *Proc.*), 1879, p. 88.
+
+.. [#fn648] **[Note 648]** Cf. D’Orbigny, Alc., *Cours élém. de Paléontologie*, etc., I, pp. 144–148, 1849; see also Sharpe, Daniel, On Slaty Cleavage, *Q.J.G.S.* III, p. 74, 1847.
+
+.. [#fn649] **[Note 649]** Thus *Ammonites erugatus*, when compressed, has been described as *A. planorbis*: cf. Blake, J. F., *Phil. Mag.* (5), VI, p. 260, 1878. Wettstein has shewn that several species of the fish-genus *Lepidopus* have been based on specimens artificially deformed in various ways: Ueber die Fischfauna des Tertiären Glarnerschiefers, *Abh. Schw. Palaeont. Gesellsch.* XIII, 1886 (see especially pp. 23–38, pl. I). The whole subject, interesting as it is, has been little studied: both Blake and Wettstein deal with it mathematically.

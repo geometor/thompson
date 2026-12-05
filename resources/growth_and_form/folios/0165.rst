@@ -1,0 +1,52 @@
+:folio: 0165
+:page: 144
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+to this question-depends on whether, in the days following the first actual measurement, we can or cannot detect a daily *increment* in velocity, before that velocity begins its normal course of diminution. Now this preliminary ascent to a maximum, or point of inflection of the curve, though not shewn in the above-quoted experiment, has been often observed: as for instance, in another similar experiment by the author of the former, the tadpoles being in this case of larger size (average 49·1 mm.) [#fn188]_.
+
+.. code-block:: text
+
+    Days         3     5     7    10    12    14    17    24    28    31
+    Increment  0·86  2·15  3·66  5·20  5·95  6·38  7·10  7·60  8·20  8·40
+
+Or, by graphic interpolation,
+
+.. code-block:: text
+
+                Total        Daily
+    Days      increment       do.
+      1          ·23         ·23
+      2          ·53         ·30
+      3          ·86         ·33
+      4         1·30         ·44
+      5         2·00         ·70
+      6         2·78         ·78
+      7         3·58         ·80
+      8         4·30         ·72
+      9         4·90         ·60
+     10         5·29         ·39
+     11         5·62         ·33
+     12         5·90         ·28
+     13         6·13         ·23
+     14         6·38         ·25
+     15         6·61         ·23
+     16         6·81         ·20
+     17         7·00         ·19 etc.
+
+The acceleration curve is drawn in Fig. 39.
+
+Here we have just what we lacked in the former case, namely a visible point of inflection in the curve about the seventh day (Figs. 38, 39), whose existence is confirmed by successive observations on the 3rd, 5th, 7th and 10th days, and which justifies to some extent our extrapolation for the otherwise unknown period up to and ending with the third day; but even here there is a short space near the very beginning during which we are not quite sure of the precise slope of the curve.
+
+.. rubric:: * * *
+
+We have now learned that, according to these experiments, with which many others are in substantial agreement, the rate of growth in the regenerative process is as follows. After a very short latent period, not yet actually proved but whose existence is highly probable, growth commences with a velocity which very
+
+----
+
+.. [#fn188] **[Note 188]** *Op. cit.* p. 406, Exp. IV.

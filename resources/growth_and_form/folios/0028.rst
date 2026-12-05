@@ -1,0 +1,21 @@
+:folio: 0028
+:page: 7
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_01
+:section: Chapter I: Introductory
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+et si elles sont interdites il faut renoncer à parler de ces choses.”
+
+The search for differences or essential contrasts between the phenomena of organic and inorganic, of animate and inanimate things has occupied many mens’ minds, while the search for community of principles, or essential similitudes, has been followed by few; and the contrasts are apt to loom too large, great as they may be. M. Dunan, discussing the “Problème de la Vie [#fn15]_” in an essay which M. Bergson greatly commends, declares: “Les lois physico-chimiques sont aveugles et brutales; là où elles règnent seules, au lieu d’un ordre et d’un concert, il ne peut y avoir qu’incohérence et chaos.” But the physicist proclaims aloud that the physical phenomena which meet us by the way have their manifestations of form, not less beautiful and scarce less varied than those which move us to admiration among living things. The waves of the sea, the little ripples on the shore, the sweeping curve of the sandy bay between its headlands, the outline of the hills, the shape of the clouds, all these are so many riddles of form, so many problems of morphology, and all of them the physicist can more or less easily read and adequately solve: solving them by reference to their antecedent phenomena, in the material system of mechanical forces to which they belong, and to which we interpret them as being due. They have also, doubtless, their *immanent* teleological significance; but it is on another plane of thought from the physicist’s that we contemplate their intrinsic harmony and perfection, and “see that they are good.”
+
+Nor is it otherwise with the material forms of living things. Cell and tissue, shell and bone, leaf and flower, are so many portions of matter, and it is in obedience to the laws of physics that their particles have been moved, moulded and conformed [#fn16]_.
+
+----
+
+.. [#fn15] **[Note 15]** *Revue Philosophique.* XXXIII, 1892.
+
+.. [#fn16] **[Note 16]** This general principle was clearly grasped by Dr George Rainey (a learned physician of St Bartholomew’s) many years ago, and expressed in such words as the following: “......it is illogical to suppose that in the case of vital organisms a distinct force exists to produce results perfectly within the reach of physical agencies, especially as in many instances no end could be attained were that the case, but that of opposing one force by another capable of effecting exactly the same purpose.” (On Artificial Calculi, *Q.J.M.S.* (\ *Trans. Microsc. Soc.*), VI, p. 49, 1858.) Cf. also Helmholtz, *infra cit.*, p. 9.

@@ -1,0 +1,13 @@
+:folio: 0107
+:page: 86
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: plate
+:status: transcribed
+:floating_plate: true
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 15. Development of Eel; from Leptocephalus larvae to young Elver. (From Ostwald after Joh. Schmidt.)

@@ -1,0 +1,6 @@
+:folio: 0057
+:page: 36
+:kind: body
+:unit: ch_02
+
+Archival scan ``0057.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n56``, printed p. 36) — *Chapter II: On Magnitude*. 1917 source illustrations on this folio: Fig. 1. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_galileo_scaling.svg``. Authorial footnote(s) transcribed on this folio: Note 60, Note 61, Note 62.

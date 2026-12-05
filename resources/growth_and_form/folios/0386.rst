@@ -1,0 +1,17 @@
+:folio: 0386
+:page: 365
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of arc of the whole sector which we wish to divide), and on the horizontal scale the corresponding values of θ, or the angle which
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 150.
+
+determines the point on the periphery where it is cut by the partition-wall, *MP*. Two limiting cases are to be noticed here: (1) at 90° (point *A* in diagram), because we are at present only

@@ -1,0 +1,5 @@
+:folio: 0820
+:page: inside_back_cover
+:kind: archive_boilerplate
+
+Visually inspected scan ``0820.png`` (leaf ``n819``): inside rear endpaper with black masking sheet over library circulation slip.

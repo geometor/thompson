@@ -1,0 +1,20 @@
+:folio: 0346
+:page: 325
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+
+We have many varied examples of this principle among corals, wherever the polypes are in close juxtaposition, with neither empty space nor accumulations of matrix between their adjacent walls. *Favosites gothlandica*, for instance, furnishes us with an excellent example. In the great genus Lithostrotion we have some species that are “massive” and others that are “fasciculate”; in other words in some the long cylindrical corallites are in close contact with one another, and in others they are separate and loosely bundled (Fig. 127). Accordingly in the former the corallites are
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 127. *Lithostrotion Martini.* (After Nicholson.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 128. *Cyathophyllum hexagonum.* (From Nicholson, after Zittel.)
+
+squeezed into hexagonal prisms, while in the latter they retain their cylindrical form. Where the polypes are comparatively few, and so have room to spread, the mutual pressure ceases to work or only tends to push them asunder, letting them remain circular in outline (e.g. Thecosmilia). Where they vary gradually in size, as for instance in *Cyathophyllum hexagonum*, they are more or less hexagonal but are not regular hexagons; and where there is greater and more irregular variation in size, the cells will be *on the average* hexagonal, but some will have fewer and some more sides than six, as in the annexed figure of Arachnophyllum (Fig. 129).

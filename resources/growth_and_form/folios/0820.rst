@@ -1,0 +1,11 @@
+:folio: 0820
+:page: inside_back_cover
+:language: en
+:book: On Growth and Form (1917)
+:section: Back Cover & Archival Targets
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Inside Rear Paste-Down
+
+*Inside back endpaper with masked library pocket/slip; no printed authorial text.*

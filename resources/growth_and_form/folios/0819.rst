@@ -1,0 +1,11 @@
+:folio: 0819
+:page: flyleaf_back_v
+:language: en
+:book: On Growth and Form (1917)
+:section: Back Cover & Archival Targets
+:kind: blank
+:status: blank
+
+.. rubric:: Rear Flyleaf (Verso)
+
+*Blank rear endpaper leaf (verso).*

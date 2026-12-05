@@ -1,0 +1,6 @@
+:folio: 0800
+:page: 779
+:kind: body
+:unit: ch_17
+
+Archival scan ``0800.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n799``, printed p. 779) — *Epilogue*.

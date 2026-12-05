@@ -1,0 +1,6 @@
+:folio: 0008
+:page: xv
+:kind: frontmatter
+:unit: frontmatter
+
+Visually verified scan ``0008.png`` (leaf ``n7``, printed p. xv): List of Illustrations (Figs. 381–408 (misbound between [ii] and [iii])). **Physical binding note**: In the Marine Biological Laboratory Woods Hole copy (``ongrowthform1917thom``), this final leaf of the preliminary gathering (pp. xv–[xvi]) was misbound early between half-title verso ``[ii]`` (folio ``0007``) and title page ``[iii]`` (folio ``0010``).

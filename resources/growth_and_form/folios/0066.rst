@@ -1,0 +1,19 @@
+:folio: 0066
+:page: 45
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+drop. Thus a drop one-tenth of that size (2·5 µ), the size, apparently, of the drops of water in a light cloud, will fall a hundred times slower, or say an inch a minute; and one again a tenth of this diameter (say ·25 µ, or about twice as big, in linear dimensions, as our micrococcus), will scarcely fall an inch in two hours. By reason of this principle, not only do the smaller bacteria fall very slowly through the air, but all minute bodies meet with great proportionate resistance to their movements in a fluid. Even such comparatively large organisms as the diatoms and the foraminifera, laden though they are with a heavy shell of flint or lime, seem to be poised in the water of the ocean, and fall in it with exceeding slowness.
+
+The Brownian movement has also to be reckoned with,—that remarkable phenomenon studied nearly a century ago (1827) by Robert Brown, *facile princeps botanicorum*. It is one more of those fundamental physical phenomena which the biologists have contributed, or helped to contribute, to the science of physics.
+
+The quivering motion, accompanied by rotation, and even by translation, manifested by the fine granular particles issuing from a crushed pollen-grain, and which Robert Brown proved to have no vital significance but to be manifested also by all minute particles whatsoever, organic and inorganic, was for many years unexplained. Nearly fifty years after Brown wrote, it was said to be “due, either directly to some calorical changes continually taking place in the fluid, or to some obscure chemical action between the solid particles and the fluid which is indirectly promoted by heat [#fn75]_.” Very shortly after these last words were written, it was ascribed by Wiener to molecular action, and we now know that it is indeed due to the impact or bombardment of molecules upon a body so small that these impacts do not for the moment, as it were, “average out” to approximate equality on all sides. The movement becomes manifest with particles of somewhere about 20 µ in diameter, it is admirably displayed by particles of about 12 µ in diameter, and becomes more marked the smaller the particles are. The bombardment causes our particles to behave just like molecules of uncommon size, and this
+
+----
+
+.. [#fn75] **[Note 75]** Carpenter, *The Microscope*, edit. 1862, p. 185.

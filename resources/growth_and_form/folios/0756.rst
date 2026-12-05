@@ -1,0 +1,23 @@
+:folio: 0756
+:page: 735
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+apple we have two such well-marked points of arrest, above and below, and about both of them the same conformation tends to arise. The bean and the human kidney owe their “reniform” shape to precisely the same phenomenon, namely, to the existence of a node or “hilus,” about which the forces of growth are radially and symmetrically arranged.
+
+.. rubric:: * * *
+
+Most of the transformations which we have hitherto considered (other than that of the simple shear) are particular cases of a general transformation, obtainable by the method of conjugate functions and equivalent to the projection of the original figure on a new plane. Appropriate transformations, on these general lines, provide for the cases of a coaxial system where the Cartesian co-ordinates are replaced by coaxial circles, or a confocal system in which they are replaced by confocal ellipses and hyperbolas.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 361.
+
+Yet another curious and important transformation, belonging to the same class, is that by which a system of straight lines becomes transformed into a conformal system of logarithmic spirals: the straight line *Y* − *AX* = *c* corresponding to the logarithmic spiral θ − *A* log *r* = *c* (Fig. 361). This beautiful and simple transformation lets us at once convert, for instance, the straight conical shell of the Pteropod or the *Orthoceras* into the logarithmic spiral of the Nautiloid; it involves a mathematical symbolism which is but a slight extension of that which we have employed in our elementary treatment of the logarithmic spiral.
+
+These various systems of coordinates, which we have now briefly considered, are sometimes called “isothermal co-ordinates,” from the fact that, when employed in this particular branch of physics, they perfectly represent the phenomena of the conduction of heat, the contour lines of equal temperature appearing, under appropriate conditions, as the orthogonal lines of the co-ordinate system. And it follows that

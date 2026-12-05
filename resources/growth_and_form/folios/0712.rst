@@ -1,0 +1,19 @@
+:folio: 0712
+:page: 691
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+a part in relation to the whole body, analogous to that which a little trabecula, or a little group of trabeculae, plays within the bone itself: that is to say, in the normal distribution of forces in the body, the bones tend to follow the lines of stress, and especially the pressure-lines. To demonstrate this in a comprehensive way would doubtless be difficult; for we should be dealing with a framework of very great complexity, and should have to take account of a great variety of conditions [#fn625]_. This framework is complicated as we see it in the skeleton, where (as we have said) it is only, or chiefly, the *struts* of the whole fabric which are represented; but to understand the mechanical structure in detail, we should have to follow out the still more complex arrangement of the *ties*, as represented by the muscles and ligaments, and we should also require much detailed information as to the weights of the various parts and as to the other forces concerned. Without these latter data we can only treat the question in a preliminary and imperfect way. But, to take once again a small and simplified part of a big problem, let us think of a quadruped (for instance, a horse) in a standing posture, and see whether the methods and terminology of the engineer may not help us, as they did in regard to the minute structure of the single bone.
+
+Standing four-square upon its forelegs and hindlegs, with the weight of the body suspended between, the quadruped at once suggests to us the analogy of a bridge, carried by its two piers. And if it occurs to us, as naturalists, that we never look at a standing quadruped without contemplating a bridge, so, conversely, a similar idea has occurred to the engineer; for Professor Fidler, in this *Treatise on Bridge-Construction*, deals with the chief descriptive part of his subject under the heading of “The Comparative Anatomy of Bridges.” The designation is most just, for in studying the various types of bridges we are studying a series of well-planned *skeletons* [#fn626]_; and (at the cost of a little pedantry)
+
+----
+
+.. [#fn625] **[Note 625]** Our problem is analogous to Dr Thomas Young’s problem of the best disposition of the timbers in a wooden ship (\ *Phil. Trans.* 1814, p. 303). He was not long of finding that the forces which may act upon the fabric are very numerous and very variable, and that the best mode of resisting them, or best structural arrangement for ultimate strength, becomes an immensely complicated problem.
+
+.. [#fn626] **[Note 626]** In like manner, Clerk Maxwell could not help employing the term “skeleton” in defining the mathematical conception of a “frame,” constituted by points and their interconnecting lines: in studying the equilibrium of which, we consider its different points as mutually acting on each other with forces whose directions are those of the lines joining each pair of points. Hence (says Maxwell), “in order to exhibit the mechanical action of the frame in the most elementary manner, we may draw it as a *skeleton*, in which the different points are joined by straight lines, and we may indicate by numbers attached to these lines the tensions or compressions in the corresponding pieces of the frame” (\ *Trans. R. S. E.* XXVI, p. 1, 1870). It follows that the diagram so constructed represents a “diagram of forces,” in this limited sense that it is geometrical as regards the position and direction of the forces, but arithmetical as regards their magnitude. It is to just such a diagram that the animal’s skeleton tends to approximate.

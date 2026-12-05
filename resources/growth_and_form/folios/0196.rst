@@ -1,0 +1,31 @@
+:folio: 0196
+:page: 175
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+(Fig. 50). They fuse together and form once more an alveolar reticulum and may occasionally at this stage form another spireme.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 48.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 49.
+
+A boundary or surface wall is now developed round each reconstructed nuclear mass, and the spindle-fibres disappear (Fig. 51). The centrosome remains, as a rule, outside the nucleus.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 50.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 51.
+
+\7. On the central spindle, in the position of the equatorial plate, there has appeared during the migration of the chromosomes, a “cell-plate” of deeply staining thickenings (Figs. 50, 51). This is more conspicuous in plant-cells.

@@ -1,0 +1,25 @@
+:folio: 0454
+:page: 433
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+where the temperature and other physical conditions shew little or no appreciable fluctuation with the seasons of the year. There are, on the other hand, phenomena which seem strongly confirmatory of the hypothesis: for instance the fact (if it be fully established) that in such a fish as the cod, zones of growth, *identical in number*, are found both on the scales and in the otoliths [#fn448]_. The subject has become a much debated one, and this is not the place for its discussion; but it is at least obvious, with the Liesegang phenomenon in view, that we have no right to *assume* that an appearance of rhythm and periodicity in structure and growth is necessarily bound up with, and indubitably brought about by, a periodic recurrence of particular *external* conditions.
+
+But while in the Liesegang phenomenon we have rhythmic precipitation which depends only on forces intrinsic to the system, and is independent of any corresponding rhythmic changes in temperature or other external conditions, we have not far to seek for instances of chemico-physical phenomena where rhythmic alternations of appearance or structure are produced in close relation to periodic fluctuations of temperature. A well-known instance is that of the Stassfurt deposits, where the rock-salt alternates regularly with thin layers of “anhydrite,” or (in another series of beds) with “polyhalite [#fn449]_”: and where these zones are commonly regarded as marking years, and their alternate bands as having been formed in connection with the seasons. A discussion, however, of this remarkable and significant phenomenon, and of how the chemist explains it, by help of the “phase-rule,” in connection with temperature conditions, would lead us far beyond our scope [#fn450]_.
+
+.. rubric:: * * *
+
+We now see that the methods by which we attempt to study the chemical or chemico-physical phenomena which accompany the development of an inorganic concretion or spicule within the
+
+----
+
+.. [#fn448] **[Note 448]** Cf. Winge, *Meddel. fra Komm. for Havundersögelse* (\ *Fiskeri*), IV, p. 20, Copenhagen, 1915.
+
+.. [#fn449] **[Note 449]** The anhydrite is sulphate of lime (CaSO\ :sub:`4`); the polyhalite is a triple sulphate of lime, magnesia and potash (2 CaSO\ :sub:`4`. MgSO\ :sub:`4`. K\ :sub:`2`\ SO\ :sub:`4` + 2 H\ :sub:`2`\ O).
+
+.. [#fn450] **[Note 450]** Cf. van’t Hoff, *Physical Chemistry in the Service of the Sciences*, p. 99 seq. Chicago, 1903.

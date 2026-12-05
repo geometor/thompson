@@ -1,0 +1,4953 @@
+{
+  "edition": "growth_and_form",
+  "source": "Internet Archive: ongrowthform1917thom",
+  "title": "On Growth and Form (Cambridge University Press, 1917)",
+  "total_scans": 824,
+  "total_mb": 419.65,
+  "scans": [
+    {
+      "folio": "0001",
+      "leaf": 0,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$0/full/1600,/0/default.jpg",
+      "bytes": 1106906
+    },
+    {
+      "folio": "0002",
+      "leaf": 1,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$1/full/1600,/0/default.jpg",
+      "bytes": 2415541
+    },
+    {
+      "folio": "0003",
+      "leaf": 2,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$2/full/1600,/0/default.jpg",
+      "bytes": 1683736
+    },
+    {
+      "folio": "0004",
+      "leaf": 3,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$3/full/1600,/0/default.jpg",
+      "bytes": 1403135
+    },
+    {
+      "folio": "0005",
+      "leaf": 4,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$4/full/1600,/0/default.jpg",
+      "bytes": 1043768
+    },
+    {
+      "folio": "0006",
+      "leaf": 5,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$5/full/1600,/0/default.jpg",
+      "bytes": 938362
+    },
+    {
+      "folio": "0007",
+      "leaf": 6,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$6/full/1600,/0/default.jpg",
+      "bytes": 1135948
+    },
+    {
+      "folio": "0008",
+      "leaf": 7,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$7/full/1600,/0/default.jpg",
+      "bytes": 1366809
+    },
+    {
+      "folio": "0009",
+      "leaf": 8,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$8/full/1600,/0/default.jpg",
+      "bytes": 426350
+    },
+    {
+      "folio": "0010",
+      "leaf": 9,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$9/full/1600,/0/default.jpg",
+      "bytes": 301117
+    },
+    {
+      "folio": "0011",
+      "leaf": 10,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$10/full/1600,/0/default.jpg",
+      "bytes": 590376
+    },
+    {
+      "folio": "0012",
+      "leaf": 11,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$11/full/1600,/0/default.jpg",
+      "bytes": 457716
+    },
+    {
+      "folio": "0013",
+      "leaf": 12,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$12/full/1600,/0/default.jpg",
+      "bytes": 611551
+    },
+    {
+      "folio": "0014",
+      "leaf": 13,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$13/full/1600,/0/default.jpg",
+      "bytes": 335451
+    },
+    {
+      "folio": "0015",
+      "leaf": 14,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$14/full/1600,/0/default.jpg",
+      "bytes": 461284
+    },
+    {
+      "folio": "0016",
+      "leaf": 15,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$15/full/1600,/0/default.jpg",
+      "bytes": 486295
+    },
+    {
+      "folio": "0017",
+      "leaf": 16,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$16/full/1600,/0/default.jpg",
+      "bytes": 566924
+    },
+    {
+      "folio": "0018",
+      "leaf": 17,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$17/full/1600,/0/default.jpg",
+      "bytes": 498356
+    },
+    {
+      "folio": "0019",
+      "leaf": 18,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$18/full/1600,/0/default.jpg",
+      "bytes": 564952
+    },
+    {
+      "folio": "0020",
+      "leaf": 19,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$19/full/1600,/0/default.jpg",
+      "bytes": 530601
+    },
+    {
+      "folio": "0021",
+      "leaf": 20,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$20/full/1600,/0/default.jpg",
+      "bytes": 525559
+    },
+    {
+      "folio": "0022",
+      "leaf": 21,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$21/full/1600,/0/default.jpg",
+      "bytes": 408269
+    },
+    {
+      "folio": "0023",
+      "leaf": 22,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$22/full/1600,/0/default.jpg",
+      "bytes": 525660
+    },
+    {
+      "folio": "0024",
+      "leaf": 23,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$23/full/1600,/0/default.jpg",
+      "bytes": 513882
+    },
+    {
+      "folio": "0025",
+      "leaf": 24,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$24/full/1600,/0/default.jpg",
+      "bytes": 583473
+    },
+    {
+      "folio": "0026",
+      "leaf": 25,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$25/full/1600,/0/default.jpg",
+      "bytes": 537527
+    },
+    {
+      "folio": "0027",
+      "leaf": 26,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$26/full/1600,/0/default.jpg",
+      "bytes": 545206
+    },
+    {
+      "folio": "0028",
+      "leaf": 27,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$27/full/1600,/0/default.jpg",
+      "bytes": 510007
+    },
+    {
+      "folio": "0029",
+      "leaf": 28,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$28/full/1600,/0/default.jpg",
+      "bytes": 548708
+    },
+    {
+      "folio": "0030",
+      "leaf": 29,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$29/full/1600,/0/default.jpg",
+      "bytes": 540880
+    },
+    {
+      "folio": "0031",
+      "leaf": 30,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$30/full/1600,/0/default.jpg",
+      "bytes": 530265
+    },
+    {
+      "folio": "0032",
+      "leaf": 31,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$31/full/1600,/0/default.jpg",
+      "bytes": 540865
+    },
+    {
+      "folio": "0033",
+      "leaf": 32,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$32/full/1600,/0/default.jpg",
+      "bytes": 524597
+    },
+    {
+      "folio": "0034",
+      "leaf": 33,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$33/full/1600,/0/default.jpg",
+      "bytes": 534618
+    },
+    {
+      "folio": "0035",
+      "leaf": 34,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$34/full/1600,/0/default.jpg",
+      "bytes": 518604
+    },
+    {
+      "folio": "0036",
+      "leaf": 35,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$35/full/1600,/0/default.jpg",
+      "bytes": 296724
+    },
+    {
+      "folio": "0037",
+      "leaf": 36,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$36/full/1600,/0/default.jpg",
+      "bytes": 395439
+    },
+    {
+      "folio": "0038",
+      "leaf": 37,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$37/full/1600,/0/default.jpg",
+      "bytes": 582850
+    },
+    {
+      "folio": "0039",
+      "leaf": 38,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$38/full/1600,/0/default.jpg",
+      "bytes": 569992
+    },
+    {
+      "folio": "0040",
+      "leaf": 39,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$39/full/1600,/0/default.jpg",
+      "bytes": 578983
+    },
+    {
+      "folio": "0041",
+      "leaf": 40,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$40/full/1600,/0/default.jpg",
+      "bytes": 613715
+    },
+    {
+      "folio": "0042",
+      "leaf": 41,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$41/full/1600,/0/default.jpg",
+      "bytes": 589605
+    },
+    {
+      "folio": "0043",
+      "leaf": 42,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$42/full/1600,/0/default.jpg",
+      "bytes": 573860
+    },
+    {
+      "folio": "0044",
+      "leaf": 43,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$43/full/1600,/0/default.jpg",
+      "bytes": 554531
+    },
+    {
+      "folio": "0045",
+      "leaf": 44,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$44/full/1600,/0/default.jpg",
+      "bytes": 609129
+    },
+    {
+      "folio": "0046",
+      "leaf": 45,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$45/full/1600,/0/default.jpg",
+      "bytes": 443176
+    },
+    {
+      "folio": "0047",
+      "leaf": 46,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$46/full/1600,/0/default.jpg",
+      "bytes": 523700
+    },
+    {
+      "folio": "0048",
+      "leaf": 47,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$47/full/1600,/0/default.jpg",
+      "bytes": 568812
+    },
+    {
+      "folio": "0049",
+      "leaf": 48,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$48/full/1600,/0/default.jpg",
+      "bytes": 607942
+    },
+    {
+      "folio": "0050",
+      "leaf": 49,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$49/full/1600,/0/default.jpg",
+      "bytes": 595408
+    },
+    {
+      "folio": "0051",
+      "leaf": 50,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$50/full/1600,/0/default.jpg",
+      "bytes": 636830
+    },
+    {
+      "folio": "0052",
+      "leaf": 51,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$51/full/1600,/0/default.jpg",
+      "bytes": 530785
+    },
+    {
+      "folio": "0053",
+      "leaf": 52,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$52/full/1600,/0/default.jpg",
+      "bytes": 585628
+    },
+    {
+      "folio": "0054",
+      "leaf": 53,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$53/full/1600,/0/default.jpg",
+      "bytes": 524085
+    },
+    {
+      "folio": "0055",
+      "leaf": 54,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$54/full/1600,/0/default.jpg",
+      "bytes": 567421
+    },
+    {
+      "folio": "0056",
+      "leaf": 55,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$55/full/1600,/0/default.jpg",
+      "bytes": 518691
+    },
+    {
+      "folio": "0057",
+      "leaf": 56,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$56/full/1600,/0/default.jpg",
+      "bytes": 621519
+    },
+    {
+      "folio": "0058",
+      "leaf": 57,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$57/full/1600,/0/default.jpg",
+      "bytes": 408014
+    },
+    {
+      "folio": "0059",
+      "leaf": 58,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$58/full/1600,/0/default.jpg",
+      "bytes": 541373
+    },
+    {
+      "folio": "0060",
+      "leaf": 59,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$59/full/1600,/0/default.jpg",
+      "bytes": 378166
+    },
+    {
+      "folio": "0061",
+      "leaf": 60,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$60/full/1600,/0/default.jpg",
+      "bytes": 522519
+    },
+    {
+      "folio": "0062",
+      "leaf": 61,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$61/full/1600,/0/default.jpg",
+      "bytes": 428534
+    },
+    {
+      "folio": "0063",
+      "leaf": 62,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$62/full/1600,/0/default.jpg",
+      "bytes": 543456
+    },
+    {
+      "folio": "0064",
+      "leaf": 63,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$63/full/1600,/0/default.jpg",
+      "bytes": 530204
+    },
+    {
+      "folio": "0065",
+      "leaf": 64,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$64/full/1600,/0/default.jpg",
+      "bytes": 557280
+    },
+    {
+      "folio": "0066",
+      "leaf": 65,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$65/full/1600,/0/default.jpg",
+      "bytes": 515707
+    },
+    {
+      "folio": "0067",
+      "leaf": 66,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$66/full/1600,/0/default.jpg",
+      "bytes": 594133
+    },
+    {
+      "folio": "0068",
+      "leaf": 67,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$67/full/1600,/0/default.jpg",
+      "bytes": 510375
+    },
+    {
+      "folio": "0069",
+      "leaf": 68,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$68/full/1600,/0/default.jpg",
+      "bytes": 578525
+    },
+    {
+      "folio": "0070",
+      "leaf": 69,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$69/full/1600,/0/default.jpg",
+      "bytes": 334047
+    },
+    {
+      "folio": "0071",
+      "leaf": 70,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$70/full/1600,/0/default.jpg",
+      "bytes": 514679
+    },
+    {
+      "folio": "0072",
+      "leaf": 71,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$71/full/1600,/0/default.jpg",
+      "bytes": 551786
+    },
+    {
+      "folio": "0073",
+      "leaf": 72,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$72/full/1600,/0/default.jpg",
+      "bytes": 579028
+    },
+    {
+      "folio": "0074",
+      "leaf": 73,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$73/full/1600,/0/default.jpg",
+      "bytes": 545825
+    },
+    {
+      "folio": "0075",
+      "leaf": 74,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$74/full/1600,/0/default.jpg",
+      "bytes": 570809
+    },
+    {
+      "folio": "0076",
+      "leaf": 75,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$75/full/1600,/0/default.jpg",
+      "bytes": 506527
+    },
+    {
+      "folio": "0077",
+      "leaf": 76,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$76/full/1600,/0/default.jpg",
+      "bytes": 612446
+    },
+    {
+      "folio": "0078",
+      "leaf": 77,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$77/full/1600,/0/default.jpg",
+      "bytes": 533833
+    },
+    {
+      "folio": "0079",
+      "leaf": 78,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$78/full/1600,/0/default.jpg",
+      "bytes": 568464
+    },
+    {
+      "folio": "0080",
+      "leaf": 79,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$79/full/1600,/0/default.jpg",
+      "bytes": 531262
+    },
+    {
+      "folio": "0081",
+      "leaf": 80,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$80/full/1600,/0/default.jpg",
+      "bytes": 589340
+    },
+    {
+      "folio": "0082",
+      "leaf": 81,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$81/full/1600,/0/default.jpg",
+      "bytes": 384195
+    },
+    {
+      "folio": "0083",
+      "leaf": 82,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$82/full/1600,/0/default.jpg",
+      "bytes": 588473
+    },
+    {
+      "folio": "0084",
+      "leaf": 83,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$83/full/1600,/0/default.jpg",
+      "bytes": 451862
+    },
+    {
+      "folio": "0085",
+      "leaf": 84,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$84/full/1600,/0/default.jpg",
+      "bytes": 582886
+    },
+    {
+      "folio": "0086",
+      "leaf": 85,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$85/full/1600,/0/default.jpg",
+      "bytes": 540133
+    },
+    {
+      "folio": "0087",
+      "leaf": 86,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$86/full/1600,/0/default.jpg",
+      "bytes": 318864
+    },
+    {
+      "folio": "0088",
+      "leaf": 87,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$87/full/1600,/0/default.jpg",
+      "bytes": 377242
+    },
+    {
+      "folio": "0089",
+      "leaf": 88,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$88/full/1600,/0/default.jpg",
+      "bytes": 426584
+    },
+    {
+      "folio": "0090",
+      "leaf": 89,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$89/full/1600,/0/default.jpg",
+      "bytes": 348996
+    },
+    {
+      "folio": "0091",
+      "leaf": 90,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$90/full/1600,/0/default.jpg",
+      "bytes": 545238
+    },
+    {
+      "folio": "0092",
+      "leaf": 91,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$91/full/1600,/0/default.jpg",
+      "bytes": 379456
+    },
+    {
+      "folio": "0093",
+      "leaf": 92,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$92/full/1600,/0/default.jpg",
+      "bytes": 493331
+    },
+    {
+      "folio": "0094",
+      "leaf": 93,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$93/full/1600,/0/default.jpg",
+      "bytes": 446057
+    },
+    {
+      "folio": "0095",
+      "leaf": 94,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$94/full/1600,/0/default.jpg",
+      "bytes": 348637
+    },
+    {
+      "folio": "0096",
+      "leaf": 95,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$95/full/1600,/0/default.jpg",
+      "bytes": 346313
+    },
+    {
+      "folio": "0097",
+      "leaf": 96,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$96/full/1600,/0/default.jpg",
+      "bytes": 370609
+    },
+    {
+      "folio": "0098",
+      "leaf": 97,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$97/full/1600,/0/default.jpg",
+      "bytes": 358924
+    },
+    {
+      "folio": "0099",
+      "leaf": 98,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$98/full/1600,/0/default.jpg",
+      "bytes": 559364
+    },
+    {
+      "folio": "0100",
+      "leaf": 99,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$99/full/1600,/0/default.jpg",
+      "bytes": 438335
+    },
+    {
+      "folio": "0101",
+      "leaf": 100,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$100/full/1600,/0/default.jpg",
+      "bytes": 388312
+    },
+    {
+      "folio": "0102",
+      "leaf": 101,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$101/full/1600,/0/default.jpg",
+      "bytes": 464042
+    },
+    {
+      "folio": "0103",
+      "leaf": 102,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$102/full/1600,/0/default.jpg",
+      "bytes": 503859
+    },
+    {
+      "folio": "0104",
+      "leaf": 103,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$103/full/1600,/0/default.jpg",
+      "bytes": 335807
+    },
+    {
+      "folio": "0105",
+      "leaf": 104,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$104/full/1600,/0/default.jpg",
+      "bytes": 288824
+    },
+    {
+      "folio": "0106",
+      "leaf": 105,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$105/full/1600,/0/default.jpg",
+      "bytes": 327775
+    },
+    {
+      "folio": "0107",
+      "leaf": 106,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$106/full/1600,/0/default.jpg",
+      "bytes": 562508
+    },
+    {
+      "folio": "0108",
+      "leaf": 107,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$107/full/1600,/0/default.jpg",
+      "bytes": 395828
+    },
+    {
+      "folio": "0109",
+      "leaf": 108,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$108/full/1600,/0/default.jpg",
+      "bytes": 397639
+    },
+    {
+      "folio": "0110",
+      "leaf": 109,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$109/full/1600,/0/default.jpg",
+      "bytes": 420199
+    },
+    {
+      "folio": "0111",
+      "leaf": 110,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$110/full/1600,/0/default.jpg",
+      "bytes": 378830
+    },
+    {
+      "folio": "0112",
+      "leaf": 111,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$111/full/1600,/0/default.jpg",
+      "bytes": 503628
+    },
+    {
+      "folio": "0113",
+      "leaf": 112,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$112/full/1600,/0/default.jpg",
+      "bytes": 549581
+    },
+    {
+      "folio": "0114",
+      "leaf": 113,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$113/full/1600,/0/default.jpg",
+      "bytes": 453197
+    },
+    {
+      "folio": "0115",
+      "leaf": 114,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$114/full/1600,/0/default.jpg",
+      "bytes": 360985
+    },
+    {
+      "folio": "0116",
+      "leaf": 115,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$115/full/1600,/0/default.jpg",
+      "bytes": 407866
+    },
+    {
+      "folio": "0117",
+      "leaf": 116,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$116/full/1600,/0/default.jpg",
+      "bytes": 345714
+    },
+    {
+      "folio": "0118",
+      "leaf": 117,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$117/full/1600,/0/default.jpg",
+      "bytes": 434523
+    },
+    {
+      "folio": "0119",
+      "leaf": 118,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$118/full/1600,/0/default.jpg",
+      "bytes": 337170
+    },
+    {
+      "folio": "0120",
+      "leaf": 119,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$119/full/1600,/0/default.jpg",
+      "bytes": 381686
+    },
+    {
+      "folio": "0121",
+      "leaf": 120,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$120/full/1600,/0/default.jpg",
+      "bytes": 353689
+    },
+    {
+      "folio": "0122",
+      "leaf": 121,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$121/full/1600,/0/default.jpg",
+      "bytes": 438257
+    },
+    {
+      "folio": "0123",
+      "leaf": 122,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$122/full/1600,/0/default.jpg",
+      "bytes": 368449
+    },
+    {
+      "folio": "0124",
+      "leaf": 123,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$123/full/1600,/0/default.jpg",
+      "bytes": 478173
+    },
+    {
+      "folio": "0125",
+      "leaf": 124,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$124/full/1600,/0/default.jpg",
+      "bytes": 397619
+    },
+    {
+      "folio": "0126",
+      "leaf": 125,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$125/full/1600,/0/default.jpg",
+      "bytes": 386279
+    },
+    {
+      "folio": "0127",
+      "leaf": 126,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$126/full/1600,/0/default.jpg",
+      "bytes": 536601
+    },
+    {
+      "folio": "0128",
+      "leaf": 127,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$127/full/1600,/0/default.jpg",
+      "bytes": 424300
+    },
+    {
+      "folio": "0129",
+      "leaf": 128,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$128/full/1600,/0/default.jpg",
+      "bytes": 548140
+    },
+    {
+      "folio": "0130",
+      "leaf": 129,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$129/full/1600,/0/default.jpg",
+      "bytes": 335678
+    },
+    {
+      "folio": "0131",
+      "leaf": 130,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$130/full/1600,/0/default.jpg",
+      "bytes": 563074
+    },
+    {
+      "folio": "0132",
+      "leaf": 131,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$131/full/1600,/0/default.jpg",
+      "bytes": 310523
+    },
+    {
+      "folio": "0133",
+      "leaf": 132,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$132/full/1600,/0/default.jpg",
+      "bytes": 356572
+    },
+    {
+      "folio": "0134",
+      "leaf": 133,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$133/full/1600,/0/default.jpg",
+      "bytes": 376925
+    },
+    {
+      "folio": "0135",
+      "leaf": 134,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$134/full/1600,/0/default.jpg",
+      "bytes": 485157
+    },
+    {
+      "folio": "0136",
+      "leaf": 135,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$135/full/1600,/0/default.jpg",
+      "bytes": 454674
+    },
+    {
+      "folio": "0137",
+      "leaf": 136,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$136/full/1600,/0/default.jpg",
+      "bytes": 357147
+    },
+    {
+      "folio": "0138",
+      "leaf": 137,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$137/full/1600,/0/default.jpg",
+      "bytes": 451793
+    },
+    {
+      "folio": "0139",
+      "leaf": 138,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$138/full/1600,/0/default.jpg",
+      "bytes": 434341
+    },
+    {
+      "folio": "0140",
+      "leaf": 139,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$139/full/1600,/0/default.jpg",
+      "bytes": 362573
+    },
+    {
+      "folio": "0141",
+      "leaf": 140,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$140/full/1600,/0/default.jpg",
+      "bytes": 387534
+    },
+    {
+      "folio": "0142",
+      "leaf": 141,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$141/full/1600,/0/default.jpg",
+      "bytes": 533389
+    },
+    {
+      "folio": "0143",
+      "leaf": 142,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$142/full/1600,/0/default.jpg",
+      "bytes": 323516
+    },
+    {
+      "folio": "0144",
+      "leaf": 143,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$143/full/1600,/0/default.jpg",
+      "bytes": 535518
+    },
+    {
+      "folio": "0145",
+      "leaf": 144,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$144/full/1600,/0/default.jpg",
+      "bytes": 508277
+    },
+    {
+      "folio": "0146",
+      "leaf": 145,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$145/full/1600,/0/default.jpg",
+      "bytes": 501268
+    },
+    {
+      "folio": "0147",
+      "leaf": 146,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$146/full/1600,/0/default.jpg",
+      "bytes": 492529
+    },
+    {
+      "folio": "0148",
+      "leaf": 147,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$147/full/1600,/0/default.jpg",
+      "bytes": 562444
+    },
+    {
+      "folio": "0149",
+      "leaf": 148,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$148/full/1600,/0/default.jpg",
+      "bytes": 453009
+    },
+    {
+      "folio": "0150",
+      "leaf": 149,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$149/full/1600,/0/default.jpg",
+      "bytes": 361611
+    },
+    {
+      "folio": "0151",
+      "leaf": 150,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$150/full/1600,/0/default.jpg",
+      "bytes": 555139
+    },
+    {
+      "folio": "0152",
+      "leaf": 151,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$151/full/1600,/0/default.jpg",
+      "bytes": 559444
+    },
+    {
+      "folio": "0153",
+      "leaf": 152,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$152/full/1600,/0/default.jpg",
+      "bytes": 545060
+    },
+    {
+      "folio": "0154",
+      "leaf": 153,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$153/full/1600,/0/default.jpg",
+      "bytes": 532358
+    },
+    {
+      "folio": "0155",
+      "leaf": 154,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$154/full/1600,/0/default.jpg",
+      "bytes": 515876
+    },
+    {
+      "folio": "0156",
+      "leaf": 155,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$155/full/1600,/0/default.jpg",
+      "bytes": 538285
+    },
+    {
+      "folio": "0157",
+      "leaf": 156,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$156/full/1600,/0/default.jpg",
+      "bytes": 507035
+    },
+    {
+      "folio": "0158",
+      "leaf": 157,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$157/full/1600,/0/default.jpg",
+      "bytes": 500626
+    },
+    {
+      "folio": "0159",
+      "leaf": 158,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$158/full/1600,/0/default.jpg",
+      "bytes": 526282
+    },
+    {
+      "folio": "0160",
+      "leaf": 159,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$159/full/1600,/0/default.jpg",
+      "bytes": 547677
+    },
+    {
+      "folio": "0161",
+      "leaf": 160,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$160/full/1600,/0/default.jpg",
+      "bytes": 296347
+    },
+    {
+      "folio": "0162",
+      "leaf": 161,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$161/full/1600,/0/default.jpg",
+      "bytes": 275748
+    },
+    {
+      "folio": "0163",
+      "leaf": 162,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$162/full/1600,/0/default.jpg",
+      "bytes": 381062
+    },
+    {
+      "folio": "0164",
+      "leaf": 163,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$163/full/1600,/0/default.jpg",
+      "bytes": 349350
+    },
+    {
+      "folio": "0165",
+      "leaf": 164,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$164/full/1600,/0/default.jpg",
+      "bytes": 424427
+    },
+    {
+      "folio": "0166",
+      "leaf": 165,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$165/full/1600,/0/default.jpg",
+      "bytes": 325739
+    },
+    {
+      "folio": "0167",
+      "leaf": 166,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$166/full/1600,/0/default.jpg",
+      "bytes": 518863
+    },
+    {
+      "folio": "0168",
+      "leaf": 167,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$167/full/1600,/0/default.jpg",
+      "bytes": 510281
+    },
+    {
+      "folio": "0169",
+      "leaf": 168,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$168/full/1600,/0/default.jpg",
+      "bytes": 385114
+    },
+    {
+      "folio": "0170",
+      "leaf": 169,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$169/full/1600,/0/default.jpg",
+      "bytes": 473115
+    },
+    {
+      "folio": "0171",
+      "leaf": 170,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$170/full/1600,/0/default.jpg",
+      "bytes": 533935
+    },
+    {
+      "folio": "0172",
+      "leaf": 171,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$171/full/1600,/0/default.jpg",
+      "bytes": 494535
+    },
+    {
+      "folio": "0173",
+      "leaf": 172,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$172/full/1600,/0/default.jpg",
+      "bytes": 507497
+    },
+    {
+      "folio": "0174",
+      "leaf": 173,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$173/full/1600,/0/default.jpg",
+      "bytes": 521670
+    },
+    {
+      "folio": "0175",
+      "leaf": 174,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$174/full/1600,/0/default.jpg",
+      "bytes": 503488
+    },
+    {
+      "folio": "0176",
+      "leaf": 175,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$175/full/1600,/0/default.jpg",
+      "bytes": 492912
+    },
+    {
+      "folio": "0177",
+      "leaf": 176,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$176/full/1600,/0/default.jpg",
+      "bytes": 448111
+    },
+    {
+      "folio": "0178",
+      "leaf": 177,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$177/full/1600,/0/default.jpg",
+      "bytes": 527149
+    },
+    {
+      "folio": "0179",
+      "leaf": 178,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$178/full/1600,/0/default.jpg",
+      "bytes": 515965
+    },
+    {
+      "folio": "0180",
+      "leaf": 179,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$179/full/1600,/0/default.jpg",
+      "bytes": 563406
+    },
+    {
+      "folio": "0181",
+      "leaf": 180,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$180/full/1600,/0/default.jpg",
+      "bytes": 539598
+    },
+    {
+      "folio": "0182",
+      "leaf": 181,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$181/full/1600,/0/default.jpg",
+      "bytes": 509848
+    },
+    {
+      "folio": "0183",
+      "leaf": 182,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$182/full/1600,/0/default.jpg",
+      "bytes": 568979
+    },
+    {
+      "folio": "0184",
+      "leaf": 183,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$183/full/1600,/0/default.jpg",
+      "bytes": 598993
+    },
+    {
+      "folio": "0185",
+      "leaf": 184,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$184/full/1600,/0/default.jpg",
+      "bytes": 516881
+    },
+    {
+      "folio": "0186",
+      "leaf": 185,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$185/full/1600,/0/default.jpg",
+      "bytes": 546455
+    },
+    {
+      "folio": "0187",
+      "leaf": 186,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$186/full/1600,/0/default.jpg",
+      "bytes": 530247
+    },
+    {
+      "folio": "0188",
+      "leaf": 187,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$187/full/1600,/0/default.jpg",
+      "bytes": 499006
+    },
+    {
+      "folio": "0189",
+      "leaf": 188,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$188/full/1600,/0/default.jpg",
+      "bytes": 478989
+    },
+    {
+      "folio": "0190",
+      "leaf": 189,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$189/full/1600,/0/default.jpg",
+      "bytes": 565507
+    },
+    {
+      "folio": "0191",
+      "leaf": 190,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$190/full/1600,/0/default.jpg",
+      "bytes": 534467
+    },
+    {
+      "folio": "0192",
+      "leaf": 191,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$191/full/1600,/0/default.jpg",
+      "bytes": 409908
+    },
+    {
+      "folio": "0193",
+      "leaf": 192,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$192/full/1600,/0/default.jpg",
+      "bytes": 569831
+    },
+    {
+      "folio": "0194",
+      "leaf": 193,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$193/full/1600,/0/default.jpg",
+      "bytes": 400955
+    },
+    {
+      "folio": "0195",
+      "leaf": 194,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$194/full/1600,/0/default.jpg",
+      "bytes": 452652
+    },
+    {
+      "folio": "0196",
+      "leaf": 195,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$195/full/1600,/0/default.jpg",
+      "bytes": 347809
+    },
+    {
+      "folio": "0197",
+      "leaf": 196,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$196/full/1600,/0/default.jpg",
+      "bytes": 513825
+    },
+    {
+      "folio": "0198",
+      "leaf": 197,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$197/full/1600,/0/default.jpg",
+      "bytes": 632911
+    },
+    {
+      "folio": "0199",
+      "leaf": 198,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$198/full/1600,/0/default.jpg",
+      "bytes": 685856
+    },
+    {
+      "folio": "0200",
+      "leaf": 199,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$199/full/1600,/0/default.jpg",
+      "bytes": 598671
+    },
+    {
+      "folio": "0201",
+      "leaf": 200,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$200/full/1600,/0/default.jpg",
+      "bytes": 533588
+    },
+    {
+      "folio": "0202",
+      "leaf": 201,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$201/full/1600,/0/default.jpg",
+      "bytes": 490024
+    },
+    {
+      "folio": "0203",
+      "leaf": 202,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$202/full/1600,/0/default.jpg",
+      "bytes": 445723
+    },
+    {
+      "folio": "0204",
+      "leaf": 203,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$203/full/1600,/0/default.jpg",
+      "bytes": 487959
+    },
+    {
+      "folio": "0205",
+      "leaf": 204,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$204/full/1600,/0/default.jpg",
+      "bytes": 554203
+    },
+    {
+      "folio": "0206",
+      "leaf": 205,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$205/full/1600,/0/default.jpg",
+      "bytes": 577686
+    },
+    {
+      "folio": "0207",
+      "leaf": 206,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$206/full/1600,/0/default.jpg",
+      "bytes": 615388
+    },
+    {
+      "folio": "0208",
+      "leaf": 207,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$207/full/1600,/0/default.jpg",
+      "bytes": 635260
+    },
+    {
+      "folio": "0209",
+      "leaf": 208,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$208/full/1600,/0/default.jpg",
+      "bytes": 570788
+    },
+    {
+      "folio": "0210",
+      "leaf": 209,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$209/full/1600,/0/default.jpg",
+      "bytes": 566901
+    },
+    {
+      "folio": "0211",
+      "leaf": 210,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$210/full/1600,/0/default.jpg",
+      "bytes": 655146
+    },
+    {
+      "folio": "0212",
+      "leaf": 211,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$211/full/1600,/0/default.jpg",
+      "bytes": 626294
+    },
+    {
+      "folio": "0213",
+      "leaf": 212,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$212/full/1600,/0/default.jpg",
+      "bytes": 588471
+    },
+    {
+      "folio": "0214",
+      "leaf": 213,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$213/full/1600,/0/default.jpg",
+      "bytes": 512243
+    },
+    {
+      "folio": "0215",
+      "leaf": 214,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$214/full/1600,/0/default.jpg",
+      "bytes": 539869
+    },
+    {
+      "folio": "0216",
+      "leaf": 215,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$215/full/1600,/0/default.jpg",
+      "bytes": 518943
+    },
+    {
+      "folio": "0217",
+      "leaf": 216,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$216/full/1600,/0/default.jpg",
+      "bytes": 521822
+    },
+    {
+      "folio": "0218",
+      "leaf": 217,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$217/full/1600,/0/default.jpg",
+      "bytes": 520429
+    },
+    {
+      "folio": "0219",
+      "leaf": 218,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$218/full/1600,/0/default.jpg",
+      "bytes": 564855
+    },
+    {
+      "folio": "0220",
+      "leaf": 219,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$219/full/1600,/0/default.jpg",
+      "bytes": 504445
+    },
+    {
+      "folio": "0221",
+      "leaf": 220,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$220/full/1600,/0/default.jpg",
+      "bytes": 540065
+    },
+    {
+      "folio": "0222",
+      "leaf": 221,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$221/full/1600,/0/default.jpg",
+      "bytes": 412927
+    },
+    {
+      "folio": "0223",
+      "leaf": 222,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$222/full/1600,/0/default.jpg",
+      "bytes": 577199
+    },
+    {
+      "folio": "0224",
+      "leaf": 223,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$223/full/1600,/0/default.jpg",
+      "bytes": 501990
+    },
+    {
+      "folio": "0225",
+      "leaf": 224,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$224/full/1600,/0/default.jpg",
+      "bytes": 550973
+    },
+    {
+      "folio": "0226",
+      "leaf": 225,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$225/full/1600,/0/default.jpg",
+      "bytes": 502764
+    },
+    {
+      "folio": "0227",
+      "leaf": 226,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$226/full/1600,/0/default.jpg",
+      "bytes": 540739
+    },
+    {
+      "folio": "0228",
+      "leaf": 227,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$227/full/1600,/0/default.jpg",
+      "bytes": 508223
+    },
+    {
+      "folio": "0229",
+      "leaf": 228,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$228/full/1600,/0/default.jpg",
+      "bytes": 491886
+    },
+    {
+      "folio": "0230",
+      "leaf": 229,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$229/full/1600,/0/default.jpg",
+      "bytes": 518954
+    },
+    {
+      "folio": "0231",
+      "leaf": 230,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$230/full/1600,/0/default.jpg",
+      "bytes": 514891
+    },
+    {
+      "folio": "0232",
+      "leaf": 231,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$231/full/1600,/0/default.jpg",
+      "bytes": 546081
+    },
+    {
+      "folio": "0233",
+      "leaf": 232,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$232/full/1600,/0/default.jpg",
+      "bytes": 546091
+    },
+    {
+      "folio": "0234",
+      "leaf": 233,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$233/full/1600,/0/default.jpg",
+      "bytes": 472232
+    },
+    {
+      "folio": "0235",
+      "leaf": 234,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$234/full/1600,/0/default.jpg",
+      "bytes": 509690
+    },
+    {
+      "folio": "0236",
+      "leaf": 235,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$235/full/1600,/0/default.jpg",
+      "bytes": 493330
+    },
+    {
+      "folio": "0237",
+      "leaf": 236,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$236/full/1600,/0/default.jpg",
+      "bytes": 471429
+    },
+    {
+      "folio": "0238",
+      "leaf": 237,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$237/full/1600,/0/default.jpg",
+      "bytes": 494509
+    },
+    {
+      "folio": "0239",
+      "leaf": 238,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$238/full/1600,/0/default.jpg",
+      "bytes": 494542
+    },
+    {
+      "folio": "0240",
+      "leaf": 239,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$239/full/1600,/0/default.jpg",
+      "bytes": 502197
+    },
+    {
+      "folio": "0241",
+      "leaf": 240,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$240/full/1600,/0/default.jpg",
+      "bytes": 447744
+    },
+    {
+      "folio": "0242",
+      "leaf": 241,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$241/full/1600,/0/default.jpg",
+      "bytes": 438083
+    },
+    {
+      "folio": "0243",
+      "leaf": 242,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$242/full/1600,/0/default.jpg",
+      "bytes": 502416
+    },
+    {
+      "folio": "0244",
+      "leaf": 243,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$243/full/1600,/0/default.jpg",
+      "bytes": 409395
+    },
+    {
+      "folio": "0245",
+      "leaf": 244,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$244/full/1600,/0/default.jpg",
+      "bytes": 466002
+    },
+    {
+      "folio": "0246",
+      "leaf": 245,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$245/full/1600,/0/default.jpg",
+      "bytes": 504877
+    },
+    {
+      "folio": "0247",
+      "leaf": 246,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$246/full/1600,/0/default.jpg",
+      "bytes": 460822
+    },
+    {
+      "folio": "0248",
+      "leaf": 247,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$247/full/1600,/0/default.jpg",
+      "bytes": 397588
+    },
+    {
+      "folio": "0249",
+      "leaf": 248,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$248/full/1600,/0/default.jpg",
+      "bytes": 521471
+    },
+    {
+      "folio": "0250",
+      "leaf": 249,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$249/full/1600,/0/default.jpg",
+      "bytes": 505091
+    },
+    {
+      "folio": "0251",
+      "leaf": 250,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$250/full/1600,/0/default.jpg",
+      "bytes": 508516
+    },
+    {
+      "folio": "0252",
+      "leaf": 251,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$251/full/1600,/0/default.jpg",
+      "bytes": 498525
+    },
+    {
+      "folio": "0253",
+      "leaf": 252,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$252/full/1600,/0/default.jpg",
+      "bytes": 532091
+    },
+    {
+      "folio": "0254",
+      "leaf": 253,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$253/full/1600,/0/default.jpg",
+      "bytes": 534964
+    },
+    {
+      "folio": "0255",
+      "leaf": 254,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$254/full/1600,/0/default.jpg",
+      "bytes": 464379
+    },
+    {
+      "folio": "0256",
+      "leaf": 255,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$255/full/1600,/0/default.jpg",
+      "bytes": 481579
+    },
+    {
+      "folio": "0257",
+      "leaf": 256,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$256/full/1600,/0/default.jpg",
+      "bytes": 511543
+    },
+    {
+      "folio": "0258",
+      "leaf": 257,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$257/full/1600,/0/default.jpg",
+      "bytes": 431041
+    },
+    {
+      "folio": "0259",
+      "leaf": 258,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$258/full/1600,/0/default.jpg",
+      "bytes": 519568
+    },
+    {
+      "folio": "0260",
+      "leaf": 259,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$259/full/1600,/0/default.jpg",
+      "bytes": 473218
+    },
+    {
+      "folio": "0261",
+      "leaf": 260,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$260/full/1600,/0/default.jpg",
+      "bytes": 515308
+    },
+    {
+      "folio": "0262",
+      "leaf": 261,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$261/full/1600,/0/default.jpg",
+      "bytes": 570934
+    },
+    {
+      "folio": "0263",
+      "leaf": 262,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$262/full/1600,/0/default.jpg",
+      "bytes": 561242
+    },
+    {
+      "folio": "0264",
+      "leaf": 263,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$263/full/1600,/0/default.jpg",
+      "bytes": 545318
+    },
+    {
+      "folio": "0265",
+      "leaf": 264,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$264/full/1600,/0/default.jpg",
+      "bytes": 539915
+    },
+    {
+      "folio": "0266",
+      "leaf": 265,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$265/full/1600,/0/default.jpg",
+      "bytes": 569535
+    },
+    {
+      "folio": "0267",
+      "leaf": 266,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$266/full/1600,/0/default.jpg",
+      "bytes": 474228
+    },
+    {
+      "folio": "0268",
+      "leaf": 267,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$267/full/1600,/0/default.jpg",
+      "bytes": 496234
+    },
+    {
+      "folio": "0269",
+      "leaf": 268,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$268/full/1600,/0/default.jpg",
+      "bytes": 459896
+    },
+    {
+      "folio": "0270",
+      "leaf": 269,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$269/full/1600,/0/default.jpg",
+      "bytes": 511613
+    },
+    {
+      "folio": "0271",
+      "leaf": 270,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$270/full/1600,/0/default.jpg",
+      "bytes": 583258
+    },
+    {
+      "folio": "0272",
+      "leaf": 271,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$271/full/1600,/0/default.jpg",
+      "bytes": 527990
+    },
+    {
+      "folio": "0273",
+      "leaf": 272,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$272/full/1600,/0/default.jpg",
+      "bytes": 560104
+    },
+    {
+      "folio": "0274",
+      "leaf": 273,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$273/full/1600,/0/default.jpg",
+      "bytes": 457003
+    },
+    {
+      "folio": "0275",
+      "leaf": 274,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$274/full/1600,/0/default.jpg",
+      "bytes": 525529
+    },
+    {
+      "folio": "0276",
+      "leaf": 275,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$275/full/1600,/0/default.jpg",
+      "bytes": 584985
+    },
+    {
+      "folio": "0277",
+      "leaf": 276,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$276/full/1600,/0/default.jpg",
+      "bytes": 458813
+    },
+    {
+      "folio": "0278",
+      "leaf": 277,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$277/full/1600,/0/default.jpg",
+      "bytes": 548451
+    },
+    {
+      "folio": "0279",
+      "leaf": 278,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$278/full/1600,/0/default.jpg",
+      "bytes": 518673
+    },
+    {
+      "folio": "0280",
+      "leaf": 279,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$279/full/1600,/0/default.jpg",
+      "bytes": 509269
+    },
+    {
+      "folio": "0281",
+      "leaf": 280,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$280/full/1600,/0/default.jpg",
+      "bytes": 491645
+    },
+    {
+      "folio": "0282",
+      "leaf": 281,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$281/full/1600,/0/default.jpg",
+      "bytes": 437200
+    },
+    {
+      "folio": "0283",
+      "leaf": 282,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$282/full/1600,/0/default.jpg",
+      "bytes": 497078
+    },
+    {
+      "folio": "0284",
+      "leaf": 283,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$283/full/1600,/0/default.jpg",
+      "bytes": 433954
+    },
+    {
+      "folio": "0285",
+      "leaf": 284,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$284/full/1600,/0/default.jpg",
+      "bytes": 507451
+    },
+    {
+      "folio": "0286",
+      "leaf": 285,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$285/full/1600,/0/default.jpg",
+      "bytes": 505403
+    },
+    {
+      "folio": "0287",
+      "leaf": 286,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$286/full/1600,/0/default.jpg",
+      "bytes": 520093
+    },
+    {
+      "folio": "0288",
+      "leaf": 287,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$287/full/1600,/0/default.jpg",
+      "bytes": 379973
+    },
+    {
+      "folio": "0289",
+      "leaf": 288,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$288/full/1600,/0/default.jpg",
+      "bytes": 495041
+    },
+    {
+      "folio": "0290",
+      "leaf": 289,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$289/full/1600,/0/default.jpg",
+      "bytes": 517256
+    },
+    {
+      "folio": "0291",
+      "leaf": 290,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$290/full/1600,/0/default.jpg",
+      "bytes": 521340
+    },
+    {
+      "folio": "0292",
+      "leaf": 291,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$291/full/1600,/0/default.jpg",
+      "bytes": 470977
+    },
+    {
+      "folio": "0293",
+      "leaf": 292,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$292/full/1600,/0/default.jpg",
+      "bytes": 546207
+    },
+    {
+      "folio": "0294",
+      "leaf": 293,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$293/full/1600,/0/default.jpg",
+      "bytes": 412044
+    },
+    {
+      "folio": "0295",
+      "leaf": 294,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$294/full/1600,/0/default.jpg",
+      "bytes": 499902
+    },
+    {
+      "folio": "0296",
+      "leaf": 295,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$295/full/1600,/0/default.jpg",
+      "bytes": 513059
+    },
+    {
+      "folio": "0297",
+      "leaf": 296,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$296/full/1600,/0/default.jpg",
+      "bytes": 504169
+    },
+    {
+      "folio": "0298",
+      "leaf": 297,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$297/full/1600,/0/default.jpg",
+      "bytes": 468962
+    },
+    {
+      "folio": "0299",
+      "leaf": 298,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$298/full/1600,/0/default.jpg",
+      "bytes": 576837
+    },
+    {
+      "folio": "0300",
+      "leaf": 299,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$299/full/1600,/0/default.jpg",
+      "bytes": 529923
+    },
+    {
+      "folio": "0301",
+      "leaf": 300,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$300/full/1600,/0/default.jpg",
+      "bytes": 552014
+    },
+    {
+      "folio": "0302",
+      "leaf": 301,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$301/full/1600,/0/default.jpg",
+      "bytes": 534373
+    },
+    {
+      "folio": "0303",
+      "leaf": 302,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$302/full/1600,/0/default.jpg",
+      "bytes": 619658
+    },
+    {
+      "folio": "0304",
+      "leaf": 303,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$303/full/1600,/0/default.jpg",
+      "bytes": 533779
+    },
+    {
+      "folio": "0305",
+      "leaf": 304,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$304/full/1600,/0/default.jpg",
+      "bytes": 569160
+    },
+    {
+      "folio": "0306",
+      "leaf": 305,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$305/full/1600,/0/default.jpg",
+      "bytes": 580339
+    },
+    {
+      "folio": "0307",
+      "leaf": 306,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$306/full/1600,/0/default.jpg",
+      "bytes": 578981
+    },
+    {
+      "folio": "0308",
+      "leaf": 307,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$307/full/1600,/0/default.jpg",
+      "bytes": 567479
+    },
+    {
+      "folio": "0309",
+      "leaf": 308,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$308/full/1600,/0/default.jpg",
+      "bytes": 557420
+    },
+    {
+      "folio": "0310",
+      "leaf": 309,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$309/full/1600,/0/default.jpg",
+      "bytes": 551354
+    },
+    {
+      "folio": "0311",
+      "leaf": 310,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$310/full/1600,/0/default.jpg",
+      "bytes": 457332
+    },
+    {
+      "folio": "0312",
+      "leaf": 311,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$311/full/1600,/0/default.jpg",
+      "bytes": 523221
+    },
+    {
+      "folio": "0313",
+      "leaf": 312,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$312/full/1600,/0/default.jpg",
+      "bytes": 478943
+    },
+    {
+      "folio": "0314",
+      "leaf": 313,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$313/full/1600,/0/default.jpg",
+      "bytes": 419999
+    },
+    {
+      "folio": "0315",
+      "leaf": 314,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$314/full/1600,/0/default.jpg",
+      "bytes": 478614
+    },
+    {
+      "folio": "0316",
+      "leaf": 315,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$315/full/1600,/0/default.jpg",
+      "bytes": 404688
+    },
+    {
+      "folio": "0317",
+      "leaf": 316,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$316/full/1600,/0/default.jpg",
+      "bytes": 454974
+    },
+    {
+      "folio": "0318",
+      "leaf": 317,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$317/full/1600,/0/default.jpg",
+      "bytes": 507493
+    },
+    {
+      "folio": "0319",
+      "leaf": 318,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$318/full/1600,/0/default.jpg",
+      "bytes": 421041
+    },
+    {
+      "folio": "0320",
+      "leaf": 319,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$319/full/1600,/0/default.jpg",
+      "bytes": 451493
+    },
+    {
+      "folio": "0321",
+      "leaf": 320,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$320/full/1600,/0/default.jpg",
+      "bytes": 428577
+    },
+    {
+      "folio": "0322",
+      "leaf": 321,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$321/full/1600,/0/default.jpg",
+      "bytes": 375974
+    },
+    {
+      "folio": "0323",
+      "leaf": 322,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$322/full/1600,/0/default.jpg",
+      "bytes": 504387
+    },
+    {
+      "folio": "0324",
+      "leaf": 323,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$323/full/1600,/0/default.jpg",
+      "bytes": 420861
+    },
+    {
+      "folio": "0325",
+      "leaf": 324,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$324/full/1600,/0/default.jpg",
+      "bytes": 445396
+    },
+    {
+      "folio": "0326",
+      "leaf": 325,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$325/full/1600,/0/default.jpg",
+      "bytes": 516856
+    },
+    {
+      "folio": "0327",
+      "leaf": 326,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$326/full/1600,/0/default.jpg",
+      "bytes": 567466
+    },
+    {
+      "folio": "0328",
+      "leaf": 327,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$327/full/1600,/0/default.jpg",
+      "bytes": 381793
+    },
+    {
+      "folio": "0329",
+      "leaf": 328,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$328/full/1600,/0/default.jpg",
+      "bytes": 317630
+    },
+    {
+      "folio": "0330",
+      "leaf": 329,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$329/full/1600,/0/default.jpg",
+      "bytes": 361652
+    },
+    {
+      "folio": "0331",
+      "leaf": 330,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$330/full/1600,/0/default.jpg",
+      "bytes": 584840
+    },
+    {
+      "folio": "0332",
+      "leaf": 331,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$331/full/1600,/0/default.jpg",
+      "bytes": 446796
+    },
+    {
+      "folio": "0333",
+      "leaf": 332,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$332/full/1600,/0/default.jpg",
+      "bytes": 568294
+    },
+    {
+      "folio": "0334",
+      "leaf": 333,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$333/full/1600,/0/default.jpg",
+      "bytes": 450903
+    },
+    {
+      "folio": "0335",
+      "leaf": 334,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$334/full/1600,/0/default.jpg",
+      "bytes": 482618
+    },
+    {
+      "folio": "0336",
+      "leaf": 335,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$335/full/1600,/0/default.jpg",
+      "bytes": 495753
+    },
+    {
+      "folio": "0337",
+      "leaf": 336,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$336/full/1600,/0/default.jpg",
+      "bytes": 541978
+    },
+    {
+      "folio": "0338",
+      "leaf": 337,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$337/full/1600,/0/default.jpg",
+      "bytes": 354916
+    },
+    {
+      "folio": "0339",
+      "leaf": 338,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$338/full/1600,/0/default.jpg",
+      "bytes": 507467
+    },
+    {
+      "folio": "0340",
+      "leaf": 339,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$339/full/1600,/0/default.jpg",
+      "bytes": 395121
+    },
+    {
+      "folio": "0341",
+      "leaf": 340,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$340/full/1600,/0/default.jpg",
+      "bytes": 587136
+    },
+    {
+      "folio": "0342",
+      "leaf": 341,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$341/full/1600,/0/default.jpg",
+      "bytes": 453745
+    },
+    {
+      "folio": "0343",
+      "leaf": 342,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$342/full/1600,/0/default.jpg",
+      "bytes": 420797
+    },
+    {
+      "folio": "0344",
+      "leaf": 343,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$343/full/1600,/0/default.jpg",
+      "bytes": 540710
+    },
+    {
+      "folio": "0345",
+      "leaf": 344,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$344/full/1600,/0/default.jpg",
+      "bytes": 489679
+    },
+    {
+      "folio": "0346",
+      "leaf": 345,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$345/full/1600,/0/default.jpg",
+      "bytes": 607018
+    },
+    {
+      "folio": "0347",
+      "leaf": 346,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$346/full/1600,/0/default.jpg",
+      "bytes": 497522
+    },
+    {
+      "folio": "0348",
+      "leaf": 347,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$347/full/1600,/0/default.jpg",
+      "bytes": 547254
+    },
+    {
+      "folio": "0349",
+      "leaf": 348,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$348/full/1600,/0/default.jpg",
+      "bytes": 559394
+    },
+    {
+      "folio": "0350",
+      "leaf": 349,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$349/full/1600,/0/default.jpg",
+      "bytes": 532265
+    },
+    {
+      "folio": "0351",
+      "leaf": 350,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$350/full/1600,/0/default.jpg",
+      "bytes": 469979
+    },
+    {
+      "folio": "0352",
+      "leaf": 351,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$351/full/1600,/0/default.jpg",
+      "bytes": 385030
+    },
+    {
+      "folio": "0353",
+      "leaf": 352,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$352/full/1600,/0/default.jpg",
+      "bytes": 567812
+    },
+    {
+      "folio": "0354",
+      "leaf": 353,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$353/full/1600,/0/default.jpg",
+      "bytes": 535602
+    },
+    {
+      "folio": "0355",
+      "leaf": 354,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$354/full/1600,/0/default.jpg",
+      "bytes": 564837
+    },
+    {
+      "folio": "0356",
+      "leaf": 355,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$355/full/1600,/0/default.jpg",
+      "bytes": 559963
+    },
+    {
+      "folio": "0357",
+      "leaf": 356,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$356/full/1600,/0/default.jpg",
+      "bytes": 535970
+    },
+    {
+      "folio": "0358",
+      "leaf": 357,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$357/full/1600,/0/default.jpg",
+      "bytes": 489696
+    },
+    {
+      "folio": "0359",
+      "leaf": 358,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$358/full/1600,/0/default.jpg",
+      "bytes": 536562
+    },
+    {
+      "folio": "0360",
+      "leaf": 359,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$359/full/1600,/0/default.jpg",
+      "bytes": 531768
+    },
+    {
+      "folio": "0361",
+      "leaf": 360,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$360/full/1600,/0/default.jpg",
+      "bytes": 553480
+    },
+    {
+      "folio": "0362",
+      "leaf": 361,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$361/full/1600,/0/default.jpg",
+      "bytes": 344072
+    },
+    {
+      "folio": "0363",
+      "leaf": 362,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$362/full/1600,/0/default.jpg",
+      "bytes": 551491
+    },
+    {
+      "folio": "0364",
+      "leaf": 363,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$363/full/1600,/0/default.jpg",
+      "bytes": 510194
+    },
+    {
+      "folio": "0365",
+      "leaf": 364,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$364/full/1600,/0/default.jpg",
+      "bytes": 532133
+    },
+    {
+      "folio": "0366",
+      "leaf": 365,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$365/full/1600,/0/default.jpg",
+      "bytes": 245485
+    },
+    {
+      "folio": "0367",
+      "leaf": 366,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$366/full/1600,/0/default.jpg",
+      "bytes": 428730
+    },
+    {
+      "folio": "0368",
+      "leaf": 367,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$367/full/1600,/0/default.jpg",
+      "bytes": 322865
+    },
+    {
+      "folio": "0369",
+      "leaf": 368,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$368/full/1600,/0/default.jpg",
+      "bytes": 499649
+    },
+    {
+      "folio": "0370",
+      "leaf": 369,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$369/full/1600,/0/default.jpg",
+      "bytes": 479872
+    },
+    {
+      "folio": "0371",
+      "leaf": 370,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$370/full/1600,/0/default.jpg",
+      "bytes": 348990
+    },
+    {
+      "folio": "0372",
+      "leaf": 371,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$371/full/1600,/0/default.jpg",
+      "bytes": 494400
+    },
+    {
+      "folio": "0373",
+      "leaf": 372,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$372/full/1600,/0/default.jpg",
+      "bytes": 538771
+    },
+    {
+      "folio": "0374",
+      "leaf": 373,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$373/full/1600,/0/default.jpg",
+      "bytes": 340091
+    },
+    {
+      "folio": "0375",
+      "leaf": 374,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$374/full/1600,/0/default.jpg",
+      "bytes": 561101
+    },
+    {
+      "folio": "0376",
+      "leaf": 375,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$375/full/1600,/0/default.jpg",
+      "bytes": 409686
+    },
+    {
+      "folio": "0377",
+      "leaf": 376,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$376/full/1600,/0/default.jpg",
+      "bytes": 409369
+    },
+    {
+      "folio": "0378",
+      "leaf": 377,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$377/full/1600,/0/default.jpg",
+      "bytes": 543644
+    },
+    {
+      "folio": "0379",
+      "leaf": 378,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$378/full/1600,/0/default.jpg",
+      "bytes": 572407
+    },
+    {
+      "folio": "0380",
+      "leaf": 379,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$379/full/1600,/0/default.jpg",
+      "bytes": 388527
+    },
+    {
+      "folio": "0381",
+      "leaf": 380,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$380/full/1600,/0/default.jpg",
+      "bytes": 475103
+    },
+    {
+      "folio": "0382",
+      "leaf": 381,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$381/full/1600,/0/default.jpg",
+      "bytes": 294484
+    },
+    {
+      "folio": "0383",
+      "leaf": 382,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$382/full/1600,/0/default.jpg",
+      "bytes": 512281
+    },
+    {
+      "folio": "0384",
+      "leaf": 383,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$383/full/1600,/0/default.jpg",
+      "bytes": 435235
+    },
+    {
+      "folio": "0385",
+      "leaf": 384,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$384/full/1600,/0/default.jpg",
+      "bytes": 401387
+    },
+    {
+      "folio": "0386",
+      "leaf": 385,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$385/full/1600,/0/default.jpg",
+      "bytes": 325156
+    },
+    {
+      "folio": "0387",
+      "leaf": 386,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$386/full/1600,/0/default.jpg",
+      "bytes": 546880
+    },
+    {
+      "folio": "0388",
+      "leaf": 387,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$387/full/1600,/0/default.jpg",
+      "bytes": 459341
+    },
+    {
+      "folio": "0389",
+      "leaf": 388,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$388/full/1600,/0/default.jpg",
+      "bytes": 398693
+    },
+    {
+      "folio": "0390",
+      "leaf": 389,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$389/full/1600,/0/default.jpg",
+      "bytes": 510787
+    },
+    {
+      "folio": "0391",
+      "leaf": 390,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$390/full/1600,/0/default.jpg",
+      "bytes": 487466
+    },
+    {
+      "folio": "0392",
+      "leaf": 391,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$391/full/1600,/0/default.jpg",
+      "bytes": 383184
+    },
+    {
+      "folio": "0393",
+      "leaf": 392,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$392/full/1600,/0/default.jpg",
+      "bytes": 571121
+    },
+    {
+      "folio": "0394",
+      "leaf": 393,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$393/full/1600,/0/default.jpg",
+      "bytes": 340795
+    },
+    {
+      "folio": "0395",
+      "leaf": 394,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$394/full/1600,/0/default.jpg",
+      "bytes": 439777
+    },
+    {
+      "folio": "0396",
+      "leaf": 395,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$395/full/1600,/0/default.jpg",
+      "bytes": 378362
+    },
+    {
+      "folio": "0397",
+      "leaf": 396,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$396/full/1600,/0/default.jpg",
+      "bytes": 451041
+    },
+    {
+      "folio": "0398",
+      "leaf": 397,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$397/full/1600,/0/default.jpg",
+      "bytes": 310683
+    },
+    {
+      "folio": "0399",
+      "leaf": 398,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$398/full/1600,/0/default.jpg",
+      "bytes": 329423
+    },
+    {
+      "folio": "0400",
+      "leaf": 399,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$399/full/1600,/0/default.jpg",
+      "bytes": 539926
+    },
+    {
+      "folio": "0401",
+      "leaf": 400,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$400/full/1600,/0/default.jpg",
+      "bytes": 577247
+    },
+    {
+      "folio": "0402",
+      "leaf": 401,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$401/full/1600,/0/default.jpg",
+      "bytes": 454113
+    },
+    {
+      "folio": "0403",
+      "leaf": 402,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$402/full/1600,/0/default.jpg",
+      "bytes": 553812
+    },
+    {
+      "folio": "0404",
+      "leaf": 403,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$403/full/1600,/0/default.jpg",
+      "bytes": 433263
+    },
+    {
+      "folio": "0405",
+      "leaf": 404,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$404/full/1600,/0/default.jpg",
+      "bytes": 398673
+    },
+    {
+      "folio": "0406",
+      "leaf": 405,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$405/full/1600,/0/default.jpg",
+      "bytes": 530803
+    },
+    {
+      "folio": "0407",
+      "leaf": 406,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$406/full/1600,/0/default.jpg",
+      "bytes": 486948
+    },
+    {
+      "folio": "0408",
+      "leaf": 407,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$407/full/1600,/0/default.jpg",
+      "bytes": 465254
+    },
+    {
+      "folio": "0409",
+      "leaf": 408,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$408/full/1600,/0/default.jpg",
+      "bytes": 528996
+    },
+    {
+      "folio": "0410",
+      "leaf": 409,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$409/full/1600,/0/default.jpg",
+      "bytes": 494848
+    },
+    {
+      "folio": "0411",
+      "leaf": 410,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$410/full/1600,/0/default.jpg",
+      "bytes": 567599
+    },
+    {
+      "folio": "0412",
+      "leaf": 411,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$411/full/1600,/0/default.jpg",
+      "bytes": 448398
+    },
+    {
+      "folio": "0413",
+      "leaf": 412,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$412/full/1600,/0/default.jpg",
+      "bytes": 433770
+    },
+    {
+      "folio": "0414",
+      "leaf": 413,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$413/full/1600,/0/default.jpg",
+      "bytes": 424665
+    },
+    {
+      "folio": "0415",
+      "leaf": 414,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$414/full/1600,/0/default.jpg",
+      "bytes": 406794
+    },
+    {
+      "folio": "0416",
+      "leaf": 415,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$415/full/1600,/0/default.jpg",
+      "bytes": 512833
+    },
+    {
+      "folio": "0417",
+      "leaf": 416,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$416/full/1600,/0/default.jpg",
+      "bytes": 435951
+    },
+    {
+      "folio": "0418",
+      "leaf": 417,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$417/full/1600,/0/default.jpg",
+      "bytes": 508466
+    },
+    {
+      "folio": "0419",
+      "leaf": 418,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$418/full/1600,/0/default.jpg",
+      "bytes": 541716
+    },
+    {
+      "folio": "0420",
+      "leaf": 419,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$419/full/1600,/0/default.jpg",
+      "bytes": 549417
+    },
+    {
+      "folio": "0421",
+      "leaf": 420,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$420/full/1600,/0/default.jpg",
+      "bytes": 441161
+    },
+    {
+      "folio": "0422",
+      "leaf": 421,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$421/full/1600,/0/default.jpg",
+      "bytes": 495846
+    },
+    {
+      "folio": "0423",
+      "leaf": 422,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$422/full/1600,/0/default.jpg",
+      "bytes": 406916
+    },
+    {
+      "folio": "0424",
+      "leaf": 423,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$423/full/1600,/0/default.jpg",
+      "bytes": 498958
+    },
+    {
+      "folio": "0425",
+      "leaf": 424,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$424/full/1600,/0/default.jpg",
+      "bytes": 342563
+    },
+    {
+      "folio": "0426",
+      "leaf": 425,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$425/full/1600,/0/default.jpg",
+      "bytes": 412765
+    },
+    {
+      "folio": "0427",
+      "leaf": 426,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$426/full/1600,/0/default.jpg",
+      "bytes": 411488
+    },
+    {
+      "folio": "0428",
+      "leaf": 427,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$427/full/1600,/0/default.jpg",
+      "bytes": 527916
+    },
+    {
+      "folio": "0429",
+      "leaf": 428,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$428/full/1600,/0/default.jpg",
+      "bytes": 401476
+    },
+    {
+      "folio": "0430",
+      "leaf": 429,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$429/full/1600,/0/default.jpg",
+      "bytes": 464590
+    },
+    {
+      "folio": "0431",
+      "leaf": 430,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$430/full/1600,/0/default.jpg",
+      "bytes": 330184
+    },
+    {
+      "folio": "0432",
+      "leaf": 431,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$431/full/1600,/0/default.jpg",
+      "bytes": 412230
+    },
+    {
+      "folio": "0433",
+      "leaf": 432,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$432/full/1600,/0/default.jpg",
+      "bytes": 535031
+    },
+    {
+      "folio": "0434",
+      "leaf": 433,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$433/full/1600,/0/default.jpg",
+      "bytes": 543354
+    },
+    {
+      "folio": "0435",
+      "leaf": 434,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$434/full/1600,/0/default.jpg",
+      "bytes": 557448
+    },
+    {
+      "folio": "0436",
+      "leaf": 435,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$435/full/1600,/0/default.jpg",
+      "bytes": 530514
+    },
+    {
+      "folio": "0437",
+      "leaf": 436,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$436/full/1600,/0/default.jpg",
+      "bytes": 533566
+    },
+    {
+      "folio": "0438",
+      "leaf": 437,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$437/full/1600,/0/default.jpg",
+      "bytes": 526145
+    },
+    {
+      "folio": "0439",
+      "leaf": 438,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$438/full/1600,/0/default.jpg",
+      "bytes": 530588
+    },
+    {
+      "folio": "0440",
+      "leaf": 439,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$439/full/1600,/0/default.jpg",
+      "bytes": 546523
+    },
+    {
+      "folio": "0441",
+      "leaf": 440,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$440/full/1600,/0/default.jpg",
+      "bytes": 546212
+    },
+    {
+      "folio": "0442",
+      "leaf": 441,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$441/full/1600,/0/default.jpg",
+      "bytes": 539506
+    },
+    {
+      "folio": "0443",
+      "leaf": 442,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$442/full/1600,/0/default.jpg",
+      "bytes": 652070
+    },
+    {
+      "folio": "0444",
+      "leaf": 443,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$443/full/1600,/0/default.jpg",
+      "bytes": 508127
+    },
+    {
+      "folio": "0445",
+      "leaf": 444,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$444/full/1600,/0/default.jpg",
+      "bytes": 550034
+    },
+    {
+      "folio": "0446",
+      "leaf": 445,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$445/full/1600,/0/default.jpg",
+      "bytes": 491353
+    },
+    {
+      "folio": "0447",
+      "leaf": 446,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$446/full/1600,/0/default.jpg",
+      "bytes": 485882
+    },
+    {
+      "folio": "0448",
+      "leaf": 447,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$447/full/1600,/0/default.jpg",
+      "bytes": 487075
+    },
+    {
+      "folio": "0449",
+      "leaf": 448,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$448/full/1600,/0/default.jpg",
+      "bytes": 566238
+    },
+    {
+      "folio": "0450",
+      "leaf": 449,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$449/full/1600,/0/default.jpg",
+      "bytes": 470367
+    },
+    {
+      "folio": "0451",
+      "leaf": 450,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$450/full/1600,/0/default.jpg",
+      "bytes": 524344
+    },
+    {
+      "folio": "0452",
+      "leaf": 451,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$451/full/1600,/0/default.jpg",
+      "bytes": 522112
+    },
+    {
+      "folio": "0453",
+      "leaf": 452,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$452/full/1600,/0/default.jpg",
+      "bytes": 561791
+    },
+    {
+      "folio": "0454",
+      "leaf": 453,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$453/full/1600,/0/default.jpg",
+      "bytes": 518479
+    },
+    {
+      "folio": "0455",
+      "leaf": 454,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$454/full/1600,/0/default.jpg",
+      "bytes": 590103
+    },
+    {
+      "folio": "0456",
+      "leaf": 455,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$455/full/1600,/0/default.jpg",
+      "bytes": 498505
+    },
+    {
+      "folio": "0457",
+      "leaf": 456,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$456/full/1600,/0/default.jpg",
+      "bytes": 525123
+    },
+    {
+      "folio": "0458",
+      "leaf": 457,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$457/full/1600,/0/default.jpg",
+      "bytes": 528424
+    },
+    {
+      "folio": "0459",
+      "leaf": 458,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$458/full/1600,/0/default.jpg",
+      "bytes": 580852
+    },
+    {
+      "folio": "0460",
+      "leaf": 459,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$459/full/1600,/0/default.jpg",
+      "bytes": 550654
+    },
+    {
+      "folio": "0461",
+      "leaf": 460,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$460/full/1600,/0/default.jpg",
+      "bytes": 569005
+    },
+    {
+      "folio": "0462",
+      "leaf": 461,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$461/full/1600,/0/default.jpg",
+      "bytes": 539548
+    },
+    {
+      "folio": "0463",
+      "leaf": 462,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$462/full/1600,/0/default.jpg",
+      "bytes": 509250
+    },
+    {
+      "folio": "0464",
+      "leaf": 463,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$463/full/1600,/0/default.jpg",
+      "bytes": 534358
+    },
+    {
+      "folio": "0465",
+      "leaf": 464,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$464/full/1600,/0/default.jpg",
+      "bytes": 545600
+    },
+    {
+      "folio": "0466",
+      "leaf": 465,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$465/full/1600,/0/default.jpg",
+      "bytes": 384688
+    },
+    {
+      "folio": "0467",
+      "leaf": 466,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$466/full/1600,/0/default.jpg",
+      "bytes": 598907
+    },
+    {
+      "folio": "0468",
+      "leaf": 467,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$467/full/1600,/0/default.jpg",
+      "bytes": 548667
+    },
+    {
+      "folio": "0469",
+      "leaf": 468,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$468/full/1600,/0/default.jpg",
+      "bytes": 529583
+    },
+    {
+      "folio": "0470",
+      "leaf": 469,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$469/full/1600,/0/default.jpg",
+      "bytes": 559256
+    },
+    {
+      "folio": "0471",
+      "leaf": 470,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$470/full/1600,/0/default.jpg",
+      "bytes": 507834
+    },
+    {
+      "folio": "0472",
+      "leaf": 471,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$471/full/1600,/0/default.jpg",
+      "bytes": 435998
+    },
+    {
+      "folio": "0473",
+      "leaf": 472,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$472/full/1600,/0/default.jpg",
+      "bytes": 417219
+    },
+    {
+      "folio": "0474",
+      "leaf": 473,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$473/full/1600,/0/default.jpg",
+      "bytes": 555387
+    },
+    {
+      "folio": "0475",
+      "leaf": 474,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$474/full/1600,/0/default.jpg",
+      "bytes": 541638
+    },
+    {
+      "folio": "0476",
+      "leaf": 475,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$475/full/1600,/0/default.jpg",
+      "bytes": 572194
+    },
+    {
+      "folio": "0477",
+      "leaf": 476,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$476/full/1600,/0/default.jpg",
+      "bytes": 577855
+    },
+    {
+      "folio": "0478",
+      "leaf": 477,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$477/full/1600,/0/default.jpg",
+      "bytes": 544875
+    },
+    {
+      "folio": "0479",
+      "leaf": 478,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$478/full/1600,/0/default.jpg",
+      "bytes": 531273
+    },
+    {
+      "folio": "0480",
+      "leaf": 479,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$479/full/1600,/0/default.jpg",
+      "bytes": 544061
+    },
+    {
+      "folio": "0481",
+      "leaf": 480,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$480/full/1600,/0/default.jpg",
+      "bytes": 525879
+    },
+    {
+      "folio": "0482",
+      "leaf": 481,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$481/full/1600,/0/default.jpg",
+      "bytes": 519252
+    },
+    {
+      "folio": "0483",
+      "leaf": 482,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$482/full/1600,/0/default.jpg",
+      "bytes": 540497
+    },
+    {
+      "folio": "0484",
+      "leaf": 483,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$483/full/1600,/0/default.jpg",
+      "bytes": 534872
+    },
+    {
+      "folio": "0485",
+      "leaf": 484,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$484/full/1600,/0/default.jpg",
+      "bytes": 682005
+    },
+    {
+      "folio": "0486",
+      "leaf": 485,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$485/full/1600,/0/default.jpg",
+      "bytes": 584158
+    },
+    {
+      "folio": "0487",
+      "leaf": 486,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$486/full/1600,/0/default.jpg",
+      "bytes": 553124
+    },
+    {
+      "folio": "0488",
+      "leaf": 487,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$487/full/1600,/0/default.jpg",
+      "bytes": 524905
+    },
+    {
+      "folio": "0489",
+      "leaf": 488,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$488/full/1600,/0/default.jpg",
+      "bytes": 564251
+    },
+    {
+      "folio": "0490",
+      "leaf": 489,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$489/full/1600,/0/default.jpg",
+      "bytes": 535781
+    },
+    {
+      "folio": "0491",
+      "leaf": 490,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$490/full/1600,/0/default.jpg",
+      "bytes": 530958
+    },
+    {
+      "folio": "0492",
+      "leaf": 491,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$491/full/1600,/0/default.jpg",
+      "bytes": 475726
+    },
+    {
+      "folio": "0493",
+      "leaf": 492,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$492/full/1600,/0/default.jpg",
+      "bytes": 600337
+    },
+    {
+      "folio": "0494",
+      "leaf": 493,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$493/full/1600,/0/default.jpg",
+      "bytes": 522045
+    },
+    {
+      "folio": "0495",
+      "leaf": 494,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$494/full/1600,/0/default.jpg",
+      "bytes": 463891
+    },
+    {
+      "folio": "0496",
+      "leaf": 495,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$495/full/1600,/0/default.jpg",
+      "bytes": 545910
+    },
+    {
+      "folio": "0497",
+      "leaf": 496,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$496/full/1600,/0/default.jpg",
+      "bytes": 478724
+    },
+    {
+      "folio": "0498",
+      "leaf": 497,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$497/full/1600,/0/default.jpg",
+      "bytes": 568340
+    },
+    {
+      "folio": "0499",
+      "leaf": 498,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$498/full/1600,/0/default.jpg",
+      "bytes": 578669
+    },
+    {
+      "folio": "0500",
+      "leaf": 499,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$499/full/1600,/0/default.jpg",
+      "bytes": 727706
+    },
+    {
+      "folio": "0501",
+      "leaf": 500,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$500/full/1600,/0/default.jpg",
+      "bytes": 612153
+    },
+    {
+      "folio": "0502",
+      "leaf": 501,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$501/full/1600,/0/default.jpg",
+      "bytes": 406605
+    },
+    {
+      "folio": "0503",
+      "leaf": 502,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$502/full/1600,/0/default.jpg",
+      "bytes": 541339
+    },
+    {
+      "folio": "0504",
+      "leaf": 503,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$503/full/1600,/0/default.jpg",
+      "bytes": 444776
+    },
+    {
+      "folio": "0505",
+      "leaf": 504,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$504/full/1600,/0/default.jpg",
+      "bytes": 571637
+    },
+    {
+      "folio": "0506",
+      "leaf": 505,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$505/full/1600,/0/default.jpg",
+      "bytes": 558764
+    },
+    {
+      "folio": "0507",
+      "leaf": 506,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$506/full/1600,/0/default.jpg",
+      "bytes": 558505
+    },
+    {
+      "folio": "0508",
+      "leaf": 507,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$507/full/1600,/0/default.jpg",
+      "bytes": 240603
+    },
+    {
+      "folio": "0509",
+      "leaf": 508,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$508/full/1600,/0/default.jpg",
+      "bytes": 422168
+    },
+    {
+      "folio": "0510",
+      "leaf": 509,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$509/full/1600,/0/default.jpg",
+      "bytes": 509660
+    },
+    {
+      "folio": "0511",
+      "leaf": 510,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$510/full/1600,/0/default.jpg",
+      "bytes": 543931
+    },
+    {
+      "folio": "0512",
+      "leaf": 511,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$511/full/1600,/0/default.jpg",
+      "bytes": 515011
+    },
+    {
+      "folio": "0513",
+      "leaf": 512,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$512/full/1600,/0/default.jpg",
+      "bytes": 513514
+    },
+    {
+      "folio": "0514",
+      "leaf": 513,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$513/full/1600,/0/default.jpg",
+      "bytes": 480743
+    },
+    {
+      "folio": "0515",
+      "leaf": 514,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$514/full/1600,/0/default.jpg",
+      "bytes": 819941
+    },
+    {
+      "folio": "0516",
+      "leaf": 515,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$515/full/1600,/0/default.jpg",
+      "bytes": 499431
+    },
+    {
+      "folio": "0517",
+      "leaf": 516,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$516/full/1600,/0/default.jpg",
+      "bytes": 554678
+    },
+    {
+      "folio": "0518",
+      "leaf": 517,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$517/full/1600,/0/default.jpg",
+      "bytes": 406011
+    },
+    {
+      "folio": "0519",
+      "leaf": 518,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$518/full/1600,/0/default.jpg",
+      "bytes": 562599
+    },
+    {
+      "folio": "0520",
+      "leaf": 519,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$519/full/1600,/0/default.jpg",
+      "bytes": 428469
+    },
+    {
+      "folio": "0521",
+      "leaf": 520,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$520/full/1600,/0/default.jpg",
+      "bytes": 463684
+    },
+    {
+      "folio": "0522",
+      "leaf": 521,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$521/full/1600,/0/default.jpg",
+      "bytes": 430880
+    },
+    {
+      "folio": "0523",
+      "leaf": 522,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$522/full/1600,/0/default.jpg",
+      "bytes": 534189
+    },
+    {
+      "folio": "0524",
+      "leaf": 523,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$523/full/1600,/0/default.jpg",
+      "bytes": 373881
+    },
+    {
+      "folio": "0525",
+      "leaf": 524,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$524/full/1600,/0/default.jpg",
+      "bytes": 584445
+    },
+    {
+      "folio": "0526",
+      "leaf": 525,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$525/full/1600,/0/default.jpg",
+      "bytes": 510649
+    },
+    {
+      "folio": "0527",
+      "leaf": 526,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$526/full/1600,/0/default.jpg",
+      "bytes": 483665
+    },
+    {
+      "folio": "0528",
+      "leaf": 527,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$527/full/1600,/0/default.jpg",
+      "bytes": 556737
+    },
+    {
+      "folio": "0529",
+      "leaf": 528,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$528/full/1600,/0/default.jpg",
+      "bytes": 518134
+    },
+    {
+      "folio": "0530",
+      "leaf": 529,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$529/full/1600,/0/default.jpg",
+      "bytes": 519945
+    },
+    {
+      "folio": "0531",
+      "leaf": 530,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$530/full/1600,/0/default.jpg",
+      "bytes": 310967
+    },
+    {
+      "folio": "0532",
+      "leaf": 531,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$531/full/1600,/0/default.jpg",
+      "bytes": 426034
+    },
+    {
+      "folio": "0533",
+      "leaf": 532,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$532/full/1600,/0/default.jpg",
+      "bytes": 445578
+    },
+    {
+      "folio": "0534",
+      "leaf": 533,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$533/full/1600,/0/default.jpg",
+      "bytes": 457500
+    },
+    {
+      "folio": "0535",
+      "leaf": 534,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$534/full/1600,/0/default.jpg",
+      "bytes": 504896
+    },
+    {
+      "folio": "0536",
+      "leaf": 535,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$535/full/1600,/0/default.jpg",
+      "bytes": 561313
+    },
+    {
+      "folio": "0537",
+      "leaf": 536,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$536/full/1600,/0/default.jpg",
+      "bytes": 505951
+    },
+    {
+      "folio": "0538",
+      "leaf": 537,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$537/full/1600,/0/default.jpg",
+      "bytes": 527915
+    },
+    {
+      "folio": "0539",
+      "leaf": 538,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$538/full/1600,/0/default.jpg",
+      "bytes": 585524
+    },
+    {
+      "folio": "0540",
+      "leaf": 539,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$539/full/1600,/0/default.jpg",
+      "bytes": 306722
+    },
+    {
+      "folio": "0541",
+      "leaf": 540,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$540/full/1600,/0/default.jpg",
+      "bytes": 375844
+    },
+    {
+      "folio": "0542",
+      "leaf": 541,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$541/full/1600,/0/default.jpg",
+      "bytes": 363358
+    },
+    {
+      "folio": "0543",
+      "leaf": 542,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$542/full/1600,/0/default.jpg",
+      "bytes": 362018
+    },
+    {
+      "folio": "0544",
+      "leaf": 543,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$543/full/1600,/0/default.jpg",
+      "bytes": 523910
+    },
+    {
+      "folio": "0545",
+      "leaf": 544,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$544/full/1600,/0/default.jpg",
+      "bytes": 520132
+    },
+    {
+      "folio": "0546",
+      "leaf": 545,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$545/full/1600,/0/default.jpg",
+      "bytes": 393781
+    },
+    {
+      "folio": "0547",
+      "leaf": 546,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$546/full/1600,/0/default.jpg",
+      "bytes": 603980
+    },
+    {
+      "folio": "0548",
+      "leaf": 547,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$547/full/1600,/0/default.jpg",
+      "bytes": 553466
+    },
+    {
+      "folio": "0549",
+      "leaf": 548,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$548/full/1600,/0/default.jpg",
+      "bytes": 522870
+    },
+    {
+      "folio": "0550",
+      "leaf": 549,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$549/full/1600,/0/default.jpg",
+      "bytes": 487029
+    },
+    {
+      "folio": "0551",
+      "leaf": 550,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$550/full/1600,/0/default.jpg",
+      "bytes": 520619
+    },
+    {
+      "folio": "0552",
+      "leaf": 551,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$551/full/1600,/0/default.jpg",
+      "bytes": 522893
+    },
+    {
+      "folio": "0553",
+      "leaf": 552,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$552/full/1600,/0/default.jpg",
+      "bytes": 370260
+    },
+    {
+      "folio": "0554",
+      "leaf": 553,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$553/full/1600,/0/default.jpg",
+      "bytes": 307394
+    },
+    {
+      "folio": "0555",
+      "leaf": 554,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$554/full/1600,/0/default.jpg",
+      "bytes": 331718
+    },
+    {
+      "folio": "0556",
+      "leaf": 555,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$555/full/1600,/0/default.jpg",
+      "bytes": 298954
+    },
+    {
+      "folio": "0557",
+      "leaf": 556,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$556/full/1600,/0/default.jpg",
+      "bytes": 431613
+    },
+    {
+      "folio": "0558",
+      "leaf": 557,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$557/full/1600,/0/default.jpg",
+      "bytes": 429554
+    },
+    {
+      "folio": "0559",
+      "leaf": 558,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$558/full/1600,/0/default.jpg",
+      "bytes": 437027
+    },
+    {
+      "folio": "0560",
+      "leaf": 559,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$559/full/1600,/0/default.jpg",
+      "bytes": 355200
+    },
+    {
+      "folio": "0561",
+      "leaf": 560,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$560/full/1600,/0/default.jpg",
+      "bytes": 401033
+    },
+    {
+      "folio": "0562",
+      "leaf": 561,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$561/full/1600,/0/default.jpg",
+      "bytes": 414236
+    },
+    {
+      "folio": "0563",
+      "leaf": 562,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$562/full/1600,/0/default.jpg",
+      "bytes": 391146
+    },
+    {
+      "folio": "0564",
+      "leaf": 563,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$563/full/1600,/0/default.jpg",
+      "bytes": 300428
+    },
+    {
+      "folio": "0565",
+      "leaf": 564,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$564/full/1600,/0/default.jpg",
+      "bytes": 356094
+    },
+    {
+      "folio": "0566",
+      "leaf": 565,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$565/full/1600,/0/default.jpg",
+      "bytes": 286067
+    },
+    {
+      "folio": "0567",
+      "leaf": 566,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$566/full/1600,/0/default.jpg",
+      "bytes": 515914
+    },
+    {
+      "folio": "0568",
+      "leaf": 567,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$567/full/1600,/0/default.jpg",
+      "bytes": 542736
+    },
+    {
+      "folio": "0569",
+      "leaf": 568,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$568/full/1600,/0/default.jpg",
+      "bytes": 554177
+    },
+    {
+      "folio": "0570",
+      "leaf": 569,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$569/full/1600,/0/default.jpg",
+      "bytes": 533822
+    },
+    {
+      "folio": "0571",
+      "leaf": 570,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$570/full/1600,/0/default.jpg",
+      "bytes": 489149
+    },
+    {
+      "folio": "0572",
+      "leaf": 571,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$571/full/1600,/0/default.jpg",
+      "bytes": 297430
+    },
+    {
+      "folio": "0573",
+      "leaf": 572,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$572/full/1600,/0/default.jpg",
+      "bytes": 431040
+    },
+    {
+      "folio": "0574",
+      "leaf": 573,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$573/full/1600,/0/default.jpg",
+      "bytes": 538370
+    },
+    {
+      "folio": "0575",
+      "leaf": 574,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$574/full/1600,/0/default.jpg",
+      "bytes": 578795
+    },
+    {
+      "folio": "0576",
+      "leaf": 575,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$575/full/1600,/0/default.jpg",
+      "bytes": 470029
+    },
+    {
+      "folio": "0577",
+      "leaf": 576,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$576/full/1600,/0/default.jpg",
+      "bytes": 547376
+    },
+    {
+      "folio": "0578",
+      "leaf": 577,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$577/full/1600,/0/default.jpg",
+      "bytes": 353976
+    },
+    {
+      "folio": "0579",
+      "leaf": 578,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$578/full/1600,/0/default.jpg",
+      "bytes": 308120
+    },
+    {
+      "folio": "0580",
+      "leaf": 579,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$579/full/1600,/0/default.jpg",
+      "bytes": 431602
+    },
+    {
+      "folio": "0581",
+      "leaf": 580,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$580/full/1600,/0/default.jpg",
+      "bytes": 462315
+    },
+    {
+      "folio": "0582",
+      "leaf": 581,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$581/full/1600,/0/default.jpg",
+      "bytes": 513790
+    },
+    {
+      "folio": "0583",
+      "leaf": 582,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$582/full/1600,/0/default.jpg",
+      "bytes": 533469
+    },
+    {
+      "folio": "0584",
+      "leaf": 583,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$583/full/1600,/0/default.jpg",
+      "bytes": 382631
+    },
+    {
+      "folio": "0585",
+      "leaf": 584,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$584/full/1600,/0/default.jpg",
+      "bytes": 435084
+    },
+    {
+      "folio": "0586",
+      "leaf": 585,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$585/full/1600,/0/default.jpg",
+      "bytes": 446616
+    },
+    {
+      "folio": "0587",
+      "leaf": 586,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$586/full/1600,/0/default.jpg",
+      "bytes": 556183
+    },
+    {
+      "folio": "0588",
+      "leaf": 587,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$587/full/1600,/0/default.jpg",
+      "bytes": 392087
+    },
+    {
+      "folio": "0589",
+      "leaf": 588,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$588/full/1600,/0/default.jpg",
+      "bytes": 546266
+    },
+    {
+      "folio": "0590",
+      "leaf": 589,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$589/full/1600,/0/default.jpg",
+      "bytes": 502879
+    },
+    {
+      "folio": "0591",
+      "leaf": 590,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$590/full/1600,/0/default.jpg",
+      "bytes": 509039
+    },
+    {
+      "folio": "0592",
+      "leaf": 591,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$591/full/1600,/0/default.jpg",
+      "bytes": 388873
+    },
+    {
+      "folio": "0593",
+      "leaf": 592,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$592/full/1600,/0/default.jpg",
+      "bytes": 458169
+    },
+    {
+      "folio": "0594",
+      "leaf": 593,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$593/full/1600,/0/default.jpg",
+      "bytes": 332921
+    },
+    {
+      "folio": "0595",
+      "leaf": 594,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$594/full/1600,/0/default.jpg",
+      "bytes": 521902
+    },
+    {
+      "folio": "0596",
+      "leaf": 595,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$595/full/1600,/0/default.jpg",
+      "bytes": 490012
+    },
+    {
+      "folio": "0597",
+      "leaf": 596,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$596/full/1600,/0/default.jpg",
+      "bytes": 557252
+    },
+    {
+      "folio": "0598",
+      "leaf": 597,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$597/full/1600,/0/default.jpg",
+      "bytes": 547555
+    },
+    {
+      "folio": "0599",
+      "leaf": 598,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$598/full/1600,/0/default.jpg",
+      "bytes": 583740
+    },
+    {
+      "folio": "0600",
+      "leaf": 599,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$599/full/1600,/0/default.jpg",
+      "bytes": 425439
+    },
+    {
+      "folio": "0601",
+      "leaf": 600,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$600/full/1600,/0/default.jpg",
+      "bytes": 501792
+    },
+    {
+      "folio": "0602",
+      "leaf": 601,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$601/full/1600,/0/default.jpg",
+      "bytes": 574284
+    },
+    {
+      "folio": "0603",
+      "leaf": 602,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$602/full/1600,/0/default.jpg",
+      "bytes": 579068
+    },
+    {
+      "folio": "0604",
+      "leaf": 603,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$603/full/1600,/0/default.jpg",
+      "bytes": 637312
+    },
+    {
+      "folio": "0605",
+      "leaf": 604,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$604/full/1600,/0/default.jpg",
+      "bytes": 536852
+    },
+    {
+      "folio": "0606",
+      "leaf": 605,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$605/full/1600,/0/default.jpg",
+      "bytes": 520937
+    },
+    {
+      "folio": "0607",
+      "leaf": 606,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$606/full/1600,/0/default.jpg",
+      "bytes": 475126
+    },
+    {
+      "folio": "0608",
+      "leaf": 607,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$607/full/1600,/0/default.jpg",
+      "bytes": 413497
+    },
+    {
+      "folio": "0609",
+      "leaf": 608,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$608/full/1600,/0/default.jpg",
+      "bytes": 501053
+    },
+    {
+      "folio": "0610",
+      "leaf": 609,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$609/full/1600,/0/default.jpg",
+      "bytes": 517736
+    },
+    {
+      "folio": "0611",
+      "leaf": 610,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$610/full/1600,/0/default.jpg",
+      "bytes": 576589
+    },
+    {
+      "folio": "0612",
+      "leaf": 611,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$611/full/1600,/0/default.jpg",
+      "bytes": 612616
+    },
+    {
+      "folio": "0613",
+      "leaf": 612,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$612/full/1600,/0/default.jpg",
+      "bytes": 582298
+    },
+    {
+      "folio": "0614",
+      "leaf": 613,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$613/full/1600,/0/default.jpg",
+      "bytes": 420697
+    },
+    {
+      "folio": "0615",
+      "leaf": 614,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$614/full/1600,/0/default.jpg",
+      "bytes": 578735
+    },
+    {
+      "folio": "0616",
+      "leaf": 615,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$615/full/1600,/0/default.jpg",
+      "bytes": 531279
+    },
+    {
+      "folio": "0617",
+      "leaf": 616,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$616/full/1600,/0/default.jpg",
+      "bytes": 507062
+    },
+    {
+      "folio": "0618",
+      "leaf": 617,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$617/full/1600,/0/default.jpg",
+      "bytes": 391878
+    },
+    {
+      "folio": "0619",
+      "leaf": 618,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$618/full/1600,/0/default.jpg",
+      "bytes": 501962
+    },
+    {
+      "folio": "0620",
+      "leaf": 619,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$619/full/1600,/0/default.jpg",
+      "bytes": 535043
+    },
+    {
+      "folio": "0621",
+      "leaf": 620,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$620/full/1600,/0/default.jpg",
+      "bytes": 485336
+    },
+    {
+      "folio": "0622",
+      "leaf": 621,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$621/full/1600,/0/default.jpg",
+      "bytes": 523756
+    },
+    {
+      "folio": "0623",
+      "leaf": 622,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$622/full/1600,/0/default.jpg",
+      "bytes": 541017
+    },
+    {
+      "folio": "0624",
+      "leaf": 623,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$623/full/1600,/0/default.jpg",
+      "bytes": 470733
+    },
+    {
+      "folio": "0625",
+      "leaf": 624,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$624/full/1600,/0/default.jpg",
+      "bytes": 522252
+    },
+    {
+      "folio": "0626",
+      "leaf": 625,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$625/full/1600,/0/default.jpg",
+      "bytes": 514130
+    },
+    {
+      "folio": "0627",
+      "leaf": 626,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$626/full/1600,/0/default.jpg",
+      "bytes": 567016
+    },
+    {
+      "folio": "0628",
+      "leaf": 627,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$627/full/1600,/0/default.jpg",
+      "bytes": 498743
+    },
+    {
+      "folio": "0629",
+      "leaf": 628,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$628/full/1600,/0/default.jpg",
+      "bytes": 543726
+    },
+    {
+      "folio": "0630",
+      "leaf": 629,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$629/full/1600,/0/default.jpg",
+      "bytes": 556091
+    },
+    {
+      "folio": "0631",
+      "leaf": 630,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$630/full/1600,/0/default.jpg",
+      "bytes": 541266
+    },
+    {
+      "folio": "0632",
+      "leaf": 631,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$631/full/1600,/0/default.jpg",
+      "bytes": 385734
+    },
+    {
+      "folio": "0633",
+      "leaf": 632,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$632/full/1600,/0/default.jpg",
+      "bytes": 399278
+    },
+    {
+      "folio": "0634",
+      "leaf": 633,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$633/full/1600,/0/default.jpg",
+      "bytes": 518496
+    },
+    {
+      "folio": "0635",
+      "leaf": 634,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$634/full/1600,/0/default.jpg",
+      "bytes": 536690
+    },
+    {
+      "folio": "0636",
+      "leaf": 635,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$635/full/1600,/0/default.jpg",
+      "bytes": 390226
+    },
+    {
+      "folio": "0637",
+      "leaf": 636,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$636/full/1600,/0/default.jpg",
+      "bytes": 392753
+    },
+    {
+      "folio": "0638",
+      "leaf": 637,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$637/full/1600,/0/default.jpg",
+      "bytes": 514387
+    },
+    {
+      "folio": "0639",
+      "leaf": 638,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$638/full/1600,/0/default.jpg",
+      "bytes": 524765
+    },
+    {
+      "folio": "0640",
+      "leaf": 639,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$639/full/1600,/0/default.jpg",
+      "bytes": 543459
+    },
+    {
+      "folio": "0641",
+      "leaf": 640,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$640/full/1600,/0/default.jpg",
+      "bytes": 509773
+    },
+    {
+      "folio": "0642",
+      "leaf": 641,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$641/full/1600,/0/default.jpg",
+      "bytes": 416365
+    },
+    {
+      "folio": "0643",
+      "leaf": 642,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$642/full/1600,/0/default.jpg",
+      "bytes": 524320
+    },
+    {
+      "folio": "0644",
+      "leaf": 643,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$643/full/1600,/0/default.jpg",
+      "bytes": 441587
+    },
+    {
+      "folio": "0645",
+      "leaf": 644,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$644/full/1600,/0/default.jpg",
+      "bytes": 516110
+    },
+    {
+      "folio": "0646",
+      "leaf": 645,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$645/full/1600,/0/default.jpg",
+      "bytes": 509332
+    },
+    {
+      "folio": "0647",
+      "leaf": 646,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$646/full/1600,/0/default.jpg",
+      "bytes": 542352
+    },
+    {
+      "folio": "0648",
+      "leaf": 647,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$647/full/1600,/0/default.jpg",
+      "bytes": 540241
+    },
+    {
+      "folio": "0649",
+      "leaf": 648,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$648/full/1600,/0/default.jpg",
+      "bytes": 554595
+    },
+    {
+      "folio": "0650",
+      "leaf": 649,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$649/full/1600,/0/default.jpg",
+      "bytes": 505912
+    },
+    {
+      "folio": "0651",
+      "leaf": 650,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$650/full/1600,/0/default.jpg",
+      "bytes": 410978
+    },
+    {
+      "folio": "0652",
+      "leaf": 651,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$651/full/1600,/0/default.jpg",
+      "bytes": 571039
+    },
+    {
+      "folio": "0653",
+      "leaf": 652,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$652/full/1600,/0/default.jpg",
+      "bytes": 531091
+    },
+    {
+      "folio": "0654",
+      "leaf": 653,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$653/full/1600,/0/default.jpg",
+      "bytes": 538440
+    },
+    {
+      "folio": "0655",
+      "leaf": 654,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$654/full/1600,/0/default.jpg",
+      "bytes": 548552
+    },
+    {
+      "folio": "0656",
+      "leaf": 655,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$655/full/1600,/0/default.jpg",
+      "bytes": 419804
+    },
+    {
+      "folio": "0657",
+      "leaf": 656,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$656/full/1600,/0/default.jpg",
+      "bytes": 587742
+    },
+    {
+      "folio": "0658",
+      "leaf": 657,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$657/full/1600,/0/default.jpg",
+      "bytes": 502839
+    },
+    {
+      "folio": "0659",
+      "leaf": 658,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$658/full/1600,/0/default.jpg",
+      "bytes": 516925
+    },
+    {
+      "folio": "0660",
+      "leaf": 659,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$659/full/1600,/0/default.jpg",
+      "bytes": 485841
+    },
+    {
+      "folio": "0661",
+      "leaf": 660,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$660/full/1600,/0/default.jpg",
+      "bytes": 552254
+    },
+    {
+      "folio": "0662",
+      "leaf": 661,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$661/full/1600,/0/default.jpg",
+      "bytes": 537336
+    },
+    {
+      "folio": "0663",
+      "leaf": 662,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$662/full/1600,/0/default.jpg",
+      "bytes": 583973
+    },
+    {
+      "folio": "0664",
+      "leaf": 663,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$663/full/1600,/0/default.jpg",
+      "bytes": 571815
+    },
+    {
+      "folio": "0665",
+      "leaf": 664,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$664/full/1600,/0/default.jpg",
+      "bytes": 548712
+    },
+    {
+      "folio": "0666",
+      "leaf": 665,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$665/full/1600,/0/default.jpg",
+      "bytes": 358359
+    },
+    {
+      "folio": "0667",
+      "leaf": 666,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$666/full/1600,/0/default.jpg",
+      "bytes": 624677
+    },
+    {
+      "folio": "0668",
+      "leaf": 667,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$667/full/1600,/0/default.jpg",
+      "bytes": 527649
+    },
+    {
+      "folio": "0669",
+      "leaf": 668,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$668/full/1600,/0/default.jpg",
+      "bytes": 351824
+    },
+    {
+      "folio": "0670",
+      "leaf": 669,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$669/full/1600,/0/default.jpg",
+      "bytes": 572564
+    },
+    {
+      "folio": "0671",
+      "leaf": 670,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$670/full/1600,/0/default.jpg",
+      "bytes": 566499
+    },
+    {
+      "folio": "0672",
+      "leaf": 671,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$671/full/1600,/0/default.jpg",
+      "bytes": 437126
+    },
+    {
+      "folio": "0673",
+      "leaf": 672,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$672/full/1600,/0/default.jpg",
+      "bytes": 488778
+    },
+    {
+      "folio": "0674",
+      "leaf": 673,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$673/full/1600,/0/default.jpg",
+      "bytes": 585955
+    },
+    {
+      "folio": "0675",
+      "leaf": 674,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$674/full/1600,/0/default.jpg",
+      "bytes": 610381
+    },
+    {
+      "folio": "0676",
+      "leaf": 675,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$675/full/1600,/0/default.jpg",
+      "bytes": 530897
+    },
+    {
+      "folio": "0677",
+      "leaf": 676,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$676/full/1600,/0/default.jpg",
+      "bytes": 604134
+    },
+    {
+      "folio": "0678",
+      "leaf": 677,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$677/full/1600,/0/default.jpg",
+      "bytes": 535938
+    },
+    {
+      "folio": "0679",
+      "leaf": 678,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$678/full/1600,/0/default.jpg",
+      "bytes": 531658
+    },
+    {
+      "folio": "0680",
+      "leaf": 679,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$679/full/1600,/0/default.jpg",
+      "bytes": 500747
+    },
+    {
+      "folio": "0681",
+      "leaf": 680,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$680/full/1600,/0/default.jpg",
+      "bytes": 524687
+    },
+    {
+      "folio": "0682",
+      "leaf": 681,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$681/full/1600,/0/default.jpg",
+      "bytes": 510061
+    },
+    {
+      "folio": "0683",
+      "leaf": 682,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$682/full/1600,/0/default.jpg",
+      "bytes": 526895
+    },
+    {
+      "folio": "0684",
+      "leaf": 683,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$683/full/1600,/0/default.jpg",
+      "bytes": 544925
+    },
+    {
+      "folio": "0685",
+      "leaf": 684,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$684/full/1600,/0/default.jpg",
+      "bytes": 387880
+    },
+    {
+      "folio": "0686",
+      "leaf": 685,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$685/full/1600,/0/default.jpg",
+      "bytes": 500927
+    },
+    {
+      "folio": "0687",
+      "leaf": 686,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$686/full/1600,/0/default.jpg",
+      "bytes": 510668
+    },
+    {
+      "folio": "0688",
+      "leaf": 687,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$687/full/1600,/0/default.jpg",
+      "bytes": 482497
+    },
+    {
+      "folio": "0689",
+      "leaf": 688,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$688/full/1600,/0/default.jpg",
+      "bytes": 461849
+    },
+    {
+      "folio": "0690",
+      "leaf": 689,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$689/full/1600,/0/default.jpg",
+      "bytes": 535437
+    },
+    {
+      "folio": "0691",
+      "leaf": 690,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$690/full/1600,/0/default.jpg",
+      "bytes": 401210
+    },
+    {
+      "folio": "0692",
+      "leaf": 691,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$691/full/1600,/0/default.jpg",
+      "bytes": 493646
+    },
+    {
+      "folio": "0693",
+      "leaf": 692,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$692/full/1600,/0/default.jpg",
+      "bytes": 525282
+    },
+    {
+      "folio": "0694",
+      "leaf": 693,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$693/full/1600,/0/default.jpg",
+      "bytes": 498463
+    },
+    {
+      "folio": "0695",
+      "leaf": 694,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$694/full/1600,/0/default.jpg",
+      "bytes": 513478
+    },
+    {
+      "folio": "0696",
+      "leaf": 695,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$695/full/1600,/0/default.jpg",
+      "bytes": 529338
+    },
+    {
+      "folio": "0697",
+      "leaf": 696,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$696/full/1600,/0/default.jpg",
+      "bytes": 457921
+    },
+    {
+      "folio": "0698",
+      "leaf": 697,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$697/full/1600,/0/default.jpg",
+      "bytes": 533405
+    },
+    {
+      "folio": "0699",
+      "leaf": 698,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$698/full/1600,/0/default.jpg",
+      "bytes": 547206
+    },
+    {
+      "folio": "0700",
+      "leaf": 699,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$699/full/1600,/0/default.jpg",
+      "bytes": 404109
+    },
+    {
+      "folio": "0701",
+      "leaf": 700,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$700/full/1600,/0/default.jpg",
+      "bytes": 497657
+    },
+    {
+      "folio": "0702",
+      "leaf": 701,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$701/full/1600,/0/default.jpg",
+      "bytes": 659704
+    },
+    {
+      "folio": "0703",
+      "leaf": 702,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$702/full/1600,/0/default.jpg",
+      "bytes": 473588
+    },
+    {
+      "folio": "0704",
+      "leaf": 703,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$703/full/1600,/0/default.jpg",
+      "bytes": 616935
+    },
+    {
+      "folio": "0705",
+      "leaf": 704,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$704/full/1600,/0/default.jpg",
+      "bytes": 456595
+    },
+    {
+      "folio": "0706",
+      "leaf": 705,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$705/full/1600,/0/default.jpg",
+      "bytes": 554075
+    },
+    {
+      "folio": "0707",
+      "leaf": 706,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$706/full/1600,/0/default.jpg",
+      "bytes": 536466
+    },
+    {
+      "folio": "0708",
+      "leaf": 707,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$707/full/1600,/0/default.jpg",
+      "bytes": 550374
+    },
+    {
+      "folio": "0709",
+      "leaf": 708,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$708/full/1600,/0/default.jpg",
+      "bytes": 525978
+    },
+    {
+      "folio": "0710",
+      "leaf": 709,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$709/full/1600,/0/default.jpg",
+      "bytes": 507081
+    },
+    {
+      "folio": "0711",
+      "leaf": 710,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$710/full/1600,/0/default.jpg",
+      "bytes": 531178
+    },
+    {
+      "folio": "0712",
+      "leaf": 711,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$711/full/1600,/0/default.jpg",
+      "bytes": 540243
+    },
+    {
+      "folio": "0713",
+      "leaf": 712,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$712/full/1600,/0/default.jpg",
+      "bytes": 554751
+    },
+    {
+      "folio": "0714",
+      "leaf": 713,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$713/full/1600,/0/default.jpg",
+      "bytes": 445717
+    },
+    {
+      "folio": "0715",
+      "leaf": 714,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$714/full/1600,/0/default.jpg",
+      "bytes": 553303
+    },
+    {
+      "folio": "0716",
+      "leaf": 715,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$715/full/1600,/0/default.jpg",
+      "bytes": 531307
+    },
+    {
+      "folio": "0717",
+      "leaf": 716,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$716/full/1600,/0/default.jpg",
+      "bytes": 339804
+    },
+    {
+      "folio": "0718",
+      "leaf": 717,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$717/full/1600,/0/default.jpg",
+      "bytes": 432523
+    },
+    {
+      "folio": "0719",
+      "leaf": 718,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$718/full/1600,/0/default.jpg",
+      "bytes": 339398
+    },
+    {
+      "folio": "0720",
+      "leaf": 719,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$719/full/1600,/0/default.jpg",
+      "bytes": 558254
+    },
+    {
+      "folio": "0721",
+      "leaf": 720,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$720/full/1600,/0/default.jpg",
+      "bytes": 394826
+    },
+    {
+      "folio": "0722",
+      "leaf": 721,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$721/full/1600,/0/default.jpg",
+      "bytes": 485000
+    },
+    {
+      "folio": "0723",
+      "leaf": 722,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$722/full/1600,/0/default.jpg",
+      "bytes": 474440
+    },
+    {
+      "folio": "0724",
+      "leaf": 723,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$723/full/1600,/0/default.jpg",
+      "bytes": 451856
+    },
+    {
+      "folio": "0725",
+      "leaf": 724,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$724/full/1600,/0/default.jpg",
+      "bytes": 458727
+    },
+    {
+      "folio": "0726",
+      "leaf": 725,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$725/full/1600,/0/default.jpg",
+      "bytes": 554875
+    },
+    {
+      "folio": "0727",
+      "leaf": 726,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$726/full/1600,/0/default.jpg",
+      "bytes": 550026
+    },
+    {
+      "folio": "0728",
+      "leaf": 727,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$727/full/1600,/0/default.jpg",
+      "bytes": 475532
+    },
+    {
+      "folio": "0729",
+      "leaf": 728,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$728/full/1600,/0/default.jpg",
+      "bytes": 532189
+    },
+    {
+      "folio": "0730",
+      "leaf": 729,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$729/full/1600,/0/default.jpg",
+      "bytes": 521943
+    },
+    {
+      "folio": "0731",
+      "leaf": 730,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$730/full/1600,/0/default.jpg",
+      "bytes": 559083
+    },
+    {
+      "folio": "0732",
+      "leaf": 731,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$731/full/1600,/0/default.jpg",
+      "bytes": 538808
+    },
+    {
+      "folio": "0733",
+      "leaf": 732,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$732/full/1600,/0/default.jpg",
+      "bytes": 532565
+    },
+    {
+      "folio": "0734",
+      "leaf": 733,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$733/full/1600,/0/default.jpg",
+      "bytes": 546278
+    },
+    {
+      "folio": "0735",
+      "leaf": 734,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$734/full/1600,/0/default.jpg",
+      "bytes": 530589
+    },
+    {
+      "folio": "0736",
+      "leaf": 735,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$735/full/1600,/0/default.jpg",
+      "bytes": 562684
+    },
+    {
+      "folio": "0737",
+      "leaf": 736,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$736/full/1600,/0/default.jpg",
+      "bytes": 561029
+    },
+    {
+      "folio": "0738",
+      "leaf": 737,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$737/full/1600,/0/default.jpg",
+      "bytes": 596217
+    },
+    {
+      "folio": "0739",
+      "leaf": 738,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$738/full/1600,/0/default.jpg",
+      "bytes": 280980
+    },
+    {
+      "folio": "0740",
+      "leaf": 739,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$739/full/1600,/0/default.jpg",
+      "bytes": 422886
+    },
+    {
+      "folio": "0741",
+      "leaf": 740,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$740/full/1600,/0/default.jpg",
+      "bytes": 540902
+    },
+    {
+      "folio": "0742",
+      "leaf": 741,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$741/full/1600,/0/default.jpg",
+      "bytes": 601545
+    },
+    {
+      "folio": "0743",
+      "leaf": 742,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$742/full/1600,/0/default.jpg",
+      "bytes": 630419
+    },
+    {
+      "folio": "0744",
+      "leaf": 743,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$743/full/1600,/0/default.jpg",
+      "bytes": 563968
+    },
+    {
+      "folio": "0745",
+      "leaf": 744,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$744/full/1600,/0/default.jpg",
+      "bytes": 521555
+    },
+    {
+      "folio": "0746",
+      "leaf": 745,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$745/full/1600,/0/default.jpg",
+      "bytes": 507083
+    },
+    {
+      "folio": "0747",
+      "leaf": 746,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$746/full/1600,/0/default.jpg",
+      "bytes": 549296
+    },
+    {
+      "folio": "0748",
+      "leaf": 747,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$747/full/1600,/0/default.jpg",
+      "bytes": 582680
+    },
+    {
+      "folio": "0749",
+      "leaf": 748,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$748/full/1600,/0/default.jpg",
+      "bytes": 600155
+    },
+    {
+      "folio": "0750",
+      "leaf": 749,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$749/full/1600,/0/default.jpg",
+      "bytes": 378320
+    },
+    {
+      "folio": "0751",
+      "leaf": 750,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$750/full/1600,/0/default.jpg",
+      "bytes": 588232
+    },
+    {
+      "folio": "0752",
+      "leaf": 751,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$751/full/1600,/0/default.jpg",
+      "bytes": 311362
+    },
+    {
+      "folio": "0753",
+      "leaf": 752,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$752/full/1600,/0/default.jpg",
+      "bytes": 451707
+    },
+    {
+      "folio": "0754",
+      "leaf": 753,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$753/full/1600,/0/default.jpg",
+      "bytes": 492959
+    },
+    {
+      "folio": "0755",
+      "leaf": 754,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$754/full/1600,/0/default.jpg",
+      "bytes": 549904
+    },
+    {
+      "folio": "0756",
+      "leaf": 755,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$755/full/1600,/0/default.jpg",
+      "bytes": 538876
+    },
+    {
+      "folio": "0757",
+      "leaf": 756,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$756/full/1600,/0/default.jpg",
+      "bytes": 579085
+    },
+    {
+      "folio": "0758",
+      "leaf": 757,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$757/full/1600,/0/default.jpg",
+      "bytes": 556169
+    },
+    {
+      "folio": "0759",
+      "leaf": 758,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$758/full/1600,/0/default.jpg",
+      "bytes": 497664
+    },
+    {
+      "folio": "0760",
+      "leaf": 759,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$759/full/1600,/0/default.jpg",
+      "bytes": 502279
+    },
+    {
+      "folio": "0761",
+      "leaf": 760,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$760/full/1600,/0/default.jpg",
+      "bytes": 470154
+    },
+    {
+      "folio": "0762",
+      "leaf": 761,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$761/full/1600,/0/default.jpg",
+      "bytes": 504434
+    },
+    {
+      "folio": "0763",
+      "leaf": 762,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$762/full/1600,/0/default.jpg",
+      "bytes": 426027
+    },
+    {
+      "folio": "0764",
+      "leaf": 763,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$763/full/1600,/0/default.jpg",
+      "bytes": 515450
+    },
+    {
+      "folio": "0765",
+      "leaf": 764,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$764/full/1600,/0/default.jpg",
+      "bytes": 368854
+    },
+    {
+      "folio": "0766",
+      "leaf": 765,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$765/full/1600,/0/default.jpg",
+      "bytes": 538015
+    },
+    {
+      "folio": "0767",
+      "leaf": 766,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$766/full/1600,/0/default.jpg",
+      "bytes": 402546
+    },
+    {
+      "folio": "0768",
+      "leaf": 767,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$767/full/1600,/0/default.jpg",
+      "bytes": 419004
+    },
+    {
+      "folio": "0769",
+      "leaf": 768,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$768/full/1600,/0/default.jpg",
+      "bytes": 469133
+    },
+    {
+      "folio": "0770",
+      "leaf": 769,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$769/full/1600,/0/default.jpg",
+      "bytes": 548529
+    },
+    {
+      "folio": "0771",
+      "leaf": 770,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$770/full/1600,/0/default.jpg",
+      "bytes": 585880
+    },
+    {
+      "folio": "0772",
+      "leaf": 771,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$771/full/1600,/0/default.jpg",
+      "bytes": 356744
+    },
+    {
+      "folio": "0773",
+      "leaf": 772,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$772/full/1600,/0/default.jpg",
+      "bytes": 583450
+    },
+    {
+      "folio": "0774",
+      "leaf": 773,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$773/full/1600,/0/default.jpg",
+      "bytes": 500037
+    },
+    {
+      "folio": "0775",
+      "leaf": 774,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$774/full/1600,/0/default.jpg",
+      "bytes": 450045
+    },
+    {
+      "folio": "0776",
+      "leaf": 775,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$775/full/1600,/0/default.jpg",
+      "bytes": 431299
+    },
+    {
+      "folio": "0777",
+      "leaf": 776,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$776/full/1600,/0/default.jpg",
+      "bytes": 445310
+    },
+    {
+      "folio": "0778",
+      "leaf": 777,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$777/full/1600,/0/default.jpg",
+      "bytes": 361028
+    },
+    {
+      "folio": "0779",
+      "leaf": 778,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$778/full/1600,/0/default.jpg",
+      "bytes": 377439
+    },
+    {
+      "folio": "0780",
+      "leaf": 779,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$779/full/1600,/0/default.jpg",
+      "bytes": 391184
+    },
+    {
+      "folio": "0781",
+      "leaf": 780,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$780/full/1600,/0/default.jpg",
+      "bytes": 325023
+    },
+    {
+      "folio": "0782",
+      "leaf": 781,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$781/full/1600,/0/default.jpg",
+      "bytes": 501986
+    },
+    {
+      "folio": "0783",
+      "leaf": 782,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$782/full/1600,/0/default.jpg",
+      "bytes": 430864
+    },
+    {
+      "folio": "0784",
+      "leaf": 783,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$783/full/1600,/0/default.jpg",
+      "bytes": 541652
+    },
+    {
+      "folio": "0785",
+      "leaf": 784,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$784/full/1600,/0/default.jpg",
+      "bytes": 400660
+    },
+    {
+      "folio": "0786",
+      "leaf": 785,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$785/full/1600,/0/default.jpg",
+      "bytes": 489628
+    },
+    {
+      "folio": "0787",
+      "leaf": 786,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$786/full/1600,/0/default.jpg",
+      "bytes": 445167
+    },
+    {
+      "folio": "0788",
+      "leaf": 787,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$787/full/1600,/0/default.jpg",
+      "bytes": 431580
+    },
+    {
+      "folio": "0789",
+      "leaf": 788,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$788/full/1600,/0/default.jpg",
+      "bytes": 564623
+    },
+    {
+      "folio": "0790",
+      "leaf": 789,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$789/full/1600,/0/default.jpg",
+      "bytes": 540147
+    },
+    {
+      "folio": "0791",
+      "leaf": 790,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$790/full/1600,/0/default.jpg",
+      "bytes": 393764
+    },
+    {
+      "folio": "0792",
+      "leaf": 791,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$791/full/1600,/0/default.jpg",
+      "bytes": 596755
+    },
+    {
+      "folio": "0793",
+      "leaf": 792,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$792/full/1600,/0/default.jpg",
+      "bytes": 666690
+    },
+    {
+      "folio": "0794",
+      "leaf": 793,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$793/full/1600,/0/default.jpg",
+      "bytes": 588505
+    },
+    {
+      "folio": "0795",
+      "leaf": 794,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$794/full/1600,/0/default.jpg",
+      "bytes": 625791
+    },
+    {
+      "folio": "0796",
+      "leaf": 795,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$795/full/1600,/0/default.jpg",
+      "bytes": 586132
+    },
+    {
+      "folio": "0797",
+      "leaf": 796,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$796/full/1600,/0/default.jpg",
+      "bytes": 598486
+    },
+    {
+      "folio": "0798",
+      "leaf": 797,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$797/full/1600,/0/default.jpg",
+      "bytes": 567497
+    },
+    {
+      "folio": "0799",
+      "leaf": 798,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$798/full/1600,/0/default.jpg",
+      "bytes": 529854
+    },
+    {
+      "folio": "0800",
+      "leaf": 799,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$799/full/1600,/0/default.jpg",
+      "bytes": 536085
+    },
+    {
+      "folio": "0801",
+      "leaf": 800,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$800/full/1600,/0/default.jpg",
+      "bytes": 511175
+    },
+    {
+      "folio": "0802",
+      "leaf": 801,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$801/full/1600,/0/default.jpg",
+      "bytes": 636846
+    },
+    {
+      "folio": "0803",
+      "leaf": 802,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$802/full/1600,/0/default.jpg",
+      "bytes": 575623
+    },
+    {
+      "folio": "0804",
+      "leaf": 803,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$803/full/1600,/0/default.jpg",
+      "bytes": 498448
+    },
+    {
+      "folio": "0805",
+      "leaf": 804,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$804/full/1600,/0/default.jpg",
+      "bytes": 538378
+    },
+    {
+      "folio": "0806",
+      "leaf": 805,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$805/full/1600,/0/default.jpg",
+      "bytes": 483437
+    },
+    {
+      "folio": "0807",
+      "leaf": 806,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$806/full/1600,/0/default.jpg",
+      "bytes": 484718
+    },
+    {
+      "folio": "0808",
+      "leaf": 807,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$807/full/1600,/0/default.jpg",
+      "bytes": 482310
+    },
+    {
+      "folio": "0809",
+      "leaf": 808,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$808/full/1600,/0/default.jpg",
+      "bytes": 496468
+    },
+    {
+      "folio": "0810",
+      "leaf": 809,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$809/full/1600,/0/default.jpg",
+      "bytes": 460248
+    },
+    {
+      "folio": "0811",
+      "leaf": 810,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$810/full/1600,/0/default.jpg",
+      "bytes": 502445
+    },
+    {
+      "folio": "0812",
+      "leaf": 811,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$811/full/1600,/0/default.jpg",
+      "bytes": 510820
+    },
+    {
+      "folio": "0813",
+      "leaf": 812,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$812/full/1600,/0/default.jpg",
+      "bytes": 471937
+    },
+    {
+      "folio": "0814",
+      "leaf": 813,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$813/full/1600,/0/default.jpg",
+      "bytes": 354002
+    },
+    {
+      "folio": "0815",
+      "leaf": 814,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$814/full/1600,/0/default.jpg",
+      "bytes": 774799
+    },
+    {
+      "folio": "0816",
+      "leaf": 815,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$815/full/1600,/0/default.jpg",
+      "bytes": 538190
+    },
+    {
+      "folio": "0817",
+      "leaf": 816,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$816/full/1600,/0/default.jpg",
+      "bytes": 511260
+    },
+    {
+      "folio": "0818",
+      "leaf": 817,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$817/full/1600,/0/default.jpg",
+      "bytes": 1042167
+    },
+    {
+      "folio": "0819",
+      "leaf": 818,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$818/full/1600,/0/default.jpg",
+      "bytes": 519239
+    },
+    {
+      "folio": "0820",
+      "leaf": 819,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$819/full/1600,/0/default.jpg",
+      "bytes": 619945
+    },
+    {
+      "folio": "0821",
+      "leaf": 820,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$820/full/1600,/0/default.jpg",
+      "bytes": 2232070
+    },
+    {
+      "folio": "0822",
+      "leaf": 821,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$821/full/1600,/0/default.jpg",
+      "bytes": 1442647
+    },
+    {
+      "folio": "0823",
+      "leaf": 822,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$822/full/1600,/0/default.jpg",
+      "bytes": 1243857
+    },
+    {
+      "folio": "0824",
+      "leaf": 823,
+      "url": "https://iiif.archive.org/iiif/ongrowthform1917thom$823/full/1600,/0/default.jpg",
+      "bytes": 1349360
+    }
+  ]
+}

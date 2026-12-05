@@ -1,0 +1,19 @@
+:folio: 0164
+:page: 143
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+proper scale we shall find that the angle which it makes with the base is about 25°, of which the tangent is ·46, or in round numbers ½.
+
+Had the angle been 45° (tan 45° = 1), the curve would have been actually a rectangular hyperbola, with *V* *T* = constant. As it is, we may assume, provisionally, that it belongs to the same family of curves, so that *V*\ :sup:`m` *T*\ :sup:`n`, or *V*\ :sup:`m/n` *T*, or *V* *T*\ :sup:`n/m`, are all severally constant. In other words, the velocity varies inversely as some power of the time, or *vice versa*. And in this particular case, the equation *V* *T*\ :sup:`2` = constant, holds very nearly true; that is to say the velocity varies, or tends to vary, inversely as the square of the time. If some general law akin to this could be established as a general law, or even as a common rule, it would be of great importance.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 38. Rate of regenerative growth in larger tadpoles.
+
+But though neither in this case nor in any other can the minute increments of growth during the first few hours, or the first couple of days, after injury, be directly measured, yet the most important point is quite capable of solution. What the foregoing curve leaves us in ignorance of, is simply whether growth starts at zero, with zero velocity, and works up quickly to a maximum velocity from which it afterwards gradually falls away; or whether after a latent period, it begins, so to speak, in full force. The answer

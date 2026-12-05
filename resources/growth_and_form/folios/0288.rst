@@ -1,0 +1,23 @@
+:folio: 0288
+:page: 267
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_05
+:section: Chapter V: The Forms of Cells
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+which undergoes rhythmical and beautiful wavy movements. When certain Trypanosomes are artificially cultivated (for instance *T. rotatorium*, from the blood of the frog), phases of growth are witnessed in which the organism has no undulating membrane, but possesses a long cilium or “flagellum,” springing from near the front end, and exceeding the whole body in length [#fn313]_. Again, in *T. lewisii*, when it reproduces by “multiple fission,” the products of this division are likewise devoid of an undulating membrane, but are provided with a long free flagellum [#fn314]_. It is a plausible assumption to suppose that, as the flagellum waves about, it comes to lie near and parallel to the body of the cell, and that the frill or undulating membrane is formed by the clear, fluid protoplasm of the surface layer springing up in a film to run up and along the flagellum, just as a soap-film would be formed in similar circumstances.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 91. A, *Trichomonas muris*, Hartmann; B, *Trichomastix serpentis*, Dobell; C, *Trichomonas angusta*, Alexeieff. (After Kofoid.)
+
+This mode of formation of the undulating membrane or frill appears to be confirmed by the appearances shewn in Fig. 91.
+
+----
+
+.. [#fn313] **[Note 313]** Cf. Doflein, *Lehrbuch der Protozoenkunde*, 1911, p. 422.
+
+.. [#fn314] **[Note 314]** Cf. Minchin, *Introduction to the Study of the Protozoa*, 1914 p. 293, Fig. 127.

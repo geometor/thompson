@@ -1,0 +1,50 @@
+:folio: 0817
+:page: adv_2
+:language: en
+:book: On Growth and Form (1917)
+:unit: backmatter
+:section: Publisher's Catalogue
+:kind: backmatter
+:status: transcribed
+
+.. rubric:: Selection from the General Catalogue (continued, p. 2)
+
+THE ELEMENTS OF BOTANY. By Sir FRANCIS DARWIN, Sc.D., M.B., F.R.S., Fellow of Christ’s College. Second edition. With 94 illustrations. Crown 8vo. 4s 6d net. Cambridge Biological Series.
+
+PRACTICAL PHYSIOLOGY OF PLANTS. By Sir FRANCIS DARWIN, Sc.D., F.R.S., and E. HAMILTON ACTON, M.A. Third edition. With 45 illustrations. Crown 8vo. 4s 6d net. Cambridge Biological Series.
+
+BOTANY. A Text-Book for Senior Students. By D. THODAY, M.A., Lecturer in Physiological Botany and Assistant Director of the Botanical Laboratories in the University of Manchester. With 205 figures. Large crown 8vo. 5s 6d net.
+
+ALGÆ. Volume I, Myxophyceæ, Peridinieæ, Bacillarieæ, Chlorophyceæ, together with a brief summary of the Occurrence and Distribution of Freshwater Algæ. By G. S. WEST, M.A., D.Sc., A.R.C.S., F.L.S., Mason Professor of Botany in the University of Birmingham. With 271 illustrations. Large royal 8vo. 25s net. Cambridge Botanical Handbooks.
+
+THE PHILOSOPHY OF BIOLOGY. By JAMES JOHNSTONE, D.Sc. Demy 8vo. 9s net.
+
+CAMBRIDGE MANUALS OF SCIENCE AND LITERATURE. General Editors: P. GILES, Litt.D., and A. C. SEWARD, M.A., F.R.S. Royal 16mo. Cloth, 1s 3d net each. Leather, 2s 6d net each.
+
+THE COMING OF EVOLUTION. By JOHN W. JUDD, C.B., LL.D., F.R.S. With 4 plates.
+
+HEREDITY IN THE LIGHT OF RECENT RESEARCH. By L. DONCASTER, Sc.D. With 12 figures.
+
+PREHISTORIC MAN. By W. L. H. DUCKWORTH, M.A., M.D., Sc.D. With 2 tables and 28 figures.
+
+PRIMITIVE ANIMALS. By G. SMITH, M.A. With 26 figures.
+
+THE LIFE-STORY OF INSECTS. By Prof. G. H. CARPENTER. With 24 illustrations.
+
+EARTHWORMS AND THEIR ALLIES. By FRANK E. BEDDARD, M.A. (Oxon.), F.R.S., F.R.S.E. With 13 figures.
+
+SPIDERS. By CECIL WARBURTON, M.A. With 13 figures.
+
+BEES AND WASPS. By O. H. LATTER, M.A., F.E.S. With 21 illustrations.
+
+THE FLEA. By H. RUSSELL. With 9 illustrations.
+
+LIFE IN THE SEA. By JAMES JOHNSTONE, B.Sc. With frontispiece, 4 figures and 5 tailpieces.
+
+PLANT-ANIMALS. By F. W. KEEBLE, Sc.D. With 23 figures.
+
+PLANT-LIFE ON LAND CONSIDERED IN SOME OF ITS BIOLOGICAL ASPECTS. By F. O. BOWER, Sc.D., F.R.S. With 27 figures.
+
+LINKS WITH THE PAST IN THE PLANT WORLD. By A. C. SEWARD, M.A., F.R.S. With frontispiece and 20 figures.
+
+Cambridge University Press Fetter Lane, London: C. F. Clay, Manager

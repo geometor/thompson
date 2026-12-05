@@ -1,0 +1,6 @@
+:folio: 0804
+:page: 783
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0804.png`` (leaf ``n803``, printed p. 783): Index page starting at ``Correlation,``.

@@ -1,0 +1,29 @@
+:folio: 0047
+:page: 26
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+contained in the equation *V* = √\ *l*, a result which happens to be identical with one we had also arrived at in the case of the fish. In the bird’s case it has a deeper significance than in the other; because it implies here not merely that the velocity will tend to increase in a certain ratio with the length, but that it *must* do so as an essential and primary condition of the bird’s remaining aloft. It is accordingly of great practical importance in aeronautics, for it shews how a provision of increasing speed must accompany every enlargement of our aeroplanes. If a given machine weighing, say, 500 lbs. be stable at 40 miles an hour, then one geometrically similar which weighs, say, a couple of tons must have its speed determined as follows:
+
+| *W* : *w* :: *L*\ :sup:`3` : *l*\ :sup:`3` :: 8 : 1.
+
+| Therefore       *L* : *l* :: 2 : 1.
+
+| But       *V*\ :sup:`2` : *v*\ :sup:`2` :: *L* : *l*.
+
+| Therefore       *V* : *v* :: √2 : 1 = 1·414 : 1.
+
+That is to say, the larger machine must be capable of a speed equal to 1·414 × 40, or about 56½ miles per hour.
+
+It is highly probable, as Lanchester [#fn41]_ remarks, that Lilienthal met his untimely death not so much from any intrinsic fault in the design or construction of his machine, but simply because his engine fell somewhat short of the power required to give the speed which was necessary for stability. An arrow is a very imperfectly designed aeroplane, but nevertheless it is evidently capable, to a certain extent and at a high velocity, of acquiring “stability” and hence of actual “flight”: the duration and consequent range of its trajectory, as compared with a bullet of similar initial velocity, being correspondingly benefited. When we return to our birds, and again compare the ostrich with the sparrow, we know little or nothing about the speed in flight of the latter, but that of the swift is estimated [#fn42]_ to vary from a minimum of 20 to 50 feet or more per second,—say from 14 to 35 miles per hour. Let us take the same lower limit as not far from the minimal velocity of the sparrow’s flight also; and it
+
+----
+
+.. [#fn41] **[Note 41]** *Aerial Flight*, vol. II (\ *Aerodonetics*), 1908, p. 150.
+
+.. [#fn42] **[Note 42]** By Lanchester, *op. cit.* p. 131.

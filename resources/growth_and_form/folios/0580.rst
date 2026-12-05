@@ -1,0 +1,33 @@
+:folio: 0580
+:page: 559
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+From this table, by interpolation, we may easily fill in the approximate values of α, as soon as we have determined the apical angle θ and measured the ratio *R*; as follows:
+
+| *R*        θ      α
+
+.. code-block:: text
+
+    Turritella sp.             1·12      7°    81°
+    Cerithium nodulosum        1·24     15     82
+    Conus virgo                1·25     70     88
+    Mitra episcopalis          1·43     16     78
+    Scalaria pretiosa          1·56     26     81
+    Phasianella bulloides      1·80     26     80
+    Solarium perspectivum      1·50     53     85
+    Natica aperta              2·00     70     83
+    Planorbis corneus          2·00     90     84
+    Euomphalus pentangulatus   2·00     90     84
+
+We see from this that shells so different in appearance as Cerithium, Solarium, Natica and Planorbis differ very little indeed in the magnitude of the spiral angle α, that is to say in the relative velocities of radial and tangential growth. It is upon the angle θ that the difference in their form mainly depends: that is to say the amount of longitudinal shearing, or displacement parallel to the axis of the shell.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 285. *Terebra maculata*, L.
+
+The enveloping angle, or rather semi-angle (θ), of the cone may be taken as 90° in the discoid shells, such as Nautilus and Planorbis. It is still a large angle, of 70° or 75°, in Conus or in Cymba, somewhat less in Cassis, Harpa, Dolium or Natica; it is about 50° to 55° in the various species of Solarium, about 35° in the typical Trochi, such as *T. niloticus* or *T. zizyphinus*, and about 25° or 26° in *Scalaria pretiosa* and *Phasianella bulloides*; it becomes a very acute angle, of 15°, 10°, or even less, in Eulima, Turritella or Cerithium. The costly *Conus gloria-maris*, one of the

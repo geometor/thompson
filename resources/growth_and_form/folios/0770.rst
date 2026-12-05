@@ -1,0 +1,23 @@
+:folio: 0770
+:page: 749
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+axes are inclined at an angle of 70°; but this is now (as far as can be seen on the scale of the drawing) a very good figure of an allied fish, assigned to a different genus, under the name of *Sternoptyx diaphana*. The deformation illustrated by this case of *Argyropelecus* is precisely analogous to the simplest and commonest kind of deformation to which fossils are subject (as we have seen on p. 553) as the result of shearing-stresses in the solid rock.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 375. *Scarus* sp.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 376. *Pomacanthus.*
+
+Fig. 375 is an outline diagram of a typical Scaroid fish. Let us deform its rectilinear co-ordinates into a system of (approximately) coaxial circles, as in Fig. 376, and then filling into the new system, space by space and point by point, our former diagram of *Scarus*, we obtain a very good outline of an allied fish, belonging to a neighbouring family, of the genus *Pomacanthus*. This case is all the more interesting, because upon the body of our *Pomacanthus* there are striking colour bands, which correspond in direction very closely to the lines of our new curved ordinates. In like manner, the still more bizarre outlines of other fishes of the same family of Chaetodonts will be found to correspond to very slight modifications of similar co-ordinates; in other words, to small variations in the values of the constants of the coaxial curves.
+
+In Figs. 377–380 I have represented another series of Acanthopterygian fishes, not very distantly related to the foregoing. If we start this series with the figure of *Polyprion*, in Fig. 377, we see that the outlines of *Pseudopriacanthus* (Fig. 378) and of *Sebastes* or *Scorpaena* (Fig. 379) are easily derived by substituting a system of triangular, or radial, co-ordinates for the rectangular ones in

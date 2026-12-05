@@ -1,0 +1,11 @@
+:folio: 0778
+:page: 757
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+that it may also be employed for drawing hypothetical structures, on the assumption that they have varied from a known form in some definite way. And this process may be especially useful, and will be most obviously legitimate, when we apply it to the particular case of representing intermediate stages between two forms which are actually known to exist, in other words, of reconstructing the transitional stages through which the course of evolution must have successively travelled if it has brought about the change from some ancestral type to its presumed descendant. Some little time ago I sent to my friend, Mr Gerhard Heilmann of Copenhagen, a few of my own rough co-ordinate diagrams, including some in which the pelves of certain ancient and primitive birds were compared one with another. Mr Heilmann, who is both a skilled draughtsman and an able morphologist, returned me a set of diagrams which are a vast improvement on my own,

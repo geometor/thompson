@@ -1,0 +1,25 @@
+:folio: 0178
+:page: 157
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+has been often easier to attribute virtues than to ascribe intelligible functions or modes of action. But here and there nevertheless, throughout the whole literature of the subject, we find recognition of the inevitable fact that dynamical problems lie behind the morphological problems of the cell.
+
+Bütschli pointed out forty years ago, with emphatic clearness, the failure of morphological methods, and the need for physical methods, if we were to penetrate deeper into the essential nature of the cell [#fn200]_. And such men as Loeb and Whitman, Driesch and Roux, and not a few besides, have pursued the same train of thought and similar methods of enquiry.
+
+Whitman [#fn201]_, for instance, puts the case in a nutshell when, in speaking of the so-called “caryokinetic” phenomena of nuclear division, he reminds us that the leading idea in the term “\ *caryokinesis*” is *motion*,—“motion viewed as an exponent of forces residing in, or acting upon, the nucleus. It regards the nucleus as a *seat of energy, which displays itself in phenomena of motion* [#fn202]_.”
+
+In short it would seem evident that, except in relation to a dynamical investigation, the mere study of cell structure has but little value of its own. That a given cell, an ovum for instance, contains this or that visible substance or structure, germinal vesicle or germinal spot, chromatin or achromatin, chromosomes or centrosomes, obviously gives no explanation of the *activities* of the cell. And in all such hypotheses as that of “pangenesis,” in all the theories which attribute specific properties to micellae,
+
+----
+
+.. [#fn200] **[Note 200]** *Entwickelungsvorgänge der Eizelle*, 1876; *Investigations on Microscopic Foams and Protoplasm*, p. 1, 1894.
+
+.. [#fn201] **[Note 201]** *Journ. of Morphology*, I, p. 229, 1887.
+
+.. [#fn202] **[Note 202]** While it has been very common to look upon the phenomena of mitosis as sufficiently explained by the results *towards which* they seem to lead, we may find here and there a strong protest against this mode of interpretation. The following is a case in point: “On a tenté d’établir dans la mitose dite primitive plusieurs catégories, plusieurs types de mitose. On a choisi le plus souvent comme base de ces systèmes des concepts abstraits et téléologiques: répartition plus ou moins exacte de la chromatine entre les deux noyaux-fils suivant qu’il y a ou non des chromosomes (\ *Dangeard*), distribution particulière et signification dualiste des substances nucléaires (substance kinétique et substance générative ou héréditaire, *Hartmann et ses élèves*), etc. Pour moi tous ces essais sont à rejeter catégoriquement à cause de leur caractère finaliste; de plus, ils sont construits sur des concepts non démontrés, et qui parfois représentent des généralisations absolument erronées.” A. Alexeieff, *Archiv für Protistenkunde*, XIX, p. 344, 1913.

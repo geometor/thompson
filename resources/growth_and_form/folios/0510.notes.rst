@@ -1,0 +1,6 @@
+:folio: 0510
+:page: 489
+:kind: body
+:unit: ch_10
+
+Archival scan ``0510.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n509``, printed p. 489) — *Chapter X: A Parenthetic Note on Geodetics*.

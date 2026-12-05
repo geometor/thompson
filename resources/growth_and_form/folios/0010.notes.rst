@@ -1,0 +1,6 @@
+:folio: 0010
+:page: iii
+:kind: frontmatter
+:unit: frontmatter
+
+Visually inspected scan ``0010.png`` (leaf ``n9``, printed p. [iii]): 1917 Cambridge University Press First Edition title page, bearing handwritten shelf-mark ``577.014 T 27`` at upper right and ink/embossed stamps of the Marine Biological Laboratory Library, Woods Hole, Mass.

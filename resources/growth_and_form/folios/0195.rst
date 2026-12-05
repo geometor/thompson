@@ -1,0 +1,27 @@
+:folio: 0195
+:page: 174
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+there each becomes surrounded by a system of radiating lines, the *asters*; immediately around the centrosome is a clear space, the *centrosphere* (Figs. 43–45). Between the two centrosomes with their asters stretches a bundle of achromatic fibres, the *spindle*.
+
+\3. The surface-film bounding the nucleus has broken down, the definite nuclear boundaries are lost, and the spindle now stretches through the nuclear material, in which lie the chromosomes (Figs. 45, 46). These chromosomes now arrange themselves midway between the poles of the spindle, where they form what is called the *equatorial plate* (Fig. 47).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 46.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 47.
+
+\4. Each chromosome splits longitudinally into two: usually at this stage,—but it is to be noticed that the splitting may have taken place so early as the spireme stage (Fig. 48).
+
+\5. The halves of the split chromosomes now separate from one another, and travel in opposite directions towards the two poles (Fig. 49). As they move, it becomes apparent that the spindle consists of a median bundle of “fibres,” the central spindle, running from pole to pole, and a more superficial sheath of “mantle-fibres,” to which the chromosomes seem to be attached, and by which they seem to be drawn towards the asters.
+
+\6. The daughter chromosomes, arranged now in two groups, become closely crowded in a mass near the centre of each aster

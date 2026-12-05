@@ -1,0 +1,37 @@
+:folio: 0128
+:page: 107
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+*Full-fed Rats.*
+
+.. code-block:: text
+
+    Age in   Length of    Length of    Total
+    weeks    body (mm.)   tail (mm.)   length   % of tail
+      0         48·7        16·9        65·6      25·8
+      1         64·5        29·4        93·9      31·3
+      3         90·4        59·1       149·5      39·5
+      6        128·0       110·0       238·0      46·2
+     10        173·0       150·0       323·0      46·4
+
+| *Underfed Rats.*
+
+.. code-block:: text
+
+     6         98·0        72·3      170·3      42·5
+    10         99·6        83·9      183·5      45·7
+
+Again as physiologists have long been aware, there is a marked difference in the variation of weight of the different organs, according to whether the animal’s total weight remain constant, or be caused to diminish by actual starvation; and further striking differences appear when the diet is not only scanty, but ill-balanced. But these phenomena of abnormal growth, however interesting from the physiological view, are of little practical importance to the morphologist.
+
+*The effect of temperature*.  [#fn135]_
+
+The rates of growth which we have hitherto dealt with are based on special investigations, conducted under particular local conditions. For instance, Quetelet’s data, so far as we have used them to illustrate the rate of growth in man, are drawn from his study of the population of Belgium. But apart from that “fortuitous” individual variation which we have already considered, it is obvious that the normal rate of growth will be found to vary, in man and in other animals, just as the average stature varies, in different localities, and in different “races.” This phenomenon is a very complex one, and is doubtless a resultant of many undefined contributory causes; but we at least gain something in regard to it, when we discover that the rate of growth is directly affected by temperature, and probably by other physical
+
+----
+
+.. [#fn135] **[Note 135]** The temperature limitations of life, and to some extent of growth, are summarised for a large number of species by Davenport, *Exper. Morphology*, cc. viii, xviii, and by Hans Przibram, *Exp. Zoologie*, IV, c. v.

@@ -1,0 +1,13 @@
+:folio: 0485
+:page: 464
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: plate
+:status: transcribed
+:floating_plate: true
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 219. Arenaceous Foraminifera; *Astrorhiza limicola* and *arenaria*. (From Brady’s *Challenger Monograph*.)

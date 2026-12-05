@@ -1,0 +1,25 @@
+:folio: 0302
+:page: 281
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_06
+:section: Chapter VI: A Note on Adsorption
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of motion, sometimes in the mere invisible transfer of molecules but often in the production of visible currents of fluid or manifest alterations in the form or outline of the system.
+
+.. rubric:: * * *
+
+The physiologist, as we have already remarked, takes account of the general phenomenon of adsorption in many ways: particularly in connection with various results and consequences of osmosis, inasmuch as this process is dependent on the presence of a membrane, or membranes, such as the phenomenon of adsorption brings into existence. For instance it plays a leading part in all modern theories of muscular contraction, in which phenomenon a connection with surface tension was first indicated by FitzGerald and d’Arsonval nearly forty years ago [#fn328]_. And, as W. Ostwald was the first to shew, it gives us an entirely new conception of the relation of gases (that is to say, of oxygen and carbon dioxide) to the red corpuscles of the blood [#fn329]_.
+
+But restricting ourselves, as much as may be, to our morphological aspect of the case, there are several ways in which adsorption begins at once to throw light upon our subject.
+
+In the first place, our preliminary account, such as it is, is already tantamount to a description of the process of development of a cell-membrane, or cell-wall. The so-called “secretion” of this cell-wall is nothing more than a sort of exudation, or striving towards the surface, of certain constituent molecules or particles within the cell; and the Gibbs-Thomson law formulates, in part at least, the conditions under which they do so. The adsorbed material may range from the almost unrecognisable pellicle of a blood-corpuscle to the distinctly differentiated “ectosarc” of a protozoan, and again to the development of a fully formed cell-wall, as in the cellulose partitions of a vegetable tissue. In such cases, the dissolved and adsorbable material has not only the property of lowering the surface tension, and hence
+
+----
+
+.. [#fn328] **[Note 328]** G. F. FitzGerald, On the Theory of Muscular Contraction, *Brit. Ass. Rep.* 1878; also in *Scientific Writings*, ed. Larmor, 1902, pp. 34, 75. A. d’Arsonval, Relations entre l’électricité animale et la tension superficielle, *C. R.* CVI, p. 1740. 1888; cf. A. Imbert, Le mécanisme de la contraction musculaire, déduit de la considération des forces de tension superficielle, *Arch. de Phys.* (5), IX, pp. 289–301, 1897.
+
+.. [#fn329] **[Note 329]** Ueber die Natur der Bindung der Gase im Blut und in seinen Bestandtheilen, *Kolloid. Zeitschr.* II, pp. 264–272, 294–301, 1908; cf. Loewy, Dissociationsspannung des Oxyhaemoglobin im Blut, *Arch. f. Anat. und Physiol.* 1904, p. 231.

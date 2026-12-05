@@ -1,0 +1,6 @@
+:folio: 0264
+:page: 243
+:kind: body
+:unit: ch_05
+
+Archival scan ``0264.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n263``, printed p. 243) — *Chapter V: The Forms of Cells*. Authorial footnote(s) transcribed on this folio: Note 297.

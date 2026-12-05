@@ -1,0 +1,11 @@
+:folio: 0005
+:page: flyleaf_front_v
+:language: en
+:book: On Growth and Form (1917)
+:section: Front Cover & Endpapers
+:kind: blank
+:status: blank
+
+.. rubric:: Front Flyleaf (Verso)
+
+*Blank verso of front endpaper leaf.*

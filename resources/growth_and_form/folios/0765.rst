@@ -1,0 +1,17 @@
+:folio: 0765
+:page: 744
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+in which we may inscribe the outline of the lobster becomes a shortened triangle in the case of the crab. In a little more detail we may compare the outline of the carapace in various crabs one with another: and the comparison will be found easy and significant, even, in many cases, down to minute details, such as the number and situation of the marginal spines, though these are in other cases subject to independent variability.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 369. Carapaces of various crabs. 1, *Geryon*; 2, *Corystes*; 3, *Scyramathia*; 4, *Paralomis*; 5, *Lupa*; 6, *Chorinus*.
+
+If we choose, to begin with, such a crab as *Geryon* (Fig. 369, 1), and inscribe it in our equidistant rectangular co-ordinates, we shall see that we pass easily to forms more elongated in a transverse

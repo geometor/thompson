@@ -1,0 +1,6 @@
+:folio: 0537
+:page: 516
+:kind: body
+:unit: ch_11
+
+Archival scan ``0537.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n536``, printed p. 516) — *Chapter XI: The Logarithmic Spiral*.

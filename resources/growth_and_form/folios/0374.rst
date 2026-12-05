@@ -1,0 +1,27 @@
+:folio: 0374
+:page: 353
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+partition, *AD*, since *BD* = 1, will always equal tan β (β being the angle *ABC*). And the oblique partition, *GH*, being equal to *AB*\ /√2 = 1/(√2 cos β). If then we call our vertical, transverse
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 140.
+
+and oblique partitions, *V*, *T*, and *O*, we have *V* = tan β; *T* = √2; and *O* = 1/(√2 cos β), or
+
+| *V* : *T* : *O* = tan β/√2 : 1 : 1/(2 cos β).
+
+And, working out these equations for various values of β, we very soon see that the vertical partition (\ *V*) is the least of the three until β = 45°, at which limit *V* and *O* are each equal to 1/√2 = ·707; and that again, when β = 60°, *O* and *T* are each = 1, after which *T* (whose value always = 1) is the shortest of the three partitions. And, as we have seen, these results are at once applicable, not only to the case of the plane triangle, but also to that of the conical cell.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 141.
+
+In like manner, if we have a spheroidal body, less than a hemisphere, such for instance as a low, watch-glass shaped cell (Fig. 141, *a*), it is obvious that the smallest possible partition by which we can divide it into two equal halves

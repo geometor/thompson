@@ -1,0 +1,20 @@
+:folio: 0618
+:page: 597
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+may see by Fig. 313; where the angle subtended by each chamber is made equal to 20°, and this diagrammatic figure is not perceptibly different from the other. In some cases the subtended angle is less constant; and in these it would be necessary to equate the several linear dimensions with the corresponding vector angles, according to our equation *r* = *e*\ :sup:`θ cot α`. It is probable that, by so taking account of variations of θ, such variations of *r* as (according to Rhumbler’s measurements) Pulvinulina and other genera appear to shew, would be found to diminish or even to disappear.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 313. *Cyclammina* sp. (Diagrammatic.)
+
+The law of increase by which each chamber bears a constant ratio of magnitude to the next may be looked upon as a simple consequence of the structural uniformity or homogeneity of the organism; we have merely to suppose (as this uniformity would naturally lead us to do) that the rate of increase is at each instant proportional to the whole existing mass. For if *V*\ :sub:`0`, *V*\ :sub:`1` etc., be the volumes of the successive chambers, let *V*\ :sub:`1` bear a constant proportion to *V*\ :sub:`0`, so that *V*\ :sub:`1` = *q* *V*\ :sub:`0`, and let *V*\ :sub:`2` bear the same proportion to the whole pre-existing volume: then
+
+| *V*\ :sub:`2` = *q*\ (\ *V*\ :sub:`0` + *V*\ :sub:`1`) = *q*\ (\ *V*\ :sub:`0` + *q* *V*\ :sub:`0`)
+| = *q* *V*\ :sub:`0`\ (1 + *q*) and *V*\ :sub:`2`\ /\ *V*\ :sub:`1` = 1 + *q*.

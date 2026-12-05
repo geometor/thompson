@@ -1,0 +1,23 @@
+:folio: 0151
+:page: 130
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+indistinguishable, whichever of the above salts happen to exist, or to predominate, in their saline habitat. At the same time we still lack (so far as I know) the simple, but crucial experiments which shall tell us whether, in solutions of different chemical composition, it is *at equal densities*, or at “\ *isotonic*” concentrations (that is to say, under conditions where the osmotic pressure, and consequently the rate of diffusion, is identical), that the same structural changes are produced, or corresponding phases of equilibrium attained.
+
+While Höber and others [#fn165]_ have referred all these phenomena to osmosis, Abonyi is inclined to believe that the viscosity, or mechanical resistance, of the fluid also reacts upon the organism; and other possible modes of operation have been suggested. But we may take it for certain that the phenomenon as a whole is not a simple one; and that it includes besides the passive phenomena of intermolecular diffusion, some other form of activity which plays the part of a regulatory mechanism [#fn166]_.
+
+*Growth and catalytic action.*
+
+In ordinary chemical reactions we have to deal (1) with a specific velocity proper to the particular reaction, (2) with variations due to temperature and other physical conditions, (3) according to van’t Hoff’s “Law of Mass,” with variations due to the actual quantities present of the reacting substances, and (4) in certain cases, with variations due to the presence of “catalysing agents.” In the simpler reactions, the law of mass involves a steady, gradual slowing-down of the process, according to a logarithmic ratio, as the reaction proceeds and as the initial amount of substance diminishes; a phenomenon, however, which need not necessarily
+
+----
+
+.. [#fn165] **[Note 165]** Cf. Schmankewitsch, *Z. f. w. Zool.* XXV, 1875, XXIX, 1877, etc.; transl. in appendix to Packard’s *Monogr. of N. American Phyllopoda*, 1883, pp. 466–514; Daday de Deés, *Ann. Sci. Nat.* (\ *Zool.*), (9), XI, 1910; Samter und Heymons, *Abh. d. K. pr. Akad. Wiss.* 1902; Bateson, *Mat. for the Study of Variation*, 1894, pp. 96–101; Anikin, *Mitth. Kais. Univ. Tomsk*, XIV: *Zool. Centralbl.* VI, pp. 756–760, 1908; Abonyi, *Z. f. w. Z.* CXIV, pp. 96–168, 1915 (with copious bibliography), etc.
+
+.. [#fn166] **[Note 166]** According to the empirical canon of physiology, that (as Frédéricq expresses it) “L’être vivant est agencé de telle manière que chaque influence perturbatrice provoque d’elle-même la mise en activité de l’appareil compensateur qui doit neutraliser et réparer le dommage.”

@@ -1,0 +1,12 @@
+:folio: 0006
+:page: i
+:language: en
+:book: On Growth and Form (1917)
+:unit: frontmatter
+:section: Half-Title
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: Half-Title (p. [i])
+
+| GROWTH AND FORM

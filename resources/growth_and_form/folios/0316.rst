@@ -1,0 +1,24 @@
+:folio: 0316
+:page: 295
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+
+The surface energy of which we have here spoken is manifested in that contractile force, or “tension,” of which we have already had so much to say [#fn341]_. In any part of the free water surface, for instance, one surface particle attracts another surface particle, and the resultant of these multitudinous attractions is an equilibrium of tension throughout this particular surface. In the case of our three bodies in contact with one another, and within a small area very near to the point of contact, a water particle (for instance) will be pulled outwards by another water particle; but on the opposite side, so to speak, there will be no water surface, and no water particle, to furnish the counterbalancing pull; this counterpull,
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 100.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 101.
+
+which is necessary for equilibrium, must therefore be provided by the tensions existing in the *other two* surfaces of contact. In short, if we could imagine a single particle placed at the very point of contact, it would be drawn upon by three different forces, whose directions would lie in the three surface planes, and whose magnitude would be proportional to the specific tensions characteristic of the two bodies which in each case combine to form the “interfacial” surface. Now for three forces acting at a point to be in equilibrium, they must be capable of representation, in magnitude and direction, by the three sides of a triangle, taken in order, in accordance with the elementary theorem of the Triangle of Forces. So, if we know the form of our floating drop (Fig. 100), then by drawing tangents from *O* (the point of mutual contact),
+
+----
+
+.. [#fn341] **[Note 341]** It can easily be proved (by equating the increase of energy stored in an increased surface to the work done in increasing that surface), that the tension measured per unit breadth, *T*\ :sub:`ab`, is equal to the energy per unit area, *E*\ :sub:`ab`.

@@ -1,0 +1,5 @@
+:folio: 0821
+:page: back_board_inner
+:kind: archive_boilerplate
+
+Visually inspected scan ``0821.png`` (leaf ``n820``): inside rear cover board with white paper stabilization strip.

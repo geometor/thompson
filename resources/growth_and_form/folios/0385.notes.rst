@@ -1,0 +1,6 @@
+:folio: 0385
+:page: 364
+:kind: body
+:unit: ch_08
+
+Archival scan ``0385.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n384``, printed p. 364) — *Chapter VIII: The Forms of Tissues (continued)*. 1917 source illustrations on this folio: Fig. 149.

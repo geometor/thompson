@@ -1,0 +1,29 @@
+:folio: 0327
+:page: 306
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+had been pointed out long before, by Melsens, who had made an “artificial tissue” by blowing into a solution of white of egg [#fn351]_.
+
+In 1886, Berthold published his *Protoplasmamechanik*, in which he definitely adopted the principle of “minimal areas,” and, following on the lines of Plateau, compared the forms of many cell-surfaces and the arrangement of their partitions with those assumed under surface tension by a system of “weightless films.” But, as Klebs [#fn352]_ points out in reviewing Berthold’s book, Berthold was careful to stop short of attributing the biological phenomena to a definite mechanical cause. They remained for him, as they had done for Sachs, so many “phenomena of growth,” or “properties of protoplasm.”
+
+In the same year, but while still apparently unacquainted with Berthold’s work, Errera [#fn353]_ published a short but very lucid article, in which he definitely ascribed to the cell-wall (as Hofmeister had already done) the properties of a semi-liquid film and drew from this as a logical consequence the deduction that it *must* assume the various configurations which the law of minimal areas imposes on the soap-bubble. So what we may call *Errera’s Law* is formulated as follows: A cellular membrane, at the moment of its formation, tends to assume the form which would be assumed, under the same conditions, by a liquid film destitute of weight.
+
+Soon afterwards Chabry, in discussing the embryology of the Ascidians, indicated many of the points in which the contacts between cells repeat the surface-tension phenomena of the soap-bubble, and came to the conclusion that part, at least, of the embryological phenomena were purely physical [#fn354]_; and the same line of investigation and thought were pursued and developed by Robert, in connection with the embryology of the Mollusca [#fn355]_. Driesch again, in a series of papers, continued to draw attention to the presence of capillary phenomena in the segmenting cells
+
+----
+
+.. [#fn351] **[Note 351]** *C. R. Acad. Sc.* XXXIII, p. 247, 1851; *Ann. de chimie et de phys.* (3), XXXIII, p. 170, 1851; *Bull. R. Acad. Belg.* XXIV, p. 531, 1857.
+
+.. [#fn352] **[Note 352]** Klebs, *Biolog. Centralbl.* VII, pp. 193–201, 1887.
+
+.. [#fn353] **[Note 353]** L. Errera, Sur une condition fondamentale d’équilibre des cellules vivantes, *C. R.*, CIII, p. 822, 1886; *Bull. Soc. Belge de Microscopie*, XIII, Oct. 1886; *Recueil d’œuvres* (\ *Physiologie générale*), 1910, pp. 201–205.
+
+.. [#fn354] **[Note 354]** L. Chabry, Embryologie des Ascidiens, *J. Anat. et Physiol.* XXIII, p. 266, 1887.
+
+.. [#fn355] **[Note 355]** Robert, Embryologie des Troques, *Arch. de Zool. exp. et gén.* (3), X, 1892.

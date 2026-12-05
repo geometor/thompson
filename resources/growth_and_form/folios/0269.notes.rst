@@ -1,0 +1,6 @@
+:folio: 0269
+:page: 248
+:kind: body
+:unit: ch_05
+
+Archival scan ``0269.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n268``, printed p. 248) — *Chapter V: The Forms of Cells*. 1917 source illustrations on this folio: Fig. 76, Fig. 77, Fig. 78, Fig. 79, Fig. 80.

@@ -1,0 +1,33 @@
+:folio: 0543
+:page: 522
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+(Fig. 264, 1), which traces have the form of curved lines in Turbo, and of straight lines in (e.g.) Nerita (Fig. 264, 2); that is to say, apart from the side constituting the outer edge of the operculum (which side is always and of necessity curved) the successive increments constitute curvilinear triangles in the one case, and rectilinear triangles in the other. The sides of these triangles are tangents to the spiral line of the operculum, and may be supposed to generate it by their consecutive intersections.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 264. Opercula of (1) Turbo, (2) Nerita. (After Moseley.)
+
+In a number of such opercula, Moseley measured the breadths of the successive whorls along a radius vector [#fn508]_, just in the same way as he did with the entire shell in the foregoing cases; and here is one example of his results.
+
+| \_Operculum of Turbo sp.; breadth (in inches) of successive whorls,
+| measured from the pole.\_
+
+.. code-block:: text
+
+    Distance  Ratio  Distance  Ratio  Distance  Ratio  Distance  Ratio
+     ·24              ·16              ·2               ·18
+              2·28             2·31             2·30             2·30
+     ·55              ·37              ·6               ·42
+              2·32             2·30             2·30             2·24
+    1·28              ·85             1·38              ·94
+
+----
+
+.. [#fn508] **[Note 508]** As the successive increments evidently constitute similar figures, similarly related to the pole (\ *P*), it follows that their linear dimensions are to one another as the radii vectores drawn to similar points in them: for instance as *P* *P*\ :sub:`1`, *P* *P*\ :sub:`2`, which (in Fig. 264, 1) are radii vectores drawn to the points where they meet the common boundary.

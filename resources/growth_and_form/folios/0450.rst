@@ -1,0 +1,18 @@
+:folio: 0450
+:page: 429
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 206. Relay-crystals of common salt. (After Bowman.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 207. Wheel-like crystals in a colloid. (After Bowman.)
+
+For instance, it would seem that, if the supply of material to the growing crystal be not forthcoming in sufficient quantity (as may well happen in a colloid medium, for lack of convection-currents), then growth will follow only the strongest lines of crystallising force, and will be suppressed or partially suppressed along other axes. The crystal will have a tendency to become filiform, or “fibrous”; and the raphides of our plant-cells are a case in point. Again, the long slender crystal so formed, pushing its way into new material, may initiate a new centre of crystallisation: we get the phenomenon known as a “relay,” along the principal lines of force, and sometimes along subordinate axes as well. This phenomenon is illustrated in the accompanying figure of crystallisation in a colloid medium of common salt; and it may possibly be that we have here an explanation, or part of an explanation, of the compound siliceous spicules of the Hexactinellid sponges. Lastly, when the crystallising force is nearly equalled by the resistance of the viscous medium, the crystal takes the line of least resistance, with very various results. One of these results would seem to be a gyratory course, giving to the crystal a curious wheel-like shape, as in Fig. 207; and other results are the feathery, fern-like

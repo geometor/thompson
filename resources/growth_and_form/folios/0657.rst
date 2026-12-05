@@ -1,0 +1,19 @@
+:folio: 0657
+:page: 636
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_14
+:section: Chapter XIV: On Leaf-Arrangement, or Phyllotaxis
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+elongated fir-cone; or, on the other hand, we may be more attracted by, and regard as of greater importance, the logarithmic spirals which we trace in the curving rows of florets in the discoidal inflorescence of a sunflower. Whether one way or the other be the better, or even whether one be not positively correct and the other radically wrong, has been vehemently debated. In my judgment they are, both mathematically and biologically, to be regarded as inseparable and correlative phenomena.
+
+The helical arrangement (as in the fir-cone) was carefully studied in the middle of the eighteenth century by the celebrated Bonnet, with the help of Calandrini, the mathematician. Memoirs published about 1835, by Schimper and Braun, greatly amplified Bonnet’s investigations, and introduced a nomenclature which still holds its own in botanical textbooks. Naumann and the brothers Bravais are among those who continued the investigation in the years immediately following, and Hofmeister, in 1868, gave an admirable account and summary of the work of these and many other writers [#fn573]_.
+
+Starting from some given level and proceeding upwards, let us mark the position of some one leaf (\ *A*) upon a cylindrical stem. Another, and a younger leaf (\ *B*) will be found standing at a certain distance *around* the stem, and a certain distance *along* the stem,
+
+----
+
+.. [#fn573] **[Note 573]** Besides papers referred to below, and many others quoted in Sach’s *Botany* and elsewhere, the following are important: Braun, Alex., Vergl. Untersuchung über die Ordnung der Schuppen an den Tannenzapfen, etc., *Verh. Car. Leop. Akad.* XV, pp. 199–401, 1831; Dr C. Schimper’s Vorträge über die Möglichkeit eines wissenschaftlichen Verständnisses der Blattstellung, etc., *Flora*, XVIII, pp. 145–191, 737–756, 1835; Schimper, C. F., Geometrische Anordnung der um eine Axe peripherische Blattgebilde, *Verhandl. Schweiz. Ges.*, pp. 113–117, 1836; Bravais, L. and A., Essai sur la disposition des feuilles curvisériées, *Ann. Sci. Nat.* (2), VII, pp. 42–110, 1837; Sur la disposition symmétrique des inflorescences, *ibid.*, pp. 193–221, 291–348, VIII, pp. 11–42, 1838; Sur la disposition générale des feuilles rectisériées, *ibid.* XII, pp. 5–41, 65–77, 1839; Zeising, *Normalverhältniss der chemischen und morphologischen Proportionen*, Leipzig, 1856; Naumann, C. F., Ueber den Quincunx als Gesetz der Blattstellung bei Sigillaria, etc., *Neues Jahrb. f. Miner.* 1842, pp. 410–417; Lestiboudois, T., *Phyllotaxie anatomique*, Paris, 1848; Henslow, G., *Phyllotaxis*, London, 1871; Wiesner, Bemerkungen über rationale und irrationale Divergenzen, *Flora*, LVIII, pp. 113–115, 139–143, 1875; Airy, H., On Leaf Arrangement, *Proc. R. S.* XXI, p. 176, 1873; Schwendener, S., *Mechanische Theorie der Blattstellungen*, Leipzig, 1878; Delpino, F., *Causa meccanica della filotassi quincunciale*, Genova, 1880; de Candolle, C., *Étude de Phyllotaxie*, Genève, 1881.

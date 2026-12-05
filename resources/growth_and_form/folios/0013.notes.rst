@@ -1,0 +1,6 @@
+:folio: 0013
+:page: vi
+:kind: frontmatter
+:unit: ch_01
+
+Visually inspected scan ``0013.png`` (leaf ``n12``, printed p. vi): conclusion of Prefatory Note, illustration acknowledgements, and colophon signature (*University College, Dundee. December, 1916.*).

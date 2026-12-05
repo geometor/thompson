@@ -1,0 +1,11 @@
+:folio: 0036
+:page: 15
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_01
+:section: Chapter I: Introductory
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the chromosomes or the germ-plasm can never *act* as matter alone, but only as seats of energy and as centres of force. And this is but an adaptation (in the light, or rather in the conventional symbolism, of modern physical science) of the old saying of the philosopher: ἀρχὴ γὰρ ἡ φύσις μᾶλλον τῆς ὕλης.

@@ -1,0 +1,23 @@
+:folio: 0735
+:page: 714
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+in this limited and subordinate sense, that they are *parts* of a whole which, when it loses its composite integrity, ceases to exist.
+
+The biologist, as well as the philosopher, learns to recognise that the whole is not merely the sum of its parts. It is this, and much more than this. For it is not a bundle of parts but an organisation of parts, of parts in their mutual arrangement, fitting one with another, in what Aristotle calls “a single and indivisible principle of unity”; and this is no merely metaphysical conception, but is in biology the fundamental truth which lies at the basis of Geoffroy’s (or Goethe’s) law of “compensation,” or “balancement of growth.”
+
+Nevertheless Darwin found no difficulty in believing that “natural selection will tend in the long run to reduce *any part* of the organisation, as soon as, through changed habits, it becomes superfluous: without by any means causing some other part to be largely developed in a corresponding degree. And conversely, that natural selection may perfectly well succeed in largely developing an organ without requiring as a necessary compensation the reduction of some adjoining part [#fn637]_.” This view has been developed into a doctrine of the “independence of single characters” (not to be confused with the germinal “unit characters” of Mendelism), especially by the palaeontologists. Thus Osborn asserts a “principle of hereditary correlation,” combined with a “principle of *hereditary separability* whereby the body is a colony, a mosaic, of single individual and separable characters [#fn638]_.” I cannot think that there is more than a small element of truth in this doctrine. As Kant said, “die Ursache der Art der Existenz bei jedem Theile eines lebenden Körpers *ist im Ganzen enthalten*.” And, according to the trend or aspect of our thought, we may look upon the co-ordinated parts, now as related and fitted *to the end or function* of the whole, and now as related to or resulting *from the physical causes* inherent in the entire system of forces to which the whole has been exposed, and under whose influence it has come into being [#fn639]_.
+
+----
+
+.. [#fn637] **[Note 637]** *Origin of Species*, 6th ed. p. 118.
+
+.. [#fn638] **[Note 638]** *Amer. Naturalist*, April, 1915, p. 198, etc. Cf. *infra*, p. 727.
+
+.. [#fn639] **[Note 639]** Driesch sees in “Entelechy” that something which differentiates the whole from the sum of its parts in the case of the organism: “The organism, we know, is a system the single constituents of which are inorganic in themselves; only the whole constituted by them in their typical order or arrangement owes its specificity to ‘Entelechy’ ” (\ *Gifford Lectures*, p. 229, 1908): and I think it could be shewn that many other philosophers have said precisely the same thing. So far as the argument goes, I fail to see how *this* Entelechy is shewn to be peculiarly or specifically related to the *living* organism. The conception that the whole is *always* something very different from its parts is a very ancient doctrine. The reader will perhaps remember how, in another vein, the theme is treated by Martinus Scriblerus: “In every Jack there is a *meat-roasting* Quality, which neither resides in the fly, nor in the weight, nor in any particular wheel of the Jack, but is the result of the whole composition; etc., etc.”

@@ -1,0 +1,11 @@
+:folio: 0399
+:page: 378
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+set forth a few aggregates of eight cells, mostly from drawings of segmenting eggs. In some cases they shew clearly the manner in which the cells meet one another, always at angles of 120°, and always with the help of five intermediate boundary walls within the eight-celled system; in other cases I have added a slightly altered drawing, so as to shew, with as little change as

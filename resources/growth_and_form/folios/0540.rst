@@ -1,0 +1,37 @@
+:folio: 0540
+:page: 519
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+line was drawn across its whorls, and their widths were measured upon it in succession, beginning with the last but one. The measurements were, as before, made with a fine pair of compasses and a diagonal scale. The sight was assisted by a magnifying glass. In a parallel column to the following admeasurements are the terms of a geometric progression, whose first term is the width of the widest whorl measured, and whose common ratio is 1·1804.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 262.
+
+.. code-block:: text
+
+      Widths of successive        Terms of a geometrical progression,
+    whorls measured in inches      whose first term is the width of
+      and parts of an inch          the widest whorl, and whose
+                                      common ratio is 1·1804
+
+.. code-block:: text
+
+             1·31                          1·31
+             1·12                          1·1098
+              ·94                           ·94018
+              ·80                           ·79651
+              ·67                           ·67476
+              ·57                           ·57164
+              ·48                           ·48427
+              ·41                           ·41026
+
+The close coincidence between the observed and the calculated figures is very remarkable, and is amply sufficient to justify the conclusion that we are here dealing with a true logarithmic spiral.
+
+Nevertheless, in order to verify his conclusion still further, and to get partially rid of the inaccuracies due to successive small

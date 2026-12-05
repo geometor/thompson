@@ -1,0 +1,38 @@
+:folio: 0352
+:page: 331
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+
+It is required to find the inclination of the faces forming the trihedral angle at *V* to the axis, such that the surface of the figure may be a minimum.
+
+Let the angle *NVX*, which is half the solid angle of the prism, = θ; the side of the hexagon, as *AB*, = *a*; and the height, as *Aa*, = *h*.
+
+| Then, *AC* = 2\ *a* cos 30° = *a*\ √3.
+
+| And *VX* = *a*\ /sin θ (from inspection of the triangle *LXB*)
+
+| Therefore the area of the rhombus *VAXC* = (\ *a*\ :sup:`2` √3)/(2 sin θ).
+
+| And the area of *AabX* = (\ *a*\ /2)(2\ *h* − ½\ *VX* cos θ)
+
+| = (\ *a*\ /2)(2\ *h* − *a*\ /2 ⋅ cot θ).
+
+| Therefore the total area of the figure
+
+| = hexagon *abcdef* + 3\ *a*\ (2\ *h* − (\ *a*\ /2) cot θ)
+| + 3((\ *a*\ :sup:`2` √3)/(2 sin θ)).
+
+| Therefore *d*\ (Area)/\ *d*\ θ = (3\ *a*\ :sup:`2`\ /2)((1/sin\ :sup:`2` θ)
+| − (√3 cos θ)/(sin\ :sup:`2` θ)).
+
+But this expression vanishes, that is to say, *d*\ (Area)/\ *d*\ θ = 0, when cos θ = 1/√3, that is when θ = 54° 44′ 8″ = ½(109° 28′ 16″).
+
+This then is the condition under which the total area of the figure has its minimal value.
+
+.. rubric:: * * *
+
+That the beautiful regularity of the bee’s architecture is due to some automatic play of the physical forces, and that it were fantastic to assume (with Pappus and Réaumur) that the bee intentionally seeks for a method of economising wax, is certain, but the precise manner of this automatic action is not so clear. When the hive-bee builds a solitary cell, or a small cluster of cells, as it does for those eggs which are to develop into queens, it makes but a rude production. The queen-cells are lumps of coarse wax hollowed out and roughly bitten into shape, bearing the marks of the bee’s jaws, like the marks of a blunt adze on a rough-hewn log. Omitting the simplest of all cases, when (as among some humble-bees) the old cocoons are used to hold honey, the cells built by the “solitary” wasps and bees are of various kinds. They may be formed by partitioning off little chambers in a hollow stem;

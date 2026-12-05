@@ -1,0 +1,6 @@
+:folio: 0087
+:page: 66
+:kind: body
+:unit: ch_03
+
+Archival scan ``0087.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n86``, printed p. 66) — *Chapter III: The Rate of Growth*. 1917 source illustrations on this folio: Fig. 4.

@@ -1,0 +1,37 @@
+:folio: 0046
+:page: 25
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+that is to say, it increases in proportion *to the power* 3½ *of the linear dimensions*, and therefore faster than the weight of the bird increases.
+
+Put in mathematical form, the equations are as follows:
+
+(\ *m* = the mass of air thrust downwards; *V* its velocity, proportional to that of the bird; *M* its momentum; *l* a linear dimension of the bird; *w* its weight; *W* the work done in moving itself forward.)
+
+| *M* = *w* = *l*\ :sup:`3`.
+
+| But *M* = *m* *V*, and *m* = *l*\ :sup:`2` *V*.
+
+| Therefore *M* = *l*\ :sup:`2` *V*\ :sup:`2`,
+| and *l*\ :sup:`2` *V*\ :sup:`2` = *l*\ :sup:`3`,
+| or *V* = √\ *l*.
+
+| But, again, *W* = *m* *V*\ :sup:`2` = *l*\ :sup:`2` *V* × *V*\ :sup:`2`
+| = *l*\ :sup:`2` × √\ *l* × *l*
+| = *l*\ :sup:`3½`.
+
+The work requiring to be done, then, varies as the power 3½ of the bird’s linear dimensions, while the work of which the bird is capable depends on the mass of its muscles, and therefore varies as the cube of its linear dimensions [#fn39]_. The disproportion does not seem at first sight very great, but it is quite enough to tell. It is as much as to say that, every time we double the linear dimensions of the bird, the difficulty of flight is increased in the ratio of 2\ :sup:`3` : 2\ :sup:`3½`, or 8 : 11·3, or, say, 1 : 1·4. If we take the ostrich to exceed the sparrow in linear dimensions as 25 : 1, which seems well within the mark, we have the ratio between 25\ :sup:`3½` and 25\ :sup:`3`, or between 5\ :sup:`7` : 5\ :sup:`6`; in other words, flight is just five times more difficult for the larger than for the smaller bird [#fn40]_.
+
+The above investigation includes, besides the final result, a number of others, explicit or implied, which are of not less importance. Of these the simplest and also the most important is
+
+----
+
+.. [#fn39] **[Note 39]** This is the result arrived at by Helmholtz, Ueber ein Theorem geometrisch ähnliche Bewegungen flüssiger Körper betreffend, nebst Anwendung auf das Problem Luftballons zu lenken, *Monatsber. Akad. Berlin*, 1873, pp. 501–14. It was criticised and challenged (somewhat rashly) by K. Müllenhof, Die Grösse der Flugflächen, etc., *Pflüger’s Archiv*, XXXV, p. 407, XXXVI, p. 548, 1885.
+
+.. [#fn40] **[Note 40]** Cf. also Chabrier, Vol des Insectes, *Mém. Mus. Hist. Nat. Paris*, VI–VIII, 1820–22.

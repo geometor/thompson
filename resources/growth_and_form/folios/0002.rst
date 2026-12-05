@@ -1,0 +1,11 @@
+:folio: 0002
+:page: inside_front_cover
+:language: en
+:book: On Growth and Form (1917)
+:section: Front Cover & Endpapers
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Inside Front Cover
+
+*Inside front cloth turn-in and archival stabilization strip; no printed authorial text.*

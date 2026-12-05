@@ -1,0 +1,17 @@
+:folio: 0617
+:page: 596
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: plate
+:status: transcribed
+:floating_plate: true
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 311. 1, 2, *Miliolina pulchella*, d’Orb.; 3–5, *M. linnaeana*, d’Orb. (After Brady.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 312. *Cyclammina cancellata*, Brady.

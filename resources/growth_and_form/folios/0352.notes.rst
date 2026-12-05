@@ -1,0 +1,6 @@
+:folio: 0352
+:page: 331
+:kind: body
+:unit: ch_07
+
+Archival scan ``0352.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n351``, printed p. 331) — *Chapter VII: The Forms of Tissues, or Cell-Aggregates*.

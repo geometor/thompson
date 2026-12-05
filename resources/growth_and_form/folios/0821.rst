@@ -1,0 +1,11 @@
+:folio: 0821
+:page: back_board_inner
+:language: en
+:book: On Growth and Form (1917)
+:section: Back Cover & Archival Targets
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Inside Rear Binding Board
+
+*Inside rear cloth turn-in and archival stabilization strip.*

@@ -1,0 +1,17 @@
+:folio: 0624
+:page: 603
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the coiled tubes which little worms such as Serpula and Spirorbis make, under similar conditions) the spiral disc is itself asymmetrical, its whorls being markedly flattened on their attached surfaces.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 316. *Discorbina bertheloti*, d’Orb.
+
+We may also conceive, among other conditions, the very curious case in which the protoplasm may entirely overspread the surface of the shell without reaching a position of equilibrium; in which case a new shell will be formed *enclosing* the old one,

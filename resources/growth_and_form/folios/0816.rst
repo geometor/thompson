@@ -1,0 +1,38 @@
+:folio: 0816
+:page: adv_1
+:language: en
+:book: On Growth and Form (1917)
+:unit: backmatter
+:section: Publisher's Catalogue
+:kind: backmatter
+:status: transcribed
+
+.. rubric:: Selection from the General Catalogue of the Cambridge University Press (p. 1)
+
+THE CAMBRIDGE UNIVERSITY PRESS
+
+GROWTH IN LENGTH: EMBRYOLOGICAL ESSAYS. By RICHARD ASSHETON, M.A., Sc.D., F.R.S. With 42 illustrations. Demy 8vo. 2s 6d net.
+
+EXPERIMENTAL ZOOLOGY. By HANS PRZIBRAM, Ph.D. Part I. Embryogeny, an account of the laws governing the development of the animal egg as ascertained by experiment. With 16 plates. Royal 8vo. 7s 6d net.
+
+ZOOLOGY. AN ELEMENTARY TEXT-BOOK. By A. E. SHIPLEY, Sc.D., F.R.S., and E. W. MACBRIDE, D.Sc., F.R.S. Third edition, enlarged and re-written. With 360 illustrations. Demy 8vo. 12s 6d net. Cambridge Zoological Series.
+
+THE NATURAL HISTORY OF SOME COMMON ANIMALS. By OSWALD H. LATTER, M.A. With 54 illustrations. Crown 8vo. 5s net. Cambridge Biological Series.
+
+THE ORIGIN AND INFLUENCE OF THE THOROUGHBRED HORSE. By W. RIDGEWAY, Sc.D., Litt.D., F.B.A., Disney Professor of Archæology and Fellow of Gonville and Caius College. With 143 illustrations. Demy 8vo. 12s 6d net. Cambridge Biological Series.
+
+THE VERTEBRATE SKELETON. By S. H. REYNOLDS, M.A., Professor of Geology in the University of Bristol. Second edition. Demy 8vo. 15s net. Cambridge Zoological Series.
+
+OUTLINES OF VERTEBRATE PALÆONTOLOGY FOR STUDENTS OF ZOOLOGY. By ARTHUR SMITH WOODWARD, M.A., F.R.S. With 228 illustrations. Demy 8vo. 14s net. Cambridge Biological Series.
+
+PALÆONTOLOGY—INVERTEBRATE. By HENRY WOODS, M.A., F.G.S. Fourth edition. With 151 illustrations. Crown 8vo. 6s net. Cambridge Biological Series.
+
+MORPHOLOGY AND ANTHROPOLOGY. A Handbook for Students. By W. L. H. DUCKWORTH, M.A., M.D., Sc.D. Second edition. Volume I. With 208 illustrations. Demy 8vo. 10s 6d net.
+
+STUDIES FROM THE MORPHOLOGICAL LABORATORY. Edited by ADAM SEDGWICK, M.A., F.R.S. Royal 8vo. Vol. II, Part I. 10s net. Vol. II, Part II. 7s 6d net. Vol. III, Parts I and II. 7s 6d net each. Vol. IV, Part I. 12s 6d net. Vol. IV, Part II. 10s net. Vol. IV, Part III. 5s net. Vol. V, Part I. 7s 6d net. Vol. V, Part II. 5s net. Vol. VI. 15s net.
+
+THE DETERMINATION OF SEX. By L. DONCASTER, Sc.D., Fellow of King’s College, Cambridge. With 23 plates. Demy 8vo. 7s 6d net.
+
+CONDITIONS OF LIFE IN THE SEA. A short account of Quantitative Marine Biological Research. By JAMES JOHNSTONE, Fisheries Laboratory, University of Liverpool. With chart and 31 illustrations. Demy 8vo. 9s net.
+
+MENDEL’S PRINCIPLES OF HEREDITY. By W. BATESON, M.A., F.R.S., V.M.H., Director of the John Innes Horticultural Institution. Third impression with additions. With 3 portraits, 6 coloured plates, and 38 figures. Royal 8vo. 12s net.

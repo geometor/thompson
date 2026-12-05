@@ -1,0 +1,29 @@
+:folio: 0339
+:page: 318
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+lies just three-quarters of the way between an apex, *a*, and a point, *p*, which is the centre of gravity of the opposite base. Therefore
+
+| *op* = *oa*\ /3 = *od*\ /3.
+
+| Therefore cos *dop* = 1/3 and cos *aod* = − 1/3.
+
+That is to say, the angle *aod* is just, as nearly as possible, 109° 28′ 16″. This angle, then, of 109° 28′ 16″, or very nearly 109 degrees and a half, is the angle at which, in this and *every other solid system* of liquid films, the edges of the partition-walls meet one another at a point. It is the fundamental angle in the solid geometry of our systems, just as 120° was the fundamental angle of symmetry so long as we considered only the plane projection, or plane section, of three films meeting in an edge.
+
+.. rubric:: * * *
+
+Out of these two angles, we may construct a great variety of figures, plane and solid, which become all the more varied and complex when, by considering the case of unequal as well as equal cells, we admit curved (e.g. spherical) as well as plane boundary surfaces. Let us consider some examples and illustrations of these, beginning with those which we need only consider in reference to a plane.
+
+Let us imagine a system of equal cylinders, or equal spheres, in contact with one another in a plane, and represented in section by the equal and contiguous circles of Fig. 121. I borrow my figure, by the way, from an old Italian naturalist, Bonanni (a contemporary of Borelli, of Hay and Willoughby and of Martin Lister), who dealt with this matter in a book chiefly devoted to molluscan shells [#fn362]_.
+
+It is obvious, as a simple geometrical fact, that each of these equal circles is in contact with six surrounding circles. Imagine now that the whole system comes under some uniform stress. It may be of uniform surface tension at the boundaries of all the cells; it may be of pressure caused by uniform growth or expansion within the cells; or it may be due to some uniformly applied constricting pressure from without. In all of these cases the *points* of contact between the circles in the diagram will be extended into
+
+----
+
+.. [#fn362] **[Note 362]** *Ricreatione dell’ occhio e della mente, nell’ Osservatione delle Chiocciole*, Roma, 1681.

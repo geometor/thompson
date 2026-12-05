@@ -1,0 +1,23 @@
+:folio: 0184
+:page: 163
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+many of their most striking features they may be admirably simulated by the diffusion of salts in a colloid medium; others again, like Gallardo [#fn213]_ and Hartog, and Rhumbler (in his earlier papers) [#fn214]_, insist on their resemblance to the phenomena of electricity and magnetism [#fn215]_; while Hartog believes that the force in question is only analogous to these, and has a specific identity of its own [#fn216]_. All these conflicting views are of secondary importance, so long as we seek only to account for certain *configurations* which reveal the direction, rather than the nature, of a force. One and the same system of lines of force may appear in a field of magnetic or of electrical energy, of the osmotic energy of diffusion, of the gravitational energy of a flowing stream. In short, we may expect to learn something of the pure or abstract dynamics, long before we can deal with the special physics of the cell. For indeed (as Maillard has suggested), just as uniform expansion about a single centre, to whatsoever physical cause it may be due will lead to the configuration of a sphere, so will any two centres or foci of potential (of whatsoever kind) lead to the configurations with which Faraday made us familiar under the name of “lines of force [#fn217]_”; and this is as much as to say that the phenomenon,
+
+----
+
+.. [#fn213] **[Note 213]** Gallardo, A., Essai d’interpretation des figures caryocinétiques, *Anales del Museo de Buenos-Aires* (2), II, 1896; La division de la cellule, phenomène bipolaire de caractère electro-colloidal, *Arch. f. Entw. Mech.* XXVIII, 1909, etc.
+
+.. [#fn214] **[Note 214]** *Arch. f. Entw. Mech.* III, IV, 1896–97.
+
+.. [#fn215] **[Note 215]** On various theories of the mechanism of mitosis, see (e.g.) Wilson, *The Cell in Development*, etc., pp. 100–114; Meves, *Zelltheilung*, in Merkel u. Bonnet’s *Ergebnisse der Anatomie*, etc., VII, VIII, 1897–8; Ida H. Hyde, *Amer. Journ. of Physiol.* XII, pp. 241–275, 1905; and especially Prenant, A., Theories et interprétations physiques de la mitose, *J. de l’Anat. et Physiol.* XLVI, pp. 511–578, 1910.
+
+.. [#fn216] **[Note 216]** Hartog, M., Une force nouvelle: le mitokinétisme, *C.R.* 11 Juli, 1910; Mitokinetism in the Mitotic Spindle and in the Polyasters, *Arch. f. Entw. Mech.* XXVII, pp. 141–145, 1909; cf. *ibid.* XL, pp. 33–64, 1914. Cf. also Hartog’s papers in *Proc. R. S.* (B), LXXVI, 1905; *Science Progress* (n. s.), I, 1907; *Riv. di Scienza*, II, 1908; *C. R. Assoc. fr. pour l’Avancem. des Sc.* 1914, etc.
+
+.. [#fn217] **[Note 217]** The configurations, as obtained by the usual experimental methods, were of course known long before Faraday’s day, and constituted the “convergent and divergent magnetic curves” of eighteenth century mathematicians. As Leslie said, in 1821, they were “regarded with wonder by a certain class of dreaming philosophers, who did not hesitate to consider them as the actual traces of an invisible fluid, perpetually circulating between the poles of the magnet.” Faraday’s great advance was to interpret them as indications of *stress in a medium*,—of tension or attraction along the lines, and of repulsion transverse to the lines, of the diagram.

@@ -1,0 +1,38 @@
+:folio: 0584
+:page: 563
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+all these moving bodies is a circle passing through the point of origin. For the acceleration along any one of the sloping paths, for instance *AB* (Fig. 287), is such that
+
+| *AB* = ½\ *g* cos θ ⋅ t\ :sup:`2`
+| = ½\ *g* ⋅ *AB*\ /\ *AC* ⋅ t\ :sup:`2`.
+
+| Therefore
+
+| *t*\ :sup:`2` = 2/\ *g* ⋅ *AC*.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 287.
+
+That is to say, all the balls reach the circumference of the circle at the same moment as the ball which drops vertically from *A* to *C*.
+
+Where, then, as often happens, the generating curve of the shell is approximately a circle passing through the point of origin, we may consider the acceleration of growth along various radiants to be governed by a simple mathematical law, closely akin to that simple law of acceleration which governs the movements of a falling body. And, *mutatis mutandis*, a similar definite law underlies the cases where the generating curve is continually elliptical, or where it assumes some more complex, but still regular and constant form.
+
+It is easy to extend the proposition to the particular case where the lines of growth may be considered elliptical. In such a case we have *x*\ :sup:`2`\ /\ *a*\ :sup:`2` + *y*\ :sup:`2`\ /\ *b*\ :sup:`2` = 1, where *a* and *b* are the major and minor axes of the ellipse.
+
+Or, changing the origin to the vertex of the figure
+
+| *x*\ :sup:`2`\ /\ *a*\ :sup:`2` − 2\ *x*\ /\ *a* + *y*\ :sup:`2`\ /\ *b*\ :sup:`2` = 0,
+
+| giving (\ *x* − *a*)\ :sup:`2`\ /\ *a*\ :sup:`2` + *y*\ :sup:`2`\ /\ *b*\ :sup:`2` = 1.
+
+Then, transferring to polar coordinates, where *r* ⋅ cos θ = *x*, *r* ⋅ sin θ = *y*, we have
+
+| (\ *r* ⋅ cos\ :sup:`2` θ)/\ *a*\ :sup:`2` − (2 cos θ)/\ *a* + (\ *r* ⋅ sin θ)/\ *b*\ :sup:`2` = 0,

@@ -1,0 +1,19 @@
+:folio: 0350
+:page: 329
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+conclusion that the bees were endowed with reason: “There being, then, three figures which of themselves can fill up the space round a point, viz. the triangle, the square and the hexagon, the bees have wisely selected for their structure that which contains most angles, suspecting indeed that it could hold more honey than either of the other two.” Erasmus Bartholinus was apparently the first to suggest that this hypothesis was not warranted, and that the hexagonal form was no more than the necessary result of equal pressures, each bee striving to make its own little circle as large as possible.
+
+The investigation of the ends of the cell was a more difficult matter, and came later, than that of its sides. In general terms this arrangement was doubtless often studied and described: as for instance, in the *Garden of Cyrus*: “And the Combes themselves so regularly contrived that their mutual intersections make three Lozenges at the bottom of every Cell; which severally regarded make three Rows of neat Rhomboidall Figures, connected at the angles, and so continue three several chains throughout the whole comb.” But Maraldi [#fn368]_ (Cassini’s nephew) was the first to measure the terminal solid angle or determine the form of the rhombs in the pyramidal ending of the cell. He tells us that the angles of the rhomb are 110° and 70°: “Chaque base d’alvéole est formée par trois rhombes presque toujours égaux et semblables, qui, suivant les mesures que nous avons prises, ont les deux angles obtus chacun de 110 degrés, et par conséquent les deux aigus chacun de 70°.” He also stated that the angles of the trapeziums which form the sides of the body of the cell were identical angles, of 110° and 70°; but in the same paper he speaks of the angles as being, respectively, 109° 28′ and 70° 32′. Here a singular confusion at once arose, and has been perpetuated in the books [#fn369]_. “Unfortunately Réaumur chose to look upon this second determination of Maraldi’s as being, as well as the first, a direct result of measurement, whereas it is in reality theoretical. He speaks of it as Maraldi’s more precise measurement, and this error has been repeated in spite of its absurdity to the present day; nobody
+
+----
+
+.. [#fn368] **[Note 368]** Observations sur les Abeilles, *Mém. Acad. Sc. Paris*, 1712, p. 299.
+
+.. [#fn369] **[Note 369]** As explained by Leslie Ellis, in his essay “On the Form of Bees’ Cells,” in *Mathematical and other Writings*, 1853, p. 353; cf. O. Terquem, *Nouv. Ann. Math.* 1856, p. 178.

@@ -1,0 +1,132 @@
+:folio: 0803
+:page: 782
+:language: en
+:book: On Growth and Form (1917)
+:unit: index
+:section: Index
+:kind: backmatter
+:status: transcribed
+
+.. rubric:: Index (p. 782)
+
+| Cactus, sphaerocrystals, in 434
+| Cadets, growth of German, 119
+| Calandrini, G. L., 636
+| Calcospherites, 421, 434
+| Callimitra, 472
+| Callithamnion, spore of, 396
+| Calman, T. W., 149
+| Calyptraea, 556
+| Camel, 703, 704
+| Campanularia, 237, 262, 747
+| Campbell, D. H., 302, 397, 402
+| Camper, P., 742
+| Camptosaurus, 754
+| Cannon bone, 730
+| Cantilever, 678, 694
+| Cantor, Moritz, 503
+| Caprella, 743
+| Caprinella, 567, 577
+| Carapace of crabs, 744
+| Cardium, 561
+| Cariacus, 629
+| Carlier, E. W., 211
+| Carnoy, J. B., 468
+| Carpenter, W. B., 45, 422, 465
+| Caryokinesis, 14, 157, etc.
+| Cassini, D., 329
+| Cassis, 559
+| Catabolic products, 435
+| Catalytic action, 130
+| Catenoid, 218, 223, 227, 252
+| Causation, 6
+| Cavolinia, 573
+| Cayley, A., 385
+| Celestite, 459
+| Cell-theory, 197, 199
+| Cells, forms of, 201;
+| sizes of, 35
+| Cellular pathology, 200;
+| tissue, artificial, 320
+| Cenosphaera, 470
+| Centres of force, 156, 196
+| Centrosome, 167, 168, 173
+| Cephalopods, 548, etc.;
+| eggs of, 378
+| Ceratophyllum, growth of, 97
+| Ceratorhinus, 612
+| Cerebratulus, egg of, 189
+| Cerianthus, 125
+| Cerithium, 530, 557, 559
+| Chabrier, J., 25
+| Chabry, L., 30, 306, 415
+| Chaetodont fishes, 671, 749
+| Chaetopterus, egg of, 195
+| Chamois, horns of, 615
+| Chapman, Abel, 672
+| Chara, 303
+| Characters, biological, 196, 727
+| Chevron bones, 709
+| Chick, hatching of, 108
+| Chilomonas, 114
+| Chladni figures, 386, 475
+| Chlorophyll, 291
+| Choanoflagellates, 253
+| Chodat, R., 78, 132
+| Cholesterin, 272
+| Chondriosomes, 285
+| Chorinus, 744
+| Chree, C., 19
+| Chromatin, 153
+| Chromidia, 286
+| Chromosomes, 157, 173, 179, 181, 190, 195
+| Church, A. H., 639
+| Cicero, 62
+| Cicinnus, 502
+| Cidaris, 664
+| Circogonia, 479
+| Cladocarpus, 748
+| Claparède, E. R, 423
+| Clathrulina, 470
+| Clausilia, 520, 549
+| Claws, 149, 632
+| Cleland, John, 4
+| Cleodora, 570–575
+| Climate and growth, 121
+| Clio, 570
+| Close packing, 453
+| Clytia, 747
+| Coan, C. A., 514
+| Coassus, 629
+| Cod, otoliths of, 432;
+| skeleton of, 710
+| Codonella, 248
+| Codosiga, 253
+| Coe, W. R., 189
+| Coefficient of growth, 153;
+| of temperature, 109
+| Coelopleurus, 664
+| Cogan, Dr T., 742
+| Cohen, A., 110
+| Cohesion figures, 259
+| Collar-cells, 253
+| Colloids, 162, 178, 201, 279, 412, 421, etc.
+| Collosclerophora, 436
+| Collosphaera, 459
+| Colman, S., 514
+| Comoseris, 327
+| Compensation, law of, 714, 776
+| Conchospiral, 531, 539, 594
+| Conchyliometer, 529
+| Concretions, 410, etc.
+| Conjugate curves, 561, 613
+| Conklin, E. G., 36, 191, 310, 340, 377
+| Conostats, 427
+| Continuous girder, 700
+| Contractile vacuole, 165, 264
+| Conus, 557, 559, 560
+| Cook, Sir T. A., 493, 635, 639, 650
+| Co-ordinates, 723
+| Corals, 325, 388, 423
+| Cornevin, Ch., 102
+| Cornuspira, 594

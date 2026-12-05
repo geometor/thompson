@@ -1,0 +1,6 @@
+:folio: 0622
+:page: 601
+:kind: body
+:unit: ch_12
+
+Archival scan ``0622.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n621``, printed p. 601) — *Chapter XII: The Spiral Shells of the Foraminifera*.

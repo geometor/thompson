@@ -1,0 +1,19 @@
+:folio: 0646
+:page: 625
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_13
+:section: Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+ascribed, such as contact (thigmotaxis), exposure to light (heliotropism), and so forth, need not be discussed here [#fn568]_.
+
+A simple stem growing upright in the dark, or in uniformly diffused light, would be in a position of equilibrium to a field of force radially symmetrical about its vertical axis. But this complete radial symmetry will not often occur; and the radial anomalies may be such as arise intrinsically from structural peculiarities in the stem itself, or externally to it by reason of unequal illumination or through various other localised forces. The essential fact, so far as we are concerned, is that in twining plants we have a very marked tendency to inequalities in longitudinal growth on different aspects of the stem—a tendency which is but an exaggerated manifestation of one which is more or less present, under certain conditions, in all plants whatsoever. Just as in the case of the ruminants’ horns so we find here, that this inequality may be, so to speak, positive or negative, the maximum lying to the one side or the other of the twining stem; and so it comes to pass that some climbers twine to the one side and some to the other: the hop and the honeysuckle following the sun, and the field-convolvulus twining in the reverse direction; there are also some, like the woody nightshade (\ *Solanum Dulcamara*) which twine indifferently either way.
+
+Together with this circumnutatory movement, there is very generally to be seen an actual *torsion* of the twining stem—a twist, that is to say, about its own axis; and Mohl made the curious observation, confirmed by Darwin, that when a stem twines around a smooth cylindrical stick the torsion does not take place, save “only in that degree which follows as a mechanical necessity from the spiral winding”: but that stems which had climbed around a rough stick were all more or less, and generally much, twisted. Here Darwin did not refrain from introducing that teleological argument which pervades his whole train of reasoning: “The stem,” he says, “probably gains rigidity by being twisted (on the same principle that a much twisted rope
+
+----
+
+.. [#fn568] **[Note 568]** Cf. (e.g.) Lepeschkin, Zur Kenntnis des Mechanismus der Variationsbewegungen, *Ber. d. d. Bot. Gesellsch.* XXVI A, pp. 724–735, 1908; also A. Tröndle, Der Einfluss des Lichtes auf die Permeabilität des Plasmahaut, *Jahrb. wiss. Bot.* XLVIII, pp. 171–282, 1910.

@@ -1,0 +1,19 @@
+:folio: 0604
+:page: 583
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+mathematically) that the sinuous or saddle-shaped form of the “suture” (or line of attachment of the septum to the tube) is such as can be precisely accounted for in this manner. It is also easy to see that, when the section of the tube (or “generating curve”) is more complicated in form, when it is flattened, grooved, or otherwise ornamented, the curvature of the septum and the outline of its sutural attachment will become very complicated indeed [#fn536]_; but it will be comparatively simple in the case of the first few sutures of the young shell, laid down before any overlapping of whorls has taken place, and this comparative simplicity of the first-formed sutures is a marked feature among Ammonites [#fn537]_.
+
+We have other sources of complication, besides those which are at once introduced by the sectional form of the tube. For instance, the siphuncle, or little inner tube which perforates the septa, exercises a certain amount of tension, sometimes evidently considerable, upon the latter; so that we can no longer consider each septum as an isotropic surface, under uniform pressure; and there may be other structural modifications, or inequalities, in that portion of the animal’s body with which the septum is in contact, and by which it is conformed. It is hardly likely, for all these reasons, that we shall ever attain to a full and particular explanation of the septal surfaces and their sutural outlines throughout the whole range of Cephalopod shells; but in general terms, the problem is probably not beyond the reach of mathematical analysis. The problem might be approached experimentally, after the manner of Plateau’s experiments, by bending
+
+----
+
+.. [#fn536] **[Note 536]** The “lobes” and “saddles” which arise in this manner, and on whose arrangement the modern classification of the nautiloid and ammonitoid shells largely depends, were first recognised and named by Leopold von Buch, *Ann. Sci. Nat.* XXVII, XXVIII, 1829.
+
+.. [#fn537] **[Note 537]** Blake has remarked upon the fact (\ *op. cit.* p. 248) that in some Cyrtocerata we may have a curved shell in which the ornaments approximately run at a constant angular distance from the pole, while the septa approximate to a radial direction; and that “thus one law of growth is illustrated by the inside, and another by the outside.” In this there is nothing at which we need wonder. It is merely a case where the generating curve is set very obliquely to the axis of the shell; but where the septa, which have no necessary relation to the *mouth* of the shell, take their places, as usual, at a certain definite angle to the *walls* of the tube. This relation of the septa to the walls of the tube arises after the tube itself is fully formed, and the obliquity of growth of the open end of the tube has no relation to the matter.

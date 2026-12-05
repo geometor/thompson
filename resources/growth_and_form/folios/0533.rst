@@ -1,0 +1,20 @@
+:folio: 0533
+:page: 512
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 255.
+
+If we take any one of these figures, for instance the isosceles triangle which we have just described, and add to it (or subtract from it) in succession a series of gnomons, so converting it into larger and larger (or smaller and smaller) triangles all similar to the first, we find that the apices (or other corresponding points) of all these triangles have their *locus* upon a logarithmic spiral: a result which follows directly from that alternative definition of the logarithmic spiral which I have quoted from Whitworth (p. 507).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 256. Logarithmic spiral derived from corresponding points in a system of squares.
+
+Again, we may build up a series of right-angled triangles, each of which is a gnomon to the preceding figure; and here again, a logarithmic spiral is the locus of corresponding points in these successive triangles. And lastly, whensoever we fill up space with a

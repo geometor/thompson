@@ -1,0 +1,18 @@
+{
+  "folio": "0769",
+  "page": "748",
+  "leaf": 768,
+  "kind": "body",
+  "unit": "ch_17",
+  "source": "Internet Archive: ongrowthform1917thom",
+  "url": "https://archive.org/details/ongrowthform1917thom/page/n768/mode/1up",
+  "figures": [
+    372,
+    373,
+    374
+  ],
+  "static_svgs": [
+    "fig_transform_affine_shear.svg"
+  ],
+  "graphics": []
+}

@@ -1,0 +1,17 @@
+:folio: 0728
+:page: 707
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+though comparatively small, are obviously fashioned for support, but the weight which they have to carry is far less than that which the hind-limbs bear. The head is small and the neck short, while on the other hand the hind-quarters and the tail are big and massive. The backbone bends into a great, double-armed cantilever, culminating over the pelvis and the hind-limbs, and here furnished with its highest and strongest spines to separate the tension-member from the compression-member of the girder. The fore-legs form a secondary supporting pier to this great cantilever, the greater part of whose weight is poised upon the hind-limbs alone.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 350. Diagram of Stegosaurus.
+
+\(6) In a bird, such as an ostrich or a common fowl, the bipedal habit necessitates the balancing of the load upon a single double-armed cantilever-girder, just as in the Iguanodon and the kangaroo, but the construction is effected in a somewhat different way. The great heavy tail has entirely disappeared; but, though from the skeleton alone it would seem that nearly all the bulk of the animal lay in front of the hind-limbs, yet in the living bird we can easily perceive that the great weight of the abdominal organs lies suspended *behind* the socket for the thigh-bone, and so hangs from the posterior lever-arm of the cantilever, balancing the head and neck and thorax whose combined weight hangs from

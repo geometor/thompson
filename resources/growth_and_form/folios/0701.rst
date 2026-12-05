@@ -1,0 +1,25 @@
+:folio: 0701
+:page: 680
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+stronger bundles; sometimes with these bundles further strengthened by radial balks or ridges; sometimes with all the fibres set
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 333.
+
+close together in a continuous hollow cylinder. In the case figured in Fig. 333 Schwendener calculated that the resistance to bending was at least twenty-five times as great as it would have been had the six main bundles been brought close together in a solid core. In many cases the centre of the stem is altogether empty; in all other cases it is filled with soft tissue, suitable for the ascent of sap or other functions, but never such as to confer mechanical rigidity. In a tall conical stem, such as that of a palm-tree, we can see not only these principles in the construction of the cylindrical trunk, but we can observe, towards the apex, the bundles of fibre curving over and intercrossing orthogonally with one another, exactly after the fashion of our stress-lines in Fig. 332; but of course, in this case, we are still dealing with tensile members, the opposite bundles taking on in turn, as the tree sways, the alternate function of resisting tensile strain [#fn621]_.
+
+.. rubric:: * * *
+
+Let us now come, at last, to the mechanical structure of bone, of which we find a well-known and classical illustration in the various bones of the human leg. In the case of the tibia, the bone is somewhat widened out above, and its hollow shaft is capped by an almost flattened roof, on which the weight of the body directly rest. It is obvious that, under these circumstances, the engineer would find it necessary to devise means for supporting this flat roof, and for distributing the vertical pressures which impinge upon it to the cylindrical walls of the shaft.
+
+----
+
+.. [#fn621] **[Note 621]** For further botanical illustrations, see (\ *int. al.*) Hegler, Einfluss der Zugkraften auf die Festigkeit und die Ausbildung mechanischer Gewebe in Pflanzen, *SB. sächs. Ges. d. Wiss.* p. 638, 1891; Kny, L., Einfluss von Zug und Druck auf die Richtung der Scheidewande in sich teilenden Pflanzenzellen, *Ber. d. bot. Gesellsch.* XIV, 1896; Sachs, Mechanomorphose und Phylogenie, *Flora*, LXXVIII, 1894; cf. also Pflüger, Einwirkung der Schwerkraft, etc., über die Richtung der Zelltheilung, *Archiv*, XXXIV, 1884.

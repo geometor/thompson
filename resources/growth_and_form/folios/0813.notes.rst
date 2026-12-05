@@ -1,0 +1,6 @@
+:folio: 0813
+:page: 792
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0813.png`` (leaf ``n812``, printed p. 792): Index page starting at ``Teredo,``.

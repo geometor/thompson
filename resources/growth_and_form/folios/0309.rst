@@ -1,0 +1,17 @@
+:folio: 0309
+:page: 288
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_06
+:section: Chapter VI: A Note on Adsorption
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+reconsider it, and be prepared to deal with important localised variations in the surface tension of the cell. For, as a matter of fact, the simple case of a perfectly symmetrical drop, with uniform surface, at which adsorption takes place with similar uniformity, is probably rare in physics, and rarer still (if it exist at all) in the fluid or fluid-containing system which we call in biology a cell. We have mostly to do with cells whose general heterogeneity of substance leads to qualitative differences of surface, and hence to varying distributions of surface tension. We must accordingly investigate the case of a cell which displays some definite and regular heterogeneity of its liquid surface, just as Amoeba displays a heterogeneity which is complex, irregular and continually fluctuating in amount and distribution. Such heterogeneity as we are speaking of must be essentially chemical, and the preliminary problem is to devise methods of “microchemical” analysis, which shall reveal *localised* accumulations of particular substances within the narrow limits of a cell, in the hope that, their normal effect on surface tension being ascertained, we may then correlate with their presence and distribution the actual indications of varying surface tension which the form or movement of the cell displays. In theory the method is all that we could wish, but in practice we must be content with a very limited application of it; for the substances which may have such action as we are looking for, and which are also actual or possible constituents of the cell, are very numerous, while the means are very seldom at hand to demonstrate their precise distribution and localisation. But in one or two cases we have such means, and the most notable is in connection with the element potassium. As Professor Macallum has shewn, this element can be revealed, in very minute quantities, by means of a certain salt, a nitrite of cobalt and sodium [#fn337]_. This salt penetrates readily into the tissues and into the interior of the cell; it combines with potassium to form a sparingly soluble nitrite of cobalt, sodium and potassium; and this, on subsequent treatment with ammonium sulphide, is converted into a characteristic black precipitate of cobaltic sulphide [#fn338]_.
+
+----
+
+.. [#fn337] **[Note 337]** On the Distribution of Potassium in animal and vegetable Cells; *Journ. of Physiol.* XXXII, p. 95, 1905.
+
+.. [#fn338] **[Note 338]** The reader will recognise that there is a fundamental difference, and contrast, between such experiments as these of Professor Macallum’s and the ordinary staining processes of the histologist. The latter are (as a general rule) purely empirical, while the former endeavour to reveal the true microchemistry of the cell. “On peut dire que la microchimie n’est encore qu’à la période d’essai, et que l’avenir de l’histologie et spécialement de la cytologie est tout entier dans la microchimie” (Prenant, A., Méthodes et résultats de la Microchimie, *Journ. de l’Anat. et de la Physiol.* XLVI, pp. 343–404, 1910).

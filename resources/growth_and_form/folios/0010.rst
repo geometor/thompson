@@ -1,0 +1,20 @@
+:folio: 0010
+:page: iii
+:language: en
+:book: On Growth and Form (1917)
+:unit: frontmatter
+:section: Title Page
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: Title Page (p. [iii])
+
+| ON
+| GROWTH AND FORM
+|
+| BY
+| D’ARCY WENTWORTH THOMPSON
+|
+| Cambridge:
+| at the University Press
+| 1917

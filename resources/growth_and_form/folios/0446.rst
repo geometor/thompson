@@ -1,0 +1,31 @@
+:folio: 0446
+:page: 425
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+is in great part a physical phenomenon; the actual deposit in both tissues occurs in the form of calcospherites, and the process in mammalian tissue is identical in every point with the same process occurring in lower organisms [#fn429]_.” The ossification of bone, we may be sure, is in the same sense and to the same extent a physical phenomenon.
+
+The typical structure of a calcospherite is no other than that of a pearl, nor does it differ essentially from that of the otolith of a mollusc or of a bony fish. (The otoliths, by the way, of the elasmobranch fishes, like those of reptiles and birds, are not developed after this fashion, but are true crystals of calc-spar.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 201. A “crust” of close-packed calcareous concretions, precipitated at the surface of an albuminous solution. (After Harting.)
+
+Throughout these phenomena, the effect of surface-tension is manifest. It is by surface-tension that ultra-microscopic particles are brought together in the first floccular precipitate or coagulum; by the same agency, the coarser particles are in turn agglutinated into visible lumps; and the form of the calcospherites, whether it be that of the solitary spheres or that assumed in various stages of aggregation (e.g. Fig. 202) [#fn430]_, is likewise due to the same agency.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 202. Aggregated calcospherites. (After Harting.)
+
+From the point of view of colloid chemistry the whole phenomenon is very important and significant; and not the least significant part is this tendency of the solidified deposits to assume the form of “spherulites,” and other rounded contours. In the phraseology of that science, we are dealing with a *two-phase* system, which finally consists of solid particles in suspension in a liquid (the former being styled the *disperse phase*, the latter the
+
+----
+
+.. [#fn429] **[Note 429]** Mummery, J. H., On Calcification in Enamel and Dentine, *Phil. Trans.* CCV (B), pp. 95–111, 1914.
+
+.. [#fn430] **[Note 430]** The artificial concretion represented in Fig. 202 is identical in appearance with the concretions found in the kidney of Nautilus, as figured by Willey (\ *Zoological Results*, p. lxxvi, Fig. 2, 1902).

@@ -1,0 +1,17 @@
+:folio: 0268
+:page: 247
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_05
+:section: Chapter V: The Forms of Cells
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+usually see signs of an unequal tension of the membrane in the neighbourhood of the base of the flagellum. Here the tension is usually less than elsewhere, and the radius of curvature is accordingly less: in other words that end of the cell is drawn out to a tapering point (Fig. 73). But sometimes it is the other way, as in Noctiluca, where the large flagellum springs from a depression in the otherwise uniformly rounded cell. In this case the explanation seems to lie in the many strands of radiating protoplasm which converge upon this point, and may be supposed to keep it relatively fixed by their viscosity, while the rest of the cell-surface is free to expand (Fig. 74).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 75. Various species of Vorticella. (Mostly after Saville Kent.)
+
+A very large number of Infusoria represent unduloids, or portions of unduloids, and this type of surface appears and reappears in a great variety of forms. The cups of the various species of Vorticella (Fig. 75) are nothing in the world but a beautiful series of unduloids, or partial unduloids, in every gradation from a form that is all but cylindrical to one that is all but a perfect sphere. These unduloids are not completely symmetrical, but they are such unduloids as develop themselves when we suspend an oil-globule between two unequal rings, or blow a soap-bubble between two unequal pipes; for, just as in these cases, the surface of our Vorticella bell finds its terminal supports, on the one hand in its attachment to its narrow stalk, and on the other in the thickened ring from which spring its circumoral cilia. And here let me say, that a point or zone from which cilia arise would seem always to have a peculiar relation to the surrounding tensions. It usually forms a sharp salient, a prominent point or ridge, as in our little monads of Fig. 73; shewing that, in its formation, the surface tension had here locally diminished. But if such a ridge or fillet consolidate in the least degree, it becomes a source of strength, and a *point d’appui* for the adjacent film. We shall deal with this point again in the next chapter.

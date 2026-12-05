@@ -1,0 +1,5 @@
+:folio: 0823
+:page: target_1
+:kind: archive_boilerplate
+
+Visually inspected scan ``0823.png`` (leaf ``n822``): Internet Archive digitization calibration target on front cover.

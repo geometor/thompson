@@ -1,0 +1,25 @@
+:folio: 0368
+:page: 347
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+for the area of this new partition is *a* × *a*\ /2. And again, for a third bisection, our next partition must be perpendicular to the other two, and it is obviously a little square, with an area of (½\ *a*)\ :sup:`2` = ¼(\ *a*\ :sup:`2`).
+
+From this we may draw the simple rule that, for a rectangular body or parallelopiped to be divided equally by means of a partition of minimal area, (1) the partition must cut across the longest axis of the figure; and (2) in the event of successive bisections, each partition must run at right angles to its immediate predecessor.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 136. (After Berthold.)
+
+We have already spoken of “Sachs’s Rules,” which are an empirical statement of the method of cell-division in plant-tissues; and we may now set them forth in full.
+
+\(1) The cell typically tends to divide into two co-equal parts.
+
+\(2) Each new plane of division tends to intersect at right angles the preceding plane of division.
+
+The first of these rules is a statement of physiological fact, not without its exceptions, but so generally true that it will justify us in limiting our enquiry, for the most part, to cases of equal subdivision. That it is by no means universally true for cells generally is shewn, for instance, by such well-known cases

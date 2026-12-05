@@ -1,0 +1,33 @@
+:folio: 0724
+:page: 703
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+constitutes a great portion of the posterior cantilever arm, or even its chief portion in cases where the size and weight of the tail are insignificant, as is the case in the majority of terrestrial mammals.
+
+We may also note here, that just as a bridge is often a “combined” or composite structure, exhibiting a combination of principles in its construction, so in the quadruped we have, as it were, another girder supported by the same piers to carry the viscera; and consisting of an inverted parabolic girder, whose compression-member is again constituted by the backbone, its tension-member by the line of the sternum and the abdominal muscles, while the ribs and intercostal muscles play the part of the web or filling.
+
+A very few instances must suffice to illustrate the chief variations in the load, and therefore in the bending-moment diagram, and therefore also in the plan of construction, of various quadrupeds. But let us begin by setting forth, in a few cases, the actual weights which are borne by the fore-limbs and the hind-limbs, in our quadrupedal bridge [#fn632]_.
+
+.. code-block:: text
+
+                                            On     On
+                                           Fore-  Hind-  % on   % on
+                            Gross weight.  feet   feet   Fore-  Hind-
+                             ton  cwts.    cwts.  cwts.  feet.  feet.
+    Camel (Bactrian)          —   14·25     9·25   4·5    67·3   32·7
+    Llama                     —    2·75     1·75    ·875  66·7   33·3
+    Elephant (Indian)         1   15·75    20·5   14·75   58·2   41·8
+    Horse                     —    8·25     4·75   3·5    57·6   42·4
+    Horse (large Clydesdale)  —   15·5      8·5    7·0    54·8   45·2
+
+It will be observed that in all these animals the load upon the fore-feet preponderates considerably over that upon the hind, the preponderance being rather greater in the elephant than in the horse, and markedly greater in the camel and the llama than in the other two. But while these weights are helpful and suggestive, it is obvious that they do not go nearly far enough to give us a full insight into the constructional diagram to which the animals are conformed. For such a purpose we should
+
+----
+
+.. [#fn632] **[Note 632]** I owe the first four of these determinations to the kindness of Dr Chalmers Mitchell, who had them made for me at the Zoological Society’s Gardens; while the great Clydesdale carthorse was weighed for me by a friend in Dundee.

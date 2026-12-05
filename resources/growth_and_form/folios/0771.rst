@@ -1,0 +1,45 @@
+:folio: 0771
+:page: 750
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+which we had inscribed *Polyprion*. The very curious fish *Antigonia capros*, an oceanic relative of our own “boar-fish,” conforms closely to the peculiar deformation represented in Fig. 380.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 377. *Polyprion.*
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 378. *Pseudopriacanthus altus.*
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 379. *Scorpaena* sp.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 380. *Antigonia capros.*
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 381. *Diodon.*
+
+.. picture:: /_static/figures/fig_transform_coaxial_mesh.svg
+   :alt: Orthogonal Cartesian grid inscribing Diodon transformed into a coaxial-hyperbolic curvilinear mesh yielding Orthagoriscus mola (Figs. 381-382).
+   :caption: **Coordinate Transformation II — Rectangular Grid to Coaxial-Hyperbolic Mesh (Ch. XVII, Figs. 381–382, p. 751).** Mapping vertical lines into nested coaxial circles and horizontals into hyperbolae transforms *Diodon* into *Orthagoriscus mola*.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 382. *Orthagoriscus.*
+
+Fig. 381 is a common, typical *Diodon* or porcupine-fish, and in Fig. 382 I have deformed its vertical co-ordinates into a system of concentric circles, and its horizontal co-ordinates into a system of curves which, approximately and provisionally, are made to resemble a system of hyperbolas [#fn657]_. The old outline, transferred
+
+----
+
+.. [#fn657] **[Note 657]** The co-ordinate system of Fig. 382 is somewhat different from that which I drew and published in my former paper. It is not unlikely that further investigation will further simplify the comparison, and shew it to involve a still more symmetrical system.

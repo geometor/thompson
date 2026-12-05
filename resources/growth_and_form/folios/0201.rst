@@ -1,0 +1,21 @@
+:folio: 0201
+:page: 180
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+in a peripheral equatorial circle (Figs. 48, 49). This is precisely what actually takes place. Moreover, before the breaking up of the nucleus, long before the chromatin material has broken up into separate chromosomes, and at the very time when it is being fashioned into a “spireme,” this body already lies in a polar field, and must already have a tendency to set itself in the equatorial plane thereof. But the long, continuous spireme thread is unable, so long as the nucleus retains its spherical boundary wall, to adjust itself in a simple equatorial annulus; in striving to do so, it must tend to coil and “kink” itself, and in so doing (if all this be so), it must tend to assume the characteristic convolutions of the “spireme.”
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 52. Chromosomes, undergoing splitting and separation. (After Hatschek and Flemming, diagrammatised.)
+
+After the spireme has broken up into separate chromosomes, these particles come into a position of temporary, and unstable, equilibrium near the periphery of the equatorial plane, and here they tend to place themselves in a symmetrical arrangement (Fig. 52). The particles are rounded, linear, sometimes annular, similar in form and size to one another; and lying as they do in a fluid, and subject to a symmetrical system of forces, it is not surprising that they arrange themselves in a symmetrical manner, the precise arrangement depending on the form of the particles themselves. This symmetry may perhaps be due, as has already been suggested, to induced electrical charges. In discussing Brauer’s observations on the splitting of the chromatic filament, and the symmetrical arrangement of the separate granules, in *Ascaris megalocephala*, Lillie [#fn235]_
+
+----
+
+.. [#fn235] **[Note 235]** Lillie, R. S., *Amer. J. of Physiol.* VIII, p. 282, 1903.

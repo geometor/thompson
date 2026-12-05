@@ -1,0 +1,45 @@
+:folio: 0389
+:page: 368
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+narrower margin of its quadrilateral portion; and these increments will be in proportion to the angles of arc, viz. 55° 22′ : 34° 38′, or as ·96 : ·60, i.e. as 8 : 5. And accordingly, if we may assume (and the assumption is a very plausible one), that, just as the quadrant itself divided into two halves after it got to a certain size, so each of its two halves will reach the same size before again dividing, it is obvious that the triangular portion will be doubled in size, and therefore ready to divide, a considerable time before the quadrilateral part. To work out the problem in detail would lead us into troublesome mathematics; but if we simply assume that the increments are proportional to the increasing radii of the circle, we have the following equations:―
+
+Let us call the triangular cell *T*, and the quadrilateral, *Q* (Fig. 151); let the radius, *OA*, of the original quadrantal cell = *a* = 1; and let the increment which is required to add on a portion equal to *T* (such as *PP′A′A*) be called *x*, and let that required, similarly, for the doubling of *Q* be called *x′*.
+
+Then we see that the area of the original quadrant
+
+| = *T* + *Q* = ¼π\ *a*\ :sup:`2` = ·7854\ *a*\ :sup:`2`,
+
+| while the area of *T* = *Q* = ·3927\ *a*\ :sup:`2`.
+
+The area of the enlarged sector, *p′OA′*,
+
+| = (\ *a* + *x*)\ :sup:`2` × (55° 22′) ÷ 2 = ·4831(\ *a* + *x*)\ :sup:`2`,
+
+| and the area *OPA*
+
+| = *a*\ :sup:`2` × (55° 22′) ÷ 2  = ·4831\ *a*\ :sup:`2`.
+
+| Therefore the area of the added portion, *T′*,
+
+| = ·4831 ((\ *a* + *x*)\ :sup:`2` − *a*\ :sup:`2`).
+
+| And this, by hypothesis,
+
+| = *T* = ·3927\ *a*\ :sup:`2`.
+
+We get, accordingly, since *a* = 1,
+
+| *x*\ :sup:`2` + 2\ *x* = ·3927/·4831 = ·810,
+
+| and, solving,
+
+| *x* + 1 = √1·81 = 1·345, or *x* = 0·345.
+
+Working out *x′* in the same way, we arrive at the approximate value, *x′* + 1 = 1·517.

@@ -1,0 +1,6 @@
+:folio: 0802
+:page: 781
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0802.png`` (leaf ``n801``, printed p. 781): Index page starting at ``Babak, E.``.

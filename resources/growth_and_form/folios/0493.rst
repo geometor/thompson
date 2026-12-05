@@ -1,0 +1,23 @@
+:folio: 0493
+:page: 472
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+which we have already described as occurring in certain sponge-spicules) to the three superficial furrows between the adjacent cells. This last is, as it were, an intermediate stage between the simple rods and the complete formation of another concentric sphere of latticed hexagons. Another possible case is when the large and uniform vesicles of the outer protoplasm are mixed with, or replaced by, much smaller vesicles, piled on one another in more or less concentric layers; in this case the radiating rods will no longer be straight, but will be bent into a zig-zag pattern, with angles in three vertical planes, corresponding to the successive contacts of the groups of cells around the axis (Fig. 226).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 226.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 227. A Nassellarian skeleton, *Callimitra carolotae*, Hkl.
+
+.. rubric:: * * *
+
+Among a certain group called the Nassellaria, we find geometrical forms of peculiar simplicity and beauty,—such for instance as that which I have represented in Fig. 227. It is obvious at a glance that this is such a skeleton as may have been formed

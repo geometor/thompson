@@ -1,0 +1,15 @@
+:folio: 0210
+:page: 189
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+associated with surface-tension changes, of which the first step is a minute puckering of the surface-skin, a sort of interdigitation with the surrounding medium. For instance, Schewiakoff has observed in *Euglypha* [#fn244]_ that, just before the break-up of the nucleus, a system of rays appears, concentred about it, but having nothing to do with the polar asters: and during the existence of this striation, the nucleus enlarges very considerably, evidently by imbibition of fluid from the surrounding protoplasm. In short, diffusion is at work, hand in hand with, and as it were in opposition to, the surface-tensions which define the nucleus. By diffusion, hand in hand with surface-tension, the alveoli of the nuclear meshwork are formed, enlarged, and finally ruptured: diffusion sets up the movements which give rise to the appearance of rays, or striae, around the nucleus: and through increasing diffusion, and weakening surface-tension, the rounded outline of the nucleus finally disappears.
+
+----
+
+.. [#fn244] **[Note 244]** Schewiakoff, Ueber die karyokinetische Kerntheilung der *Euglypha alveolata, Morph. Jahrb.* XIII, pp. 193–258, 1888 (see p. 216).

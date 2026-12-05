@@ -1,0 +1,21 @@
+:folio: 0329
+:page: 308
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+centres from the points of intersection of the circular arcs, will always enclose an angle of 60°. Again (Fig. 115), if we make the angle *c″uf* equal to 60°, and produce *uf* to meet *cc″* in *f*, *f* will be the centre of the circular arc which constitutes the partition *Ou*; and further, the three points *f*, *g*, *h*, successively determined in this
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 115.
+
+.. picture:: /_static/figures/fig_plateau_fermat_hex.svg
+   :alt: Steiner-Fermat 120-degree soap-film triple junction X(13) and hexagonal cellular partition with exact rational spread s = 3/4.
+   :caption: **Plateau's $120^\circ$ Soap-Film Equilibrium and Fermat–Torricelli Point `X(13)` (Ch. VII, Figs. 114–115).** Three liquid laminae meet at exact $120^\circ$ dihedral angles (rational spread $s = 3/4$), generating hexagonal cellular pavements.
+
+manner, will lie on one and the same straight line. In the case of coequal bubbles or cells (as in Fig. 114, B), it is obvious that the lines joining their centres form an equilateral triangle; and consequently, that the centre of each circle (or sphere) lies on the circumference of the other two; it is also obvious that *uf* is now

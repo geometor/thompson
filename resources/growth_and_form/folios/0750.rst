@@ -1,0 +1,11 @@
+:folio: 0750
+:page: 729
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+network in various ways, several of which are very simple indeed. Thus (1) we may alter the dimensions of our system, extending it along one or other axis, and so converting each little square into a corresponding and directly proportionate oblong (Fig. 353). It follows that any figure which we may have inscribed in the original net, and which we transfer to the new, will thereby be *deformed* in strict proportion to the deformation of the entire configuration, being still defined by corresponding points in the network and being throughout in conformity with the original figure. For instance, a circle inscribed in the original “Cartesian” net will now, after extension in the *y*-direction, be found elongated

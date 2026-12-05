@@ -1,0 +1,24 @@
+:folio: 0705
+:page: 684
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+
+*Mutatis mutandis*, the same phenomenon may be traced in any other bone which carries weight and is liable to flexure; and in the *os calcis* and the tibia, and more or less in all the bones of the lower limb, the arrangement is found to be very simple and clear.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 336. Diagram of stress-lines in the human foot. (From Sir D. MacAlister, after H. Meyer.)
+
+Thus, in the *os calcis*, the weight resting on the head of the bone has to be transmitted partly through the backward-projecting heel to the ground, and partly forwards through its articulation with the cuboid bone, to the arch of the foot. We thus have, very much as in a triangular roof-tree, two compression-members, sloping apart from one another; and these have to be bound together by a “tie” or tension-member, corresponding to the third, horizontal member of the truss.
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 337. Trabecular structure of the os calcis. (From MacAlister.)
+
+So far, dealing wholly with the stresses and strains due to tension and compression, we have altogether omitted to speak of a third very important factor in the engineer’s calculations, namely what is known as “shearing stress.” A shearing force is one which produces “angular distortion” in a figure, or (what comes to the same thing) which tends to cause its particles to

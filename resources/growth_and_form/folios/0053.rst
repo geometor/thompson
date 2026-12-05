@@ -1,0 +1,21 @@
+:folio: 0053
+:page: 32
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+to study, alike in swimming, in flight and in walking, the general result, attained under very different conditions and arrived at by very different modes of reasoning, is in every case that the velocity tends to vary as the square root of the linear dimensions of the organism.
+
+From all the foregoing discussion we learn that, as Crookes once upon a time remarked [#fn54]_, the form as well as the actions of our bodies are entirely conditioned (save for certain exceptions in the case of aquatic animals, nicely balanced with the density of the surrounding medium) by the strength of gravity upon this globe. Were the force of gravity to be doubled, our bipedal form would be a failure, and the majority of terrestrial animals would resemble short-legged saurians, or else serpents. Birds and insects would also suffer, though there would be some compensation for them in the increased density of the air. While on the other hand if gravity were halved, we should get a lighter, more graceful, more active type, requiring less energy and less heat, less heart, less lungs, less blood.
+
+Throughout the whole field of morphology we may find examples of a tendency (referable doubtless in each case to some definite physical cause) for surface to keep pace with volume, through some alteration of its form. The development of “villi” on the inner surface of the stomach and intestine (which enlarge its surface much as we enlarge the effective surface of a bath-towel), the various valvular folds of the intestinal lining, including the remarkable “spiral fold” of the shark’s gut, the convolutions of the brain, whose complexity is evidently correlated (in part at least) with the magnitude of the animal,—all these and many more are cases in which a more or less constant ratio tends to be maintained between mass and surface, which ratio would have been more and more departed from had it not been for the alterations of surface-form [#fn55]_.
+
+----
+
+.. [#fn54] **[Note 54]** *Proc. Psychical Soc.* XII, pp. 338–355, 1897.
+
+.. [#fn55] **[Note 55]** For various calculations of the increase of surface due to histological and anatomical subdivision, see E. Babak, Ueber die Oberflächenentwickelung bei Organismen, *Biol. Centralbl.* XXX, pp. 225–239, 257–267, 1910. In connection with the physical theory of surface-energy, Wolfgang Ostwald has introduced the conception of *specific surface*, that is to say the ratio of surface to volume, or *S*\ /\ *V*. In a cube, *V* = *l*\ :sup:`3`, and *S* = 6\ *l*\ :sup:`2`; therefore *S*\ /\ *V* = 6/\ *l*. Therefore if the side *l* measure 6 cm., the ratio *S*\ /\ *V* = 1, and such a cube may be taken as our standard, or unit of specific surface. A human blood-corpuscle has, accordingly, a specific surface of somewhere about 14,000 or 15,000. It is found in physical chemistry that surface energy becomes an important factor when the specific surface reaches a value of 10,000 or thereby.

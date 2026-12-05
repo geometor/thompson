@@ -3,6 +3,8 @@
 :breadcrumb_title: Summary
 :order: 1
 :tracks: English: index | Summary: summary | Notes: notes
+:folio: 0011
+:folios: 0011, 0012, 0013, 0009, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036
 
 .. _growth-and-form-ch_01-summary:
 .. _growth-and-form-unit-1-magnitude-summary:

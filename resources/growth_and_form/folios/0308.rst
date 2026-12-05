@@ -1,0 +1,19 @@
+:folio: 0308
+:page: 287
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_06
+:section: Chapter VI: A Note on Adsorption
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+to the phenomena of surface energy and of adsorption [#fn336]_. And all this implies that the study of these minute structures, if it teach us nothing else, at least surely and certainly reveals to us the presence of a definite “field of force,” and a dynamical polarity within the cell.
+
+.. rubric:: * * *
+
+Our next and last illustration of the effects of adsorption, which we owe to the investigations of Professor Macallum, is of great importance; for it introduces us to a series of phenomena in regard to which we seem now to stand on firmer ground than in some of the foregoing cases, though we cannot yet consider that the whole story has been told. In our last chapter we were restricted mainly, though not entirely, to a consideration of figures of equilibrium, such as the sphere, the cylinder or the unduloid; and we began at once to find ourselves in difficulties when we were confronted by departures from symmetry, as for instance in the simple case of the ellipsoidal yeast-cell and the production of its bud. We found the cylindrical cell of Spirogyra, with its plane or spherical ends, a comparatively simple matter to understand; but when this uniform cylinder puts out a lateral outgrowth, in the act of conjugation, we have a new and very different system of forces to explain. The analogy of the soap-bubble, or of the simple liquid drop, was apt to lead us to suppose that the surface tension was, on the whole, uniform over the surface of our cell; and that its departures from symmetry of form were therefore likely to be due to variations in external resistance. But if we have been inclined to make such an assumption we must now
+
+----
+
+.. [#fn336] **[Note 336]** Traube in particular has maintained that in differences of surface-tension we have the origin of the active force productive of osmotic currents, and that herein we find an explanation, or an approach to an explanation, of many phenomena which were formerly deemed peculiarly “vital” in their character. “Die Differenz der Oberflächenspannungen oder der Oberflächendruck eine Kraft darstellt, welche als treibende Kraft der Osmose, an die Stelle des nicht mit dem Oberflächendruck identischen osmotischen Druckes, zu setzen ist, etc.” (Oberflächendruck und seine Bedeutung im Organismus, *Pflüger’s Archiv*, CV, p. 559, 1904.) Cf. also Hardy (\ *Pr. Phys. Soc.* XXVIII, p. 116, 1916), “If the surface film of a colloid membrane separating two masses of fluid were to change in such a way as to lower the potential of the water in it, water would enter the region from both sides at once. But if the change of state were to be propagated as a wave of change, starting at one face and dying out at the other face, water would be carried along from one side of the membrane to the other. A succession of such waves would maintain a flow of fluid.”

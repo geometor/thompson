@@ -1,0 +1,23 @@
+:folio: 0295
+:page: 274
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_05
+:section: Chapter V: The Forms of Cells
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+permitting the passage of certain dissolved substances (or their “ions”) and including or excluding others; and thus rendering manifest and measurable the existence of a definite “osmotic pressure.” In the case of the sperm-cells of Inachus, certain quantitative experiments have been performed [#fn321]_. The sperm-cell exhibits its characteristic conformation while lying in the serous fluid of the animal’s body, in ordinary sea-water, or in a 5 per cent. solution of potassium nitrate; these three fluids being all “isotonic” with one another. As we alter the concentration of potassium nitrate, the cell assumes certain definite forms corresponding to definite concentrations of the salt; and, as a further and final proof that the phenomenon is entirely physical, it is found that other salts produce an identical effect when their concentration is proportionate to their molecular weight, and whatever identical effect is produced by various salts in their respective concentrations, a similarly identical effect is produced when these concentrations are doubled or otherwise proportionately changed [#fn322]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 95. Sperm-cells of *Inachus*, as they appear in saline solutions of varying density. (After Koltzoff.)
+
+Thus the following table shews the percentage concentrations of certain salts necessary to bring the cell into the forms *a* and *c* of Fig. 95; in each case the quantities are proportional to the molecular weights, and in each case twice the quantity is necessary to produce the effect of Fig. 95\ *c* compared with that which gives rise to the all but spherical form of Fig. 95\ *a*.
+
+----
+
+.. [#fn321] **[Note 321]** Koltzoff, N. K., Studien über die Gestalt der Zelle, *Arch. f. mikrosk. Anat.* LXVII, pp. 364–571, 1905; *Biol. Centralbl.* XXIII, pp. 680–696, 1903, XXVI, pp. 854–863, 1906; *Arch. f. Zellforschung*, II, pp. 1–65, 1908, VII, pp. 344–423, 1911; *Anat. Anzeiger*, XLI, pp. 183–206, 1912.
+
+.. [#fn322] **[Note 322]** Cf. *supra*, p. 129.

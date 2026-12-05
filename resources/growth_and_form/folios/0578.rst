@@ -1,0 +1,74 @@
+:folio: 0578
+:page: 557
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+*Ratio of breadth of consecutive whorls.*
+
+| Pointed Turbinates
+
+.. code-block:: text
+
+     Telescopium fuscum            1·14
+     Acus subulatus                1·16
+    *Turritella terebellata        1·18
+    *Turritella imbricata          1·20
+     Cerithium palustre            1·22
+     Turritella duplicata          1·23
+     Melanopsis terebralis         1·23
+     Cerithium nodulosum           1·24
+    *Turritella carinata           1·25
+     Acus crenulatus               1·25
+     Terebra maculata (Fig. 285)   1·25
+    *Cerithium lignitarum          1·26
+     Acus dimidiatus               1·28
+     Cerithium sulcatum            1·32
+     Fusus longissimus             1·34
+    *Pleurotomaria conoidea        1·34
+     Trochus niloticus (Fig. 286)  1·41
+     Mitra episcopalis             1·43
+     Fusus antiquus                1·50
+     Scalaria pretiosa             1·56
+     Fusus colosseus               1·71
+     Phasianella bulloides         1·80
+     Helicostyla polychroa         2·00
+
+| Obtuse Turbinates and Discoids
+
+.. code-block:: text
+
+     Conus virgo                   1·25
+     Conus litteratus              1·40
+     Conus betulina                1·43
+    *Helix nemoralis               1·50
+    *Solarium perspectivum         1·50
+     Solarium trochleare           1·62
+     Solarium magnificum           1·75
+    *Natica aperta                 2·00
+     Euomphalus pentangulatus      2·00
+     Planorbis corneas             2·00
+     Solaropsis pellis-serpentis   2·00
+     Dolium zonatum                2·10
+    *Natica glaucina               3·00
+     Nautilus pompilius            3·00
+     Haliotis excavatus            4·20
+     Haliotis parvus               6·00
+     Delphinula atrata             6·00
+     Haliotis rugoso-plicata       9·30
+     Haliotis viridis             10·00
+
+| Those marked \* from Naumann; the rest from Macalister [#fn526]_.
+
+In the case of turbinate shells, we require to take into account the angle θ, in order to determine the spiral angle α from the ratio of the breadths of consecutive whorls; for the short table given on p. 534 is only applicable to discoid shells, in which the angle θ is an angle of 90°. Our formula, as mentioned on p. 518 now becomes
+
+| *R* = ε\ :sup:`2π sin θ cot α`.
+
+For this formula I have worked out the following table.
+
+----
+
+.. [#fn526] **[Note 526]** Macalister, Alex., Observations on the Mode of Growth of Discoid and Turbinated Shells, *P. R. S.* XVIII, pp. 529–532, 1870.

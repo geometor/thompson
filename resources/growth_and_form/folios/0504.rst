@@ -1,0 +1,16 @@
+:folio: 0504
+:page: 483
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 233. *Phatnaspis cristata*, Hkl.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 234. The same, diagrammatic.

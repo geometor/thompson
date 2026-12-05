@@ -1,0 +1,15 @@
+:folio: 0535
+:page: 514
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+mathematical accident, to the nature or mode of development of the actual structure [#fn504]_.
+
+----
+
+.. [#fn504] **[Note 504]** For many beautiful geometrical constructions based on the molluscan shell, see Colman, S. and Coan, C. A., *Nature’s Harmonic Unity* (ch. ix, Conchology), New York, 1912.

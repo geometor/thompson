@@ -1,0 +1,5 @@
+:folio: 0818
+:page: flyleaf_back_r
+:kind: blank
+
+Visually inspected scan ``0818.png`` (leaf ``n817``): blank rear flyleaf recto.

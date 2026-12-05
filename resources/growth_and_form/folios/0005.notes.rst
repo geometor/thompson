@@ -1,0 +1,5 @@
+:folio: 0005
+:page: flyleaf_front_v
+:kind: blank
+
+Visually inspected scan ``0005.png`` (leaf ``n4``): blank verso of front flyleaf.

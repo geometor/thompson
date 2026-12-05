@@ -1,0 +1,21 @@
+:folio: 0203
+:page: 182
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the chromosomes, which had at first been apparently repelled from the poles towards the equatorial plane, should then be split asunder, and should presently be attracted in opposite directions, some to one pole and some to the other. Remembering that it is not our purpose to *assert* that some one particular mode of action is at work, but merely to shew that there do exist physical forces, or distributions of force, which are capable of producing the required result, I give the following suggestive hypothesis, which I owe to my colleague Professor W. Peddie.
+
+As we have begun by supposing that the nuclear, or chromosomal matter differs in *permeability* from the medium, that is to say the cytoplasm, in which it lies, let us now make the further assumption that its permeability is variable, and depends upon the *strength of the field*.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 54.
+
+In Fig. 54, we have a field of force (representing our cell), consisting of a homogeneous medium, and including two opposite poles: lines of force are indicated by full lines, and *loci of constant magnitude of force* are shewn by dotted lines.
+
+Let us now consider a body whose permeability (µ) depends on the strength of the field *F*. At two field-strengths, such as *F*:sub:`a`, *F*:sub:`b`, let the permeability of the body be equal to that of the

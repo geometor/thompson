@@ -11,33 +11,39 @@ Scholarly Digital Scriptorium Book Codex for **D'Arcy Wentworth Thompson: *On Gr
    - **NEVER** quote or import prose, chapter numbers, or pagination from Thompson's 1942 Second Edition or Bonner's 1961 abridged edition.
 2. **Strict Content / Code Separation**:
    - Zero embedded `py_file` directives, `.. code-block:: python`, or `.. literalinclude::` inside `docsrc/growth_and_form/`.
-   - All 11 geometric diagrams are generated deterministically by `scripts/build_figures.py` as theme-adaptive `.euclid-graphic` SVGs in `docsrc/_static/figures/`.
-3. **3-Track Synchronized Book Codex (`:layout: book`)**:
-   - Every unit directory `docsrc/growth_and_form/<slug>/` compiles three synchronized tracks: `<slug>-en.rst`, `<slug>-summary.rst`, and `<slug>-notes.rst`, plus `concordance.rst`, `bibliography.rst`, `persons.rst`, and `glossary.rst` (26 `:layout: book` files total).
+   - All 10 calibrated `.euclid-graphic` SVG plates are generated deterministically by `scripts/build_figures.py` into `docsrc/_static/figures/` and wired directly at the folio layer (`resources/growth_and_form/folios/<NNNN>.rst`).
+3. **Folio-First 3-Track Synchronized Book Codex (`:layout: book`)**:
+   - Every archival scan under `resources/growth_and_form/folios/` (`0001`–`0824`, Internet Archive `ongrowthform1917thom`, Marine Biological Laboratory Library Woods Hole copy) carries `<NNNN>.png`, `<NNNN>.rst`, `<NNNN>.notes.rst`, and `<NNNN>.json` reviewable side-by-side in `publish folio`.
+   - `publish assemble` (`src/geometor/thompson/assemble.py`) deterministically compiles `docsrc/growth_and_form/` (`index.rst`, `summary.rst`, and all 17 chapters `ch_01/`–`ch_17/` across `index.rst`, `summary.rst`, and `notes.rst`) directly from `resources/growth_and_form/` with 4-digit footer-only `:folios:` badges, 663/663 authorial endnotes, and Archival Folio Provenance tables.
 
 ---
 
 ## 2. Key Modules & Layout
 
 - `resources/growth_and_form/`:
-  - `sources/`: Tracked UTF-8 primary sources (`gutenberg_55264_thompson_1917.txt`, `ia_diagonal1191unse_hambidge_1920.txt`, `ia_dynamicsymmetry00hamb_yale_1920.txt`).
-  - `sources_manifest.json`: SHA-256 digests, byte counts, and explicit 1917/1920 public-domain attestation.
+  - `folios/`: All 824 archival page scans (`0001.png`–`0824.png`) paired with `<NNNN>.rst`, `<NNNN>.notes.rst`, and `<NNNN>.json` (exact `folio = page + 21` bijection for pp. 1–793, with misbound preliminary leaf `xv`–`[xvi]` at `0008`–`0009`).
+  - `structure_map.json`, `folio_map.json`, `pdf_manifest.json`: 100%-classified 824-folio collation, declarative `collections` spec, and 17-chapter unit specifications.
+  - `summaries/`, `notes/`: Source-first analytical synopses and scholarly commentary tracks with Euclid InterSphinx links.
+  - `sources/`: Tracked UTF-8 primary source (`gutenberg_55264_thompson_1917.txt`) and `sources_manifest.json` (SHA-256 digest and explicit 1917 public-domain attestation).
   - `concordance.json`, `persons.json`, `citations.json`, `glossary.json`: Machine-queryable apparatus registries (mirrored to `resources/`).
 - `src/geometor/thompson/`:
+  - `assemble.py`: Canonical source-first Book Codex assembler (`assemble_edition`, `assemble_all`) discovered automatically by `publish assemble`.
   - `concordance.py`: `ThompsonApparatus`, `ConcordanceEntry`, `SisterRef`, `load_apparatus`, `verify_sources_manifest`.
-  - `parser_1917.py`: Deterministic 1917 Gutenberg-to-RST parser, folio milestone emitter, authorial endnote linker, and SVG plate injector.
-  - `units_data.py`: Declarative unit specifications, scan-verified 1919–1920 Hambidge lessons, and scholarly `-summary` / `-notes` tracks.
-  - `compile_codex.py`: Generates all 26 `:layout: book` RST files under `docsrc/growth_and_form/`.
+  - `parser_1917.py`: Deterministic 1917 Gutenberg-to-RST parser, authorial endnote parser, and SVG plate specifications.
+  - `units_data.py`: Declarative chapter specifications and metadata.
+  - `compile_codex.py`: Legacy codex compilation helpers.
   - `cli.py`: `geometor-thompson` CLI (`compile`, `verify`, `summary`, `concordance`).
-- `scripts/build_figures.py`: Generates 11 standalone `.euclid-graphic` SVGs into `docsrc/_static/figures/`.
-- `tests/test_thompson.py`: Comprehensive verification suite for SHA-256 sources, apparatus cross-references, SVG contract, and Book Codex structure.
+- `scripts/build_figures.py`: Generates standalone `.euclid-graphic` SVGs into `docsrc/_static/figures/`.
+- `tests/`: `test_thompson.py` (SHA-256 source, apparatus, SVG contract, role resolution) and `test_assemble.py` (824-folio audit, 663-footnote integrity, and cold-rebuild `tmp_path` byte-for-byte parity).
 
 ---
 
 ## 3. Sandbox Verification Commands
 
 ```bash
+publish assemble --repo /home/phi/PROJECTS/geometor/thompson --check --json
+publish audit-book --repo /home/phi/PROJECTS/geometor/thompson --strict --json
+publish folio-links --repo /home/phi/PROJECTS/geometor/thompson --json
 uv run --no-sync pytest
-ruff check src scripts tests
-publish build
+ruff check --no-cache src scripts tests
 ```

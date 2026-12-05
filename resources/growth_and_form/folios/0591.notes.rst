@@ -1,0 +1,6 @@
+:folio: 0591
+:page: 570
+:kind: body
+:unit: ch_11
+
+Archival scan ``0591.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n590``, printed p. 570) — *Chapter XI: The Logarithmic Spiral*. 1917 source illustrations on this folio: Fig. 295. Authorial footnote(s) transcribed on this folio: Note 529.

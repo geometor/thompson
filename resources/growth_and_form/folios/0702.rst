@@ -1,0 +1,14 @@
+:folio: 0702
+:page: 681
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 334. Head of the human femur in section. (After Schäfer, from a photo by Prof. A. Robinson.)
+
+In the case of the bird’s wing-bone, the hollow of the bone is practically empty, as we have already said, being filled only with air save for a thin layer of living tissue immediately within the cylinder of bone; but in our own bones, and all weight-carrying bones in general, the hollow space is filled with marrow, blood-vessels and other tissues; and among these living tissues lies a fine lattice-work of little interlaced “trabeculae” of bone, forming the so-called “cancellous tissue.” The older anatomists were content to describe this cancellous tissue as a sort of “spongy network,” or irregular honeycomb, until, some fifty years ago, a remarkable discovery was made regarding it. It was found by Hermann Meyer (and afterwards shewn in greater detail by Julius Wolff and others) that the trabeculae, as seen in a longitudinal section of a long bone, were arranged in a very definite and orderly way; in the femur, they spread in beautiful curving

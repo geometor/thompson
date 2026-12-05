@@ -1,0 +1,11 @@
+:folio: 0341
+:page: 320
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+and the several systems conflict with and repel one another, so that presently each little area becomes the seat of a double current system, from its centre outwards and back again; until at length the concentration of the field becomes equalised and the currents

@@ -1,0 +1,45 @@
+:folio: 0541
+:page: 520
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+measurements, Moseley proceeded to investigate the same shell, measuring not single whorls, but groups of whorls, taken several at a time: making use of the following property of a geometrical progression, that “if µ represent the ratio of the sum of every even number (\ *m*) of its terms to the sum of half that number of terms, then the common ratio (\ *r*) of the series is represented by the formula
+
+| *r* = (µ − 1)\ :sup:`2/m` .”
+
+Accordingly, Moseley made the following measurements, beginning from the second and third whorls respectively:
+
+| Width of
+| ────────────────────────
+| Six whorls  Three whorls  Ratio µ
+
+.. code-block:: text
+
+       5·37         2·03       2·645
+       4·55         1·72       2·645
+
+| Four whorls  Two whorls
+
+.. code-block:: text
+
+       4·15         1·74       2·385
+       3·52         1·47       2·394
+
+“By the ratios of the two first admeasurements, the formula gives
+
+| *r* = (1·645)\ :sup:`1/3` = 1·1804.
+
+By the mean of the ratios deduced from the second two admeasurements, it gives
+
+| *r* = (1·389)^½ = 1·1806.
+
+“It is scarcely possible to imagine a more accurate verification than is deduced from these larger admeasurements, and we may with safety annex to the species *Turbo duplicatus* the characteristic number 1·18.”
+
+By similar and equally concordant observations, Moseley found for *Turbo phasianus* the characteristic ratio, 1·75; and for *Buccinum subulatum* that of 1·13.
+
+From the table referring to *Turbo duplicatus*, on page 519, it is perhaps worth while to illustrate the logarithmic statement of the same facts: that is to say, the elementary corollary to the fact that the successive radii are in geometric progression, that their logarithms differ from one another by a constant amount.

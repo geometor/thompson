@@ -1,0 +1,23 @@
+:folio: 0099
+:page: 78
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the slow beginning, the rapid increase of velocity, the point of inflection, and the subsequent slow negative acceleration [#fn107]_.
+
+*Variability and Correlation of Growth.*
+
+The magnitudes and velocities which we are here dealing with are, of course, mean values derived from a certain number, sometimes a large number, of individual cases. But no statistical account of mean values is complete unless we also take account of the *amount of variability* among the individual cases from which the mean value is drawn. To do this throughout would lead us into detailed investigations which lie far beyond the scope of this elementary book; but we may very briefly illustrate the nature of the process, in connection with the phenomena of growth which we have just been studying.
+
+It was in connection with these phenomena, in the case of man, that Quetelet first conceived the statistical study of variation, on lines which were afterwards expounded and developed by Galton, and which have grown, in the hands of Karl Pearson and others, into the modern science of Biometrics.
+
+When Quetelet tells us, for instance, that the mean stature of the ten-year old boy is 1·273 metres, this implies, according to the law of error, or law of probabilities, that all the individual measurements of ten-year-old boys group themselves *in an orderly way*, that is to say according to a certain definite law, about this mean value of 1·273. When these individual measurements are grouped and plotted as a curve, so as to show the number of individual cases at each individual length, we obtain a characteristic curve of error or curve of frequency; and the “spread” of this curve is a measure of the amount of variability in this particular case. A certain mathematical measure of this “spread,” as described in works upon statistics, is called the Index of Variability, or Standard Deviation, and is usually denominated by the letter σ. It is practically equivalent to a determination of the point upon the frequency curve where it *changes its curvature* on either side of the mean, and where, from being concave towards the middle line, it spreads out to be convex thereto. When we divide this
+
+----
+
+.. [#fn107] **[Note 107]** Cf. Chodat, R., et Monnier, A., Sur la courbe de croissance des végétaux, *Bull. Herb. Boissier* (2), V, pp. 615, 616, 1905.

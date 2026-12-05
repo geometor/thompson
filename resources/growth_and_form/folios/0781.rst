@@ -1,0 +1,31 @@
+:folio: 0781
+:page: 760
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+Ungulates, the group which includes the rhinoceros, the tapir, and the horse.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 393. The pelves of *Archaeopteryx* and of *Apatornis*, with three transitional types interpolated between them.
+
+Let us begin by choosing as our type the skull of *Hyrachyus agrarius*, Cope, from the Middle Eocene of North America, as figured by Osborn in his Monograph of the Extinct Rhinoceroses [#fn659]_ (Fig. 394).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 394. Skull of *Hyrachyus agrarius*. (After Osborn.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 395. Skull of *Aceratherium tridactylum*. (After Osborn.)
+
+The many other forms of primitive rhinoceros described in the monograph differ from *Hyrachyus* in various details—in the characters of the teeth, sometimes in the number of the toes, and so forth; and they also differ very considerably in the general
+
+----
+
+.. [#fn659] **[Note 659]** *Mem. Amer. Mus. of Nat. Hist.* I, III, 1898.

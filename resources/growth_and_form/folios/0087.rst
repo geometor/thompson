@@ -1,0 +1,19 @@
+:folio: 0087
+:page: 66
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+but it is somewhat arrested for a while in childhood, from about five years old to eight. According to Quetelet’s data, there is another slight interruption in the falling rate between the ages of about fourteen and sixteen; but in place of this almost insignificant interruption, the English and other statistics indicate a sudden
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 4. Mean annual increments of stature (♂), Belgian and American.
+
+and very marked acceleration of growth beginning at about twelve years of age, and lasting for three or four years; when this period of acceleration is over, the rate begins to fall again, and does so with great rapidity. We do not know how far the absence of this striking feature in the Belgian curve is due to the imperfections of Quetelet’s data, or whether it is a real and significant feature in the small-statured race which he investigated.
+
+Even apart from these data of Quetelet’s (which seem to constitute an extreme case), it is evident that there are very

@@ -1,0 +1,13 @@
+:folio: 0788
+:page: 767
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: plate
+:status: transcribed
+:floating_plate: true
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 402 (Part II, p. 767 — Skulls \*E\*, \*D\*, \*C\*, \*B\*, \*A\*, \*P\*, \*Pa\*, \*M₁\*, and \*M\*). and to the same scale of magnitude; *B*–\ *G*, various artificial or imaginary types, reconstructed as intermediate stages between *A* and *H*; *M*, skull of *Mesohippus*, from the Oligocene, after Scott, for comparison with *C*; *P*, skull of *Protohippus*, from the Miocene, after Cope, for comparison with *E*; *Pp*, lower jaw of *Protohippus placidus* (after Matthew and Gidley), for comparison with *F*; *Mi*, *Miohippus* (after Osborn), *Pa*, *Parahippus* (after Peterson), shewing resemblance, but less perfect agreement, with *C* and *D*.

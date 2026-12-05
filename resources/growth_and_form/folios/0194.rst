@@ -1,0 +1,26 @@
+:folio: 0194
+:page: 173
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+
+The following is a brief epitome of the visible changes undergone by a typical cell, leading up to the act of segmentation, and constituting the phenomenon of mitosis or caryokinetic division. In the egg of a sea-urchin, we see with almost diagrammatic completeness what is set forth here [#fn231]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 44.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 45.
+
+\1. The chromatin, which to begin with was distributed in granules on the otherwise achromatic reticulum (Fig. 42), concentrates to form a skein or *spireme*, which may be a continuous thread from the first (Figs. 43, 44), or from the first segmented. In any case it divides transversely sooner or later into a number of *chromosomes* (Fig. 45), which as a rule have the shape of little rods, straight or curved, often bent into a V, but which may also be ovoid, or round, or even annular. Certain deeply staining masses, the nucleoli, which may be present in the resting nucleus, do not take part in the process of chromosome formation; they are either cast out of the nucleus and are dissolved in the cytoplasm, or fade away *in situ*.
+
+\2. Meanwhile, the deeply staining granule (here extra-nuclear), known as the *centrosome*, has divided in two. The two resulting granules travel to opposite poles of the nucleus, and
+
+----
+
+.. [#fn231] **[Note 231]** My description and diagrams (Figs 42–51) are based on those of Professor E. B. Wilson.

@@ -1,0 +1,23 @@
+:folio: 0060
+:page: 39
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the thinnest gold-leaf; and as small if not smaller still are a few bacteria and their spores. But here we have reached, or all but reached the utmost limits of ordinary microscopic vision; and there remain still smaller organisms, the so-called “filter-passers,” which the ultra-microscope reveals, but which are mainly brought within our ken only by the maladies, such as hydrophobia, foot-and-mouth disease, or the “mosaic” disease of the tobacco-plant, to which these invisible micro-organisms give rise [#fn65]_. Accordingly, since it is only by the diseases which they occasion that these tiny bodies are made known to us, we might be tempted to suppose that innumerable other invisible organisms, smaller and yet smaller, exist unseen and unrecognised by man.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 2. Relative magnitudes of: A, human blood-corpuscle (7·5 µ in diameter); B, *Bacillus anthracis* (4 – 15 µ × 1 µ); C, various Micrococci (diam. 0·5 – 1 µ, rarely 2 µ); D, *Micromonas progrediens*, Schröter (diam. 0·15 µ).
+
+To illustrate some of these small magnitudes I have adapted the preceding diagram from one given by Zsigmondy [#fn66]_. Upon the
+
+----
+
+.. [#fn65] **[Note 65]** Recent important researches suggest that such ultra-minute “filter-passers” are the true cause of certain acute maladies commonly ascribed to the presence of much larger organisms; cf. Hort, Lakin and Benians, The true infective Agent in Cerebrospinal Fever, etc., *J. Roy. Army Med. Corps*, Feb. 1910.
+
+.. [#fn66] **[Note 66]** *Zur Erkenntniss der Kolloide*, 1905, p. 122; where there will be found an interesting discussion of various molecular and other minute magnitudes.

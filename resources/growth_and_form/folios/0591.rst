@@ -1,0 +1,27 @@
+:folio: 0591
+:page: 570
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+to grow at all) will be constrained to do so in a discoid or nearly discoid fashion, and this is actually the case in such flattened forms as Koninckina or Thecidium.
+
+*The Shells of Pteropods.*
+
+While mathematically speaking we are entitled to look upon the bivalve shell of the Lamellibranch as consisting of two distinct elements, each comparable to the entire shell of the univalve, we have no biological grounds for such a statement; for the shell arises from a single embryonic origin, and afterwards becomes split into portions which constitute the two separate valves. We can perhaps throw some indirect light upon this phenomenon, and upon several other phenomena connected with shell-growth, by a consideration of the simple conical or tubular shells of the Pteropods. The shells of the latter are in few cases suitable for simple mathematical investigation, but nevertheless they are of very considerable interest in connection with our general problem.
+
+The morphology of the Pteropods is by no means well understood, and in speaking of them I will assume that there are still grounds for believing (in spite of Boas’ and Pelseneer’s arguments) that they are directly related to, or may at least be directly compared with, the Cephalopoda [#fn529]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 295. Pteropod shells: (1) *Cuvierina columnella*; (2) *Cleodora chierchiae*; (3) *C. pygmaea*. (After Boas.)
+
+The simplest shells among the Pteropods have the form of a tube, more or less cylindrical (Cuvierina), more often conical (Creseis, Clio); and this tubular shell (as we have already had occasion to remark, on p. 258), frequently tends, when it is very small and delicate, to assume the character of an unduloid. (In such a case it is more than likely that the tiny shell, or that portion of it which constitutes the unduloid, has not grown by successive
+
+----
+
+.. [#fn529] **[Note 529]** We need not assume a *close* relationship, nor indeed any more than such a one as permits us to compare the shell of a Nautilus with that of a Gastropod.

@@ -1,0 +1,40 @@
+:folio: 0614
+:page: 593
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+original study of nautilus (cf. p. 518). This has accordingly been done, by various writers: and in the first instance by Valerian von Möller, in an elaborate study of Fusulina—a palaeozoic genus whose little shells have built up vast tracts of carboniferous limestone over great part of European Russia [#fn545]_.
+
+In this genus a growing surface of protoplasm may be conceived as wrapping round and round a small initial chamber, in such a way as to produce a fusiform or ellipsoidal shell—a transverse section of which reveals the close-wound spiral coil. The following are examples of measurements of the successive whorls in a couple of species of this genus.
+
+.. code-block:: text
+
+         F. cylindrica, Fischer   F. Böcki, v. Möller
+                      Breadth (in millimetres).
+    Whorl   Observed   Calculated   Observed   Calculated
+       I      ·132         —          ·079         —
+      II      ·195       ·198         ·120       ·119
+     III      ·300       ·297         ·180       ·179
+      IV      ·449       ·445         ·264       ·267
+       V        —          —          ·396       ·401
+
+In both cases the successive whorls are very nearly in the ratio of 1 : 1·5; and on this ratio the calculated values are based.
+
+Here is another of von Möller’s series of measurements of *F. cylindrica*, the measurements being those of opposite whorls—that is to say of whorls 180° apart:
+
+.. code-block:: text
+
+    Breadth in mm.  ·096  ·117  ·144  ·176  ·216  ·264  ·323  ·395
+    Log. of mm.     ·982  ·068  ·158  ·246  ·334  ·422  ·509  ·597
+    Diff. of logs.    —   ·086  ·090  ·088  ·088  ·088  ·087  ·088
+
+The mean logarithmic difference is here ·088, = log 1·225; or the mean difference of alternate logs (corresponding to a vector angle of 2π, i.e. to consecutive measurements along the *same* radius) is ·176, = log 1·5, the same value as before. And this ratio of 1·5 between the breadths of successive whorls corresponds (as we see by our table on p. 534) to a constant angle of about
+
+----
+
+.. [#fn545] **[Note 545]** von Möller, V., Die spiral-gewundenen Foraminifera des russischen Kohlenkalks, *Mém. de l’Acad. Imp. Sci., St Pétersbourg* (7), XXV, 1878.

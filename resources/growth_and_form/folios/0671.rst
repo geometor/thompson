@@ -1,0 +1,19 @@
+:folio: 0671
+:page: 650
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_14
+:section: Chapter XIV: On Leaf-Arrangement, or Phyllotaxis
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+into the thrice-isosceles triangle of which we have spoken on p. 511; it is a number which becomes (by the addition of unity) its own reciprocal; its properties never end. To Kepler (as Naber tells us) it was a symbol of Creation, or Generation. Its recent application to biology and art-criticism by Sir Theodore Cook and others is not new. Naber’s book, already quoted, is full of it. Zeising, in 1854, found in it the key to all morphology, and the same writer, later on [#fn584]_, declared it to dominate both architecture and music. But indeed, to use Sir Thomas Browne’s words (though it was of another number that he spoke): “To enlarge this contemplation into all the mysteries and secrets accommodable unto this number, were inexcusable Pythagorisme.”
+
+If this number has any serious claim at all to enter into the biological question of phyllotaxis, this must depend on the fact, first emphasized by Chauncey Wright [#fn585]_, that, if the successive leaves of the fundamental spiral be placed at the particular azimuth which divides the circle in this “sectio aurea,” then no two leaves will ever be superposed; and thus we are said to have “the most thorough and rapid distribution of the leaves round the stem, each new or higher leaf falling over the angular space between the two older ones which are nearest in direction, so as to divide it in the same ratio (\ *K*), in which the first two or any two successive ones divide the circumference. Now 5/8 and all successive fractions differ inappreciably from *K*.” To this view there are many simple objections. In the first place, even 5/8, or ·625, is but a moderately close approximation to the “golden mean”; in the second place the arrangements by which a better approximation is got, such as 8/13, 13/21, and the very close approximations such as 34/55, 55/89, 89/144, etc., are comparatively rare, while the much less close approximations of 3/5 or 2/3, or even 1/2, are extremely common. Again, the general type of argument such as that which asserts that the plant is “aiming at” something which we may call an “ideal angle” is one that cannot commend itself to a plain student of physical science: nor is the hypothesis rendered more acceptably when Sir T. Cook qualifies it by telling us that “all that a plant can do
+
+----
+
+.. [#fn584] **[Note 584]** *Deutsche Vierteljahrsschrift*, p. 261, 1868.
+
+.. [#fn585] **[Note 585]** *Memoirs of Amer. Acad.* IX, p. 389.

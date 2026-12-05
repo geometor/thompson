@@ -1,0 +1,23 @@
+:folio: 0475
+:page: 454
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+not at all easy to determine) in relation to the tissues and chambers of the sponge, it is at least clear that, whether they be separate or be fused together (as often happens) in a composite skeleton, they effect a symmetrical partitioning of space according to the cubical system, in contrast to that closer packing which is represented and effected by the tetrahedral system [#fn464]_.
+
+.. rubric:: * * *
+
+This question of the origin and causation of the forms of sponge-spicules, with which we have now briefly dealt, is all the more important and all the more interesting because it has been discussed time and again, from points of view which are characteristic of very different schools of thought in biology. Haeckel found in the form of the sponge-spicule a typical illustration of his theory of “bio-crystallisation”; he considered that these “biocrystals” represented “something midway—\ *ein Mittelding*—between an inorganic crystal and an organic secretion”; that there was a “compromise between the crystallising efforts of the calcium carbonate and the formative activity of the fused cells of the syncytium”; and that the semi-crystalline secretions of calcium carbonate “were utilised by natural selection as ‘spicules’ for building up a skeleton, and afterwards, by the interaction of adaptation and heredity, became modified in form and differentiated in a vast variety of ways in the struggle for existence [#fn465]_.” What Haeckel precisely signified by these words is not clear to me.
+
+\F. E. Schultze, perceiving that identical forms of spicule were developed whether the material were crystalline or non-crystalline, abandoned all theories based upon crystallisation; he simply saw in the form and arrangement of the spicules something which was “best fitted” for its purpose, that is to say for the support and strengthening of the porous walls of the sponge, and found clear evidence of “utility” in the specific structure of these skeletal elements.
+
+----
+
+.. [#fn464] **[Note 464]** *Chall. Rep. Hexactinellida*, pls. xvi, liii, lxxvi, lxxxviii.
+
+.. [#fn465] **[Note 465]** “Hierbei nahm der kohlensaure Kalk eine halb-krystallinische Beschaffenheit an, und gestaltete sich unter Aufnahme von Krystallwasser und in Verbindung mit einer geringen Quantität von organischer Substanz zu jenen individuellen, festen Körpern, welche durch die natürliche Züchtung als *Spicula* zur Skeletbildung benützt, und späterhin durch die Wechselwirkung von Anpassung und Vererbung im Kampfe ums Dasein auf das Vielfältigste umgebildet und differenziert wurden.” *Die Kalkschwämme*, I, p. 377, 1872; cf. also pp. 482, 483.

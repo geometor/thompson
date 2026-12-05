@@ -1,0 +1,27 @@
+:folio: 0687
+:page: 666
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_15
+:section: Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of the small arteries, and still more of the capillaries, become exceedingly thin, and more so than in strict proportion to the narrowing of the tube.
+
+.. rubric:: * * *
+
+In the case of the heart we have, within each of its cavities, a pressure which, at any given moment, is constant over the whole wall-area, but the thickness of the wall varies very considerably. For instance, in the left ventricle, the apex is by much the thinnest portion, as it is also that with the greatest curvature. We may assume, therefore (or at least suspect), that the formula, *t*\ (1/\ *r* + 1/\ *r′*) = *C*, holds good; that is to say, that the thickness (\ *t*) of the wall varies inversely as the mean curvature. This may be tested experimentally, by dilating a heart with alcohol under a known pressure, and then measuring the thickness of the walls in various parts after the whole organ has become hardened. By this means it is found that, for each of the cavities, the law holds good with great accuracy [#fn601]_. Moreover, if we begin by dilating the right ventricle and then dilate the left in like manner, until the whole heart is equally and symmetrically dilated, we find (1) that we have had to use a pressure in the left ventricle from six to seven times as great as in the right ventricle, and (2) that the thickness of the walls is just in the same proportion [#fn602]_.
+
+.. rubric:: * * *
+
+A great many other problems of a mechanical or hydrodynamical kind arise in connection with the blood-vessels [#fn603]_, and while these are chiefly interesting to the physiologist they have also their interest for the morphologist in so far as they bear upon structure and form. As an example of such mechanical problems
+
+----
+
+.. [#fn601] **[Note 601]** Woods, R. H., On a Physical Theorem applied to tense Membranes, *Journ. of Anat. and Phys.* XXVI, pp. 362–371, 1892. A similar investigation of the tensions in the uterine wall, and of the varying thickness of its muscles, was attempted by Haughton in his *Animal Mechanics*, pp. 151–158, 1873.
+
+.. [#fn602] **[Note 602]** This corresponds with a determination of the normal pressures (in systole) by Krohl, as being in the ratio of 1 : 6·8.
+
+.. [#fn603] **[Note 603]** Cf. Schwalbe, G., Ueber Wechselbeziehungen und ihr Einfluss auf die Gestaltung des Arteriensystem, *Jen. Zeitschr.* XII, p. 267, 1878, Roux, Ueber die Verzweigungen der Blutgefässen des Menschen, *ibid.* XII, p. 205, 1878; Ueber die Bedeutung der Ablenkung des Arterienstämmen bei der Astaufgabe, *ibid.* XIII, p. 301, 1879; Hess, Walter, Eine mechanisch bedingte Gesetzmässigkeit im Bau des Blutgefässsystems, *A. f. Entw. Mech.* XVI, p. 632, 1903; Thoma, R., *Ueber die Histogenese und Histomechanik des Blutgefässsystems*, 1893.

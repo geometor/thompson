@@ -3,6 +3,8 @@
 :breadcrumb_title: Summary
 :order: 6
 :tracks: English: index | Summary: summary | Notes: notes
+:folio: 0298
+:folios: 0298, 0299, 0300, 0301, 0302, 0303, 0304, 0305, 0306, 0307, 0308, 0309, 0310, 0311, 0312, 0313
 
 .. _growth-and-form-ch_06-summary:
 

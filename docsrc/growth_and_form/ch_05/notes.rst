@@ -3,6 +3,8 @@
 :breadcrumb_title: Notes
 :order: 5
 :tracks: English: index | Summary: summary | Notes: notes
+:folio: 0222
+:folios: 0222, 0223, 0224, 0225, 0226, 0227, 0228, 0229, 0230, 0231, 0232, 0233, 0234, 0235, 0236, 0237, 0238, 0239, 0240, 0241, 0242, 0243, 0244, 0245, 0246, 0247, 0248, 0249, 0250, 0251, 0252, 0253, 0254, 0255, 0256, 0257, 0258, 0259, 0260, 0261, 0262, 0263, 0264, 0265, 0266, 0267, 0268, 0269, 0270, 0271, 0272, 0273, 0274, 0275, 0276, 0277, 0278, 0279, 0280, 0281, 0282, 0283, 0284, 0285, 0286, 0287, 0288, 0289, 0290, 0291, 0292, 0293, 0294, 0295, 0296, 0297
 
 .. _growth-and-form-ch_05-notes:
 .. _growth-and-form-unit-2-cells-tissues-notes:
@@ -29,3 +31,321 @@ Structured Concordance Loci in This Chapter
    *Algebraic Invariants:* ``ΔP = T (1/R₁ + 1/R₂)`` · ``H = const (sphere, cylinder, catenoid, unduloid, nodoid)``
 
    * **geometor/pappus** (*Synagoge Book V (Isoperimetric Figures in Plane and Space)*): Extends classical Alexandrian isoperimetric minimization (circle and sphere) to liquid membranes under pressure and tension.
+
+Archival Folio Provenance
+-------------------------
+
+Primary witness: Sir D'Arcy Wentworth Thompson, *On Growth and Form* (Cambridge: At the University Press, First Edition, 1917; Internet Archive `ongrowthform1917thom <https://archive.org/details/ongrowthform1917thom>`__, Marine Biological Laboratory Library, Woods Hole, Mass.).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 12 22 54
+
+   * - Folio
+     - 1917 p.
+     - Internet Archive
+     - GitHub Witness Assets
+   * - ``0222``
+     - 201
+     - `leaf n221 <https://archive.org/details/ongrowthform1917thom/page/n221/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0222.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0222.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0222.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0222.json>`__
+   * - ``0223``
+     - 202
+     - `leaf n222 <https://archive.org/details/ongrowthform1917thom/page/n222/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0223.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0223.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0223.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0223.json>`__
+   * - ``0224``
+     - 203
+     - `leaf n223 <https://archive.org/details/ongrowthform1917thom/page/n223/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0224.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0224.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0224.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0224.json>`__
+   * - ``0225``
+     - 204
+     - `leaf n224 <https://archive.org/details/ongrowthform1917thom/page/n224/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0225.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0225.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0225.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0225.json>`__
+   * - ``0226``
+     - 205
+     - `leaf n225 <https://archive.org/details/ongrowthform1917thom/page/n225/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0226.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0226.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0226.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0226.json>`__
+   * - ``0227``
+     - 206
+     - `leaf n226 <https://archive.org/details/ongrowthform1917thom/page/n226/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0227.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0227.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0227.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0227.json>`__
+   * - ``0228``
+     - 207
+     - `leaf n227 <https://archive.org/details/ongrowthform1917thom/page/n227/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0228.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0228.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0228.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0228.json>`__
+   * - ``0229``
+     - 208
+     - `leaf n228 <https://archive.org/details/ongrowthform1917thom/page/n228/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0229.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0229.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0229.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0229.json>`__
+   * - ``0230``
+     - 209
+     - `leaf n229 <https://archive.org/details/ongrowthform1917thom/page/n229/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0230.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0230.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0230.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0230.json>`__
+   * - ``0231``
+     - 210
+     - `leaf n230 <https://archive.org/details/ongrowthform1917thom/page/n230/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0231.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0231.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0231.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0231.json>`__
+   * - ``0232``
+     - 211
+     - `leaf n231 <https://archive.org/details/ongrowthform1917thom/page/n231/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0232.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0232.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0232.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0232.json>`__
+   * - ``0233``
+     - 212
+     - `leaf n232 <https://archive.org/details/ongrowthform1917thom/page/n232/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0233.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0233.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0233.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0233.json>`__
+   * - ``0234``
+     - 213
+     - `leaf n233 <https://archive.org/details/ongrowthform1917thom/page/n233/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0234.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0234.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0234.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0234.json>`__
+   * - ``0235``
+     - 214
+     - `leaf n234 <https://archive.org/details/ongrowthform1917thom/page/n234/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0235.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0235.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0235.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0235.json>`__
+   * - ``0236``
+     - 215
+     - `leaf n235 <https://archive.org/details/ongrowthform1917thom/page/n235/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0236.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0236.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0236.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0236.json>`__
+   * - ``0237``
+     - 216
+     - `leaf n236 <https://archive.org/details/ongrowthform1917thom/page/n236/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0237.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0237.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0237.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0237.json>`__
+   * - ``0238``
+     - 217
+     - `leaf n237 <https://archive.org/details/ongrowthform1917thom/page/n237/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0238.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0238.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0238.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0238.json>`__
+   * - ``0239``
+     - 218
+     - `leaf n238 <https://archive.org/details/ongrowthform1917thom/page/n238/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0239.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0239.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0239.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0239.json>`__
+   * - ``0240``
+     - 219
+     - `leaf n239 <https://archive.org/details/ongrowthform1917thom/page/n239/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0240.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0240.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0240.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0240.json>`__
+   * - ``0241``
+     - 220
+     - `leaf n240 <https://archive.org/details/ongrowthform1917thom/page/n240/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0241.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0241.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0241.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0241.json>`__
+   * - ``0242``
+     - 221
+     - `leaf n241 <https://archive.org/details/ongrowthform1917thom/page/n241/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0242.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0242.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0242.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0242.json>`__
+   * - ``0243``
+     - 222
+     - `leaf n242 <https://archive.org/details/ongrowthform1917thom/page/n242/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0243.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0243.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0243.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0243.json>`__
+   * - ``0244``
+     - 223
+     - `leaf n243 <https://archive.org/details/ongrowthform1917thom/page/n243/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0244.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0244.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0244.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0244.json>`__
+   * - ``0245``
+     - 224
+     - `leaf n244 <https://archive.org/details/ongrowthform1917thom/page/n244/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0245.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0245.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0245.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0245.json>`__
+   * - ``0246``
+     - 225
+     - `leaf n245 <https://archive.org/details/ongrowthform1917thom/page/n245/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0246.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0246.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0246.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0246.json>`__
+   * - ``0247``
+     - 226
+     - `leaf n246 <https://archive.org/details/ongrowthform1917thom/page/n246/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0247.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0247.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0247.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0247.json>`__
+   * - ``0248``
+     - 227
+     - `leaf n247 <https://archive.org/details/ongrowthform1917thom/page/n247/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0248.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0248.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0248.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0248.json>`__
+   * - ``0249``
+     - 228
+     - `leaf n248 <https://archive.org/details/ongrowthform1917thom/page/n248/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0249.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0249.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0249.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0249.json>`__
+   * - ``0250``
+     - 229
+     - `leaf n249 <https://archive.org/details/ongrowthform1917thom/page/n249/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0250.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0250.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0250.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0250.json>`__
+   * - ``0251``
+     - 230
+     - `leaf n250 <https://archive.org/details/ongrowthform1917thom/page/n250/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0251.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0251.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0251.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0251.json>`__
+   * - ``0252``
+     - 231
+     - `leaf n251 <https://archive.org/details/ongrowthform1917thom/page/n251/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0252.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0252.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0252.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0252.json>`__
+   * - ``0253``
+     - 232
+     - `leaf n252 <https://archive.org/details/ongrowthform1917thom/page/n252/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0253.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0253.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0253.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0253.json>`__
+   * - ``0254``
+     - 233
+     - `leaf n253 <https://archive.org/details/ongrowthform1917thom/page/n253/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0254.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0254.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0254.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0254.json>`__
+   * - ``0255``
+     - 234
+     - `leaf n254 <https://archive.org/details/ongrowthform1917thom/page/n254/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0255.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0255.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0255.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0255.json>`__
+   * - ``0256``
+     - 235
+     - `leaf n255 <https://archive.org/details/ongrowthform1917thom/page/n255/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0256.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0256.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0256.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0256.json>`__
+   * - ``0257``
+     - 236
+     - `leaf n256 <https://archive.org/details/ongrowthform1917thom/page/n256/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0257.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0257.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0257.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0257.json>`__
+   * - ``0258``
+     - 237
+     - `leaf n257 <https://archive.org/details/ongrowthform1917thom/page/n257/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0258.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0258.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0258.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0258.json>`__
+   * - ``0259``
+     - 238
+     - `leaf n258 <https://archive.org/details/ongrowthform1917thom/page/n258/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0259.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0259.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0259.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0259.json>`__
+   * - ``0260``
+     - 239
+     - `leaf n259 <https://archive.org/details/ongrowthform1917thom/page/n259/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0260.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0260.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0260.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0260.json>`__
+   * - ``0261``
+     - 240
+     - `leaf n260 <https://archive.org/details/ongrowthform1917thom/page/n260/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0261.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0261.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0261.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0261.json>`__
+   * - ``0262``
+     - 241
+     - `leaf n261 <https://archive.org/details/ongrowthform1917thom/page/n261/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0262.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0262.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0262.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0262.json>`__
+   * - ``0263``
+     - 242
+     - `leaf n262 <https://archive.org/details/ongrowthform1917thom/page/n262/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0263.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0263.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0263.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0263.json>`__
+   * - ``0264``
+     - 243
+     - `leaf n263 <https://archive.org/details/ongrowthform1917thom/page/n263/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0264.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0264.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0264.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0264.json>`__
+   * - ``0265``
+     - 244
+     - `leaf n264 <https://archive.org/details/ongrowthform1917thom/page/n264/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0265.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0265.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0265.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0265.json>`__
+   * - ``0266``
+     - 245
+     - `leaf n265 <https://archive.org/details/ongrowthform1917thom/page/n265/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0266.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0266.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0266.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0266.json>`__
+   * - ``0267``
+     - 246
+     - `leaf n266 <https://archive.org/details/ongrowthform1917thom/page/n266/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0267.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0267.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0267.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0267.json>`__
+   * - ``0268``
+     - 247
+     - `leaf n267 <https://archive.org/details/ongrowthform1917thom/page/n267/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0268.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0268.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0268.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0268.json>`__
+   * - ``0269``
+     - 248
+     - `leaf n268 <https://archive.org/details/ongrowthform1917thom/page/n268/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0269.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0269.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0269.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0269.json>`__
+   * - ``0270``
+     - 249
+     - `leaf n269 <https://archive.org/details/ongrowthform1917thom/page/n269/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0270.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0270.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0270.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0270.json>`__
+   * - ``0271``
+     - 250
+     - `leaf n270 <https://archive.org/details/ongrowthform1917thom/page/n270/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0271.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0271.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0271.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0271.json>`__
+   * - ``0272``
+     - 251
+     - `leaf n271 <https://archive.org/details/ongrowthform1917thom/page/n271/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0272.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0272.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0272.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0272.json>`__
+   * - ``0273``
+     - 252
+     - `leaf n272 <https://archive.org/details/ongrowthform1917thom/page/n272/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0273.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0273.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0273.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0273.json>`__
+   * - ``0274``
+     - 253
+     - `leaf n273 <https://archive.org/details/ongrowthform1917thom/page/n273/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0274.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0274.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0274.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0274.json>`__
+   * - ``0275``
+     - 254
+     - `leaf n274 <https://archive.org/details/ongrowthform1917thom/page/n274/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0275.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0275.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0275.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0275.json>`__
+   * - ``0276``
+     - 255
+     - `leaf n275 <https://archive.org/details/ongrowthform1917thom/page/n275/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0276.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0276.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0276.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0276.json>`__
+   * - ``0277``
+     - 256
+     - `leaf n276 <https://archive.org/details/ongrowthform1917thom/page/n276/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0277.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0277.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0277.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0277.json>`__
+   * - ``0278``
+     - 257
+     - `leaf n277 <https://archive.org/details/ongrowthform1917thom/page/n277/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0278.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0278.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0278.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0278.json>`__
+   * - ``0279``
+     - 258
+     - `leaf n278 <https://archive.org/details/ongrowthform1917thom/page/n278/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0279.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0279.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0279.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0279.json>`__
+   * - ``0280``
+     - 259
+     - `leaf n279 <https://archive.org/details/ongrowthform1917thom/page/n279/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0280.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0280.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0280.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0280.json>`__
+   * - ``0281``
+     - 260
+     - `leaf n280 <https://archive.org/details/ongrowthform1917thom/page/n280/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0281.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0281.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0281.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0281.json>`__
+   * - ``0282``
+     - 261
+     - `leaf n281 <https://archive.org/details/ongrowthform1917thom/page/n281/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0282.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0282.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0282.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0282.json>`__
+   * - ``0283``
+     - 262
+     - `leaf n282 <https://archive.org/details/ongrowthform1917thom/page/n282/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0283.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0283.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0283.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0283.json>`__
+   * - ``0284``
+     - 263
+     - `leaf n283 <https://archive.org/details/ongrowthform1917thom/page/n283/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0284.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0284.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0284.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0284.json>`__
+   * - ``0285``
+     - 264
+     - `leaf n284 <https://archive.org/details/ongrowthform1917thom/page/n284/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0285.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0285.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0285.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0285.json>`__
+   * - ``0286``
+     - 265
+     - `leaf n285 <https://archive.org/details/ongrowthform1917thom/page/n285/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0286.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0286.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0286.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0286.json>`__
+   * - ``0287``
+     - 266
+     - `leaf n286 <https://archive.org/details/ongrowthform1917thom/page/n286/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0287.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0287.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0287.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0287.json>`__
+   * - ``0288``
+     - 267
+     - `leaf n287 <https://archive.org/details/ongrowthform1917thom/page/n287/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0288.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0288.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0288.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0288.json>`__
+   * - ``0289``
+     - 268
+     - `leaf n288 <https://archive.org/details/ongrowthform1917thom/page/n288/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0289.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0289.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0289.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0289.json>`__
+   * - ``0290``
+     - 269
+     - `leaf n289 <https://archive.org/details/ongrowthform1917thom/page/n289/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0290.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0290.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0290.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0290.json>`__
+   * - ``0291``
+     - 270
+     - `leaf n290 <https://archive.org/details/ongrowthform1917thom/page/n290/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0291.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0291.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0291.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0291.json>`__
+   * - ``0292``
+     - 271
+     - `leaf n291 <https://archive.org/details/ongrowthform1917thom/page/n291/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0292.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0292.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0292.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0292.json>`__
+   * - ``0293``
+     - 272
+     - `leaf n292 <https://archive.org/details/ongrowthform1917thom/page/n292/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0293.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0293.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0293.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0293.json>`__
+   * - ``0294``
+     - 273
+     - `leaf n293 <https://archive.org/details/ongrowthform1917thom/page/n293/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0294.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0294.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0294.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0294.json>`__
+   * - ``0295``
+     - 274
+     - `leaf n294 <https://archive.org/details/ongrowthform1917thom/page/n294/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0295.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0295.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0295.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0295.json>`__
+   * - ``0296``
+     - 275
+     - `leaf n295 <https://archive.org/details/ongrowthform1917thom/page/n295/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0296.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0296.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0296.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0296.json>`__
+   * - ``0297``
+     - 276
+     - `leaf n296 <https://archive.org/details/ongrowthform1917thom/page/n296/mode/1up>`__
+     - `Scan (.png) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0297.png>`__ · `Transcription (.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0297.rst>`__ · `Notes (.notes.rst) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0297.notes.rst>`__ · `Manifest (.json) <https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios/0297.json>`__

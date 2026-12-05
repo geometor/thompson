@@ -1,0 +1,47 @@
+:folio: 0132
+:page: 111
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+The mile and the hundred yards are won by different runners; and maximum rate of working, and maximum amount of work done, are two very different things [#fn140]_.
+
+.. rubric:: * * *
+
+In the case of maize, a certain series of experiments shewed that the growth in length of the roots varied with the temperature as follows [#fn141]_:
+
+.. code-block:: text
+
+    Temperature   Growth in 48 hours
+        °C.              mm.
+       18·0             1·1
+       23·5             10·8
+       26·6             29·6
+       28·5             26·5
+       30·2             64·6
+       33·5             69·5
+       36·5             20·7
+
+Let us write our formula in the form
+
+| *V*\ :sub:`(t+n)`\ /\ *V*\ :sub:`t` = *x*\ :sup:`n`.
+
+Then choosing two values out of the above experimental series (say the second and the second-last), we have *t* = 23·5, *n* = 10, and *V*, *V′* = 10·8 and 69·5 respectively.
+
+Accordingly 69·5/10·8 = 6·4 = *x*\ :sup:`10`.
+
+Therefore (log 6·4)/10, or ·0806 = log *x*.
+
+And, *x* = 1·204 (for an interval of 1° C.).
+
+This first approximation might be considerably improved by taking account of all the experimental values, two only of which we have as yet made use of; but even as it is, we see by Fig. 26 that it is in very fair accordance with the actual results of observation, *within those particular limits* of temperature to which the experiment is confined.
+
+----
+
+.. [#fn140] **[Note 140]** Cf. Errera, L., *L’Optimum*, 1896 (\ *Rec. d’Oeuvres, Physiol. générale*, pp. 338–368, 1910); Sachs, *Physiologie d. Pflanzen*, 1882, p. 233; Pfeffer, *Pflanzenphysiologie*, ii, p. 78, 1904; and cf. Jost, Ueber die Reactionsgeschwindigkeit im Organismus, *Biol. Centralbl.* XXVI, pp. 225–244, 1906.
+
+.. [#fn141] **[Note 141]** After Köppen, *Bull. Soc. Nat. Moscou*, XLIII, pp. 41–110, 1871.

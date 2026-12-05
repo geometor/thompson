@@ -1,0 +1,53 @@
+:folio: 0020
+:page: xiii
+:language: en
+:book: On Growth and Form (1917)
+:unit: frontmatter
+:section: List of Illustrations
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: List of Illustrations (p. xiii)
+
+| 281. A shell of *Macroscaphites*, to shew change of curvature . . . 550
+| 282. Construction for determining the length of the coiled spire . . . 551
+| 283. Section of the shell of *Triton corrugatus* (Woodward) . . . 554
+| 284. *Lamellaria perspicua* and *Sigaretus haliotoides* (\ *do.*) . . . 555
+| 285, 6. Sections of the shells of *Terebra maculata* and *Trochus niloticus* . . . 559, 60
+| 287–9. Diagrams illustrating the lines of growth on a lamellibranch shell . . . 563–5
+| 290. *Caprinella adversa* (Woodward) . . . 567
+| 291. Section of the shell of *Productus* (Woods) . . . 567
+| 292. The “skeletal loop” of *Terebratula* (\ *do.*) . . . 568
+| 293, 4. The spiral arms of *Spirifer* and of *Atrypa* (\ *do.*) . . . 569
+| 295–7. Shells of *Cleodora*, *Hyalaea* and other pteropods (Boas) . . . 570, 1
+| 298, 9. Coordinate diagrams of the shell-outline in certain pteropods . . . 572, 3
+| 300. Development of the shell of *Hyalaea tridentata* (Tesch) . . . 573
+| 301. Pteropod shells, of *Cleodora* and *Hyalaea*, viewed from the side (Boas) . . . 575
+| 302, 3. Diagrams of septa in a conical shell . . . 579
+| 304. A section of *Nautilus*, shewing the logarithmic spirals of the septa to which the shell-spiral is the evolute . . . 581
+| 305. Cast of the interior of the shell of *Nautilus*, to shew the contours of the septa at their junction with the shell-wall . . . 582
+| 306. *Ammonites Sowerbyi*, to shew septal outlines (Zittel, after Steinmann and Döderlein) . . . 584
+| 307. Suture-line of *Pinacoceras* (Zittel, after Hauer) . . . 584
+| 308. Shells of *Hastigerina*, to shew the “mouth” (Brady) . . . 588
+| 309. *Nummulina antiquior* (V. von Möller) . . . 591
+| 310. *Cornuspira foliacea* and *Operculina complanata* (Brady) . . . 594
+| 311. *Miliolina pulchella* and *linnaeana* (Brady) . . . 596
+| 312, 3. *Cyclammina cancellata* (\ *do.*), and diagrammatic figure of the same . . . 596, 7
+| 314. *Orbulina universa* (Brady) . . . 598
+| 315. *Cristellaria reniformis* (\ *do.*) . . . 600
+| 316. *Discorbina bertheloti* (\ *do.*) . . . 603
+| 317. *Textularia trochus* and *concava* (\ *do.*) . . . 604
+| 318. Diagrammatic figure of a ram’s horns (Sir V. Brooke) . . . 615
+| 319. Head of an Arabian wild goat (Sclater) . . . 616
+| 320. Head of *Ovis Ammon*, shewing St Venant’s curves . . . 621
+| 321. St Venant’s diagram of a triangular prism under torsion (Thomson and Tait) . . . 623
+| 322. Diagram of the same phenomenon in a ram’s horn . . . 623
+| 323. Antlers of a Swedish elk (Lönnberg) . . . 629
+| 324. Head and antlers of *Cervus duvauceli* (Lydekker) . . . 630
+| 325, 6. Diagrams of spiral phyllotaxis (P. G. Tait) . . . 644, 5
+| 327. Further diagrams of phyllotaxis, to shew how various spiral appearances may arise out of one and the same angular leaf-divergence . . . 648
+| 328. Diagrammatic outlines of various sea-urchins . . . 664
+| 329, 30. Diagrams of the angle of branching in blood-vessels (Hess) . . . 667, 8
+| 331, 2. Diagrams illustrating the flexure of a beam . . . 674, 8
+| 333. An example of the mode of arrangement of bast-fibres in a plant-stem (Schwendener) . . . 680
+| 334. Section of the head of a femur, to shew its trabecular structure (Schäfer, after Robinson) . . . 681

@@ -1,0 +1,27 @@
+:folio: 0109
+:page: 88
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+twenty seconds or so, and after each little increment there is a partial recoil.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 17. Pulsations of growth in Crocus, in micro-millimetres. (After Bose.)
+
+*The rate of growth of various parts or organs*.  [#fn117]_
+
+The differences in regard to rate of growth between various parts or organs of the body, internal and external, can be amply illustrated in the case of man, and also, but chiefly in regard to external form, in some few other creatures [#fn118]_. It is obvious that there lies herein an endless field for the mathematical study of correlation and of variability, but with this aspect of the case we cannot deal.
+
+In the accompanying table, I shew, from some of Vierordt’s data, the *relative* weights, at various ages, compared with the weight at birth, of the entire body, of the brain, heart and liver;
+
+----
+
+.. [#fn117] **[Note 117]** This phenomenon, of *incrementum inequale*, as opposed to *incrementum in universum*, was most carefully studied by Haller: “Incrementum inequale multis modis fit, ut aliae partes corporis aliis celerius increscant. Diximus hepar minus fieri, majorem pulmonem, minimum thymum, etc.” (\ *Elem.* VIII (2), p. 34).
+
+.. [#fn118] **[Note 118]** See (\ *inter alia*) Fischel, A., Variabilität und Wachsthum des embryonalen Körpers, *Morphol. Jahrb.* XXIV, pp. 369–404, 1896. Oppel, *Vergleichung des Entwickelungsgrades der Organe zu verschiedenen Entwickelungszeiten bei Wirbelthieren*, Jena, 1891. Faucon, A., *Pesées et Mensurations fœtales à différents âges de la grossesse*. (Thèse.) Paris, 1897. Loisel, G., Croissance comparée en poids et en longueur des fœtus mâle et femelle dans l’espèce humaine, *C. R. Soc. de Biologie*, Paris, 1903. Jackson, C. M., Pre-natal growth of the human body and the relative growth of the various organs and parts, *Am. J. of Anat.* IX, 1909; Post-natal growth and variability of the body and of the various organs in the albino rat, *ibid.* XV, 1913.

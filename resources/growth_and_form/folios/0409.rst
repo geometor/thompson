@@ -1,0 +1,29 @@
+:folio: 0409
+:page: 388
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+simple, or even simpler conditions, for the radiating calcified partitions either converge upon a central chamber, or fail to meet it and end freely. But in a few cases, the partitions or “septa” converge to meet *one another*, there being no central chamber on which they may impinge; and here the manner in which contact is effected becomes complicated, and involves problems identical with those which we are now studying.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 173. *Heterophyllia angulata*. (After Nicholson.)
+
+In the great majority of corals we have as simple or even simpler conditions than those of Alcyonium; for as a rule the calcified partitions or septa of the coral either converge upon a central chamber (or central “columella”), or else fail to meet it and end freely. In the latter case the problem of space-partitioning does not arise; in the former, however numerous the septa be, their separate contacts with the wall of the central chamber comply with our fundamental rule according to which three lines and no more meet in a point, and from this simple and symmetrical arrangement there is little tendency to variation. But in a few cases, the septal partitions converge to meet *one another*, there being no central chamber on which they may impinge; and here the manner in which contact is effected becomes complicated, and involves problems of space-partitioning identical with those which we are now studying. In the genus Heterophyllia and in a few allied forms we have such conditions, and students of the Coelenterata have found them very puzzling. McCoy [#fn401]_, their first discoverer, pronounced these corals to be “totally unlike” any other group, recent or fossil; and Professor Martin Duncan, writing a memoir on Heterophyllia and its allies [#fn402]_, described them as “paradoxical in their anatomy.”
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 174. *Heterophyllia* sp. (After Martin Duncan.)
+
+The simplest or youngest Heterophylliae known have six septa (as in Fig. 174, *a*); in the case figured, four of these septa are conjoined two and two, thus forming the usual triple junctions together with their intermediate partition-walls: and in the
+
+----
+
+.. [#fn401] **[Note 401]** *Ann. Mag. N. H.* (2), III, p. 126, 1849.
+
+.. [#fn402] **[Note 402]** *Phil. Trans.* CLVII, pp. 643–656, 1867.

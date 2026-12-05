@@ -1,0 +1,27 @@
+:folio: 0328
+:page: 307
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of various embryos, and came to the conclusion that the mode of segmentation was of little importance as regards the final result [#fn356]_.
+
+Lastly de Wildeman [#fn357]_, in a somewhat wider, but also vaguer generalisation than Errera’s, declared that “The form of the cellular framework of vegetables, and also of animals, in its essential features, depends upon the forces of molecular physics.”
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 114.
+
+Let us return to our problem of the arrangement of partition films. When we have three bubbles in contact, instead of two as in the case already considered, the phenomenon is strictly analogous to our former case. The three bubbles will be separated by three partition surfaces, whose curvature will depend upon the relative size of the spheres, and which will be plane if the latter are all of the same dimensions; but whether plane or curved, the three partitions will meet one another at an angle of 120°, in an axial line. Various pretty geometrical corollaries accompany this arrangement. For instance, if Fig. 114 represent the three associated bubbles in a plane drawn through their centres, *c*, *c′*, *c″* (or what is the same thing, if it represent the base of three bubbles resting on a plane), then the lines *uc*, *uc″*, or *sc*, *sc′*, etc., drawn to the
+
+----
+
+.. [#fn356] **[Note 356]** “Dass der Furchungsmodus etwas für das Zukünftige unwesentliches ist,” *Z. f. w. Z.* LV, 1893, p. 37. With this statement compare, or contrast, that of Conklin, quoted on p. 4; cf. also pp. 157, 348 (footnotes).
+
+.. [#fn357] **[Note 357]** de Wildeman, Etudes sur l’attache des cloisons cellulaires, *Mém. Couronn. de l’Acad. R. de Belgique*, LIII, 84 pp., 1893–4.

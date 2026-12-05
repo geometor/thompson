@@ -1,0 +1,6 @@
+:folio: 0773
+:page: 752
+:kind: body
+:unit: ch_17
+
+Archival scan ``0773.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n772``, printed p. 752) — *Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms*. 1917 source illustrations on this folio: Fig. 383.

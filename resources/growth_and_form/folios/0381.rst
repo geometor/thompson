@@ -1,0 +1,31 @@
+:folio: 0381
+:page: 360
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+concentric with the outer border of the cell, or else (as in C) cuts that outer border; in other words, our partition may (B) cut *both* radial walls, or (C) may cut *one* radial wall and the periphery. These are the two methods of division which Sachs called, respectively, (B) *periclinal*, and (C) *anticlinal* [#fn391]_. We may either treat the walls of the dividing quadrant as already solidified, or at least as having a tension compared with which that of the incipient partition film is inconsiderable. In either case the partition must meet the cell-wall, on either side, at right angles, and (its own tension and curvature being everywhere uniform) it must take the form of a circular arc.
+
+Now we find that a flattened cell which is approximately a quadrant of a circle invariably divides after the manner of Fig. 145, C, that is to say, by an approximately circular, *anticlinal* wall, such as we now recognise in the eight-celled stage of Erythrotrichia (Fig. 144); let us then consider that Nature has solved our problem for us, and let us work out the actual geometric conditions.
+
+Let the quadrant *OAB* (in Fig. 146) be divided into two parts of equal area, by the circular arc *MP*. It is required to determine (1) the position of *P* upon the arc of the quadrant, that is to say the angle *BOP*; (2) the position of the point *M* on the side *OA*; and (3) the length of the arc *MP* in terms of a radius of the quadrant.
+
+\(1) Draw *OP*; also *PC* a tangent, meeting *OA* in *C*; and *PN*, perpendicular to *OA*. Let us call *a* a radius; and θ the angle at *C*, which is obviously equal to *OPN*, or *POB*. Then
+
+| *CP* = *a* cot θ; *PN* = *a* cos θ; *NC* = *CP* cos θ = *a* ⋅ (cos\ :sup:`2` θ)/(sin θ).
+
+The area of the portion *PMN*
+
+| = ½\ *C*\ (\ *P*\ :sup:`2`)θ − ½\ *PN* ⋅ *NC*
+
+| = ½\ *a*\ :sup:`2`\ (cot\ :sup:`2` θ) − ½\ *a*\ (cos θ) ⋅ *a*\ (cos\ :sup:`2` θ)/(sin θ)
+
+| = ½\ *a*\ :sup:`2`\ (cot\ :sup:`2` θ − (cos\ :sup:`3` θ)/(sin θ)).
+
+----
+
+.. [#fn391] **[Note 391]** There is, I think, some ambiguity or disagreement among botanists as to the use of this latter term: the sense in which I am using it, viz. for any partition which meets the outer or peripheral wall at right angles (the strictly *radial* partition being for the present excluded), is, however, clear.

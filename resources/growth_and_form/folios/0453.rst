@@ -1,0 +1,28 @@
+:folio: 0453
+:page: 432
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+
+Among all the many cases where this phenomenon of Liesegang’s comes to the naturalist’s aid in explanation of rhythmic or zonary configurations in organic forms, it has a special interest where the presence of concentric zones or rings appears, at first sight, as a sure and certain sign of periodicity of growth, depending on the seasons, and capable therefore of serving as a mark and record of the creature’s age. This is the case, for instance, with the scales, bones and otoliths of fishes; and a kindred phenomena in starch-grains has given rise, in like manner, to the belief that they indicate a diurnal and nocturnal periodicity of activity and rest [#fn446]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 208.
+
+That this is actually the case in growing starch-grains is generally believed, on the authority of Meyer [#fn447]_; but while under certain circumstances a marked alternation of growing and resting periods may occur, and may leave its impress on the structure of the grain, there is now great reason to believe that, apart from such external influences, the internal phenomena of diffusion may, just as in the typical Liesegang experiment, produce the well-known concentric rings. The spherocrystals of inulin, in like manner, shew, like the “calcospherites” of Harting (Fig. 208), a concentric structure which in all likelihood has had no causative impulse save from within.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 209. Otoliths of Plaice, showing four zones or “age-rings.” (After Wallace.)
+
+The striation, or concentric lamellation, of the scales and otoliths of fishes has been much employed of recent years as a trustworthy and unmistakeable mark of the fish’s age. There are difficulties in the way of accepting this hypothesis, not the least of which is the fact that the otolith-zones, for instance, are extremely well marked even in the case of some fishes which spend their lives in deep water,
+
+----
+
+.. [#fn446] **[Note 446]** Cf. Bütschli, Ueber die Herstellung künstlicher Stärkekörner oder von Sphärokrystallen der Stärke, *Verh. nat. med. Ver. Heidelberg*, V, pp. 457–472, 1896.
+
+.. [#fn447] **[Note 447]** *Untersuchungen über die Stärkekörner*, Jena, 1905.

@@ -1,0 +1,20 @@
+:folio: 0509
+:page: 488
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_10
+:section: Chapter X: A Parenthetic Note on Geodetics
+:kind: body
+:status: transcribed
+
+.. rubric:: Chapter X: A Parenthetic Note on Geodetics
+
+We have made use in the last chapter of the mathematical principle of Geodetics (or Geodesics) in order to explain the conformation of a certain class of sponge-spicules; but the principle is of much wider application in morphology, and would seem to deserve attention which it has not yet received.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 236. Annular and spiral thickenings in the walls of plant-cells.
+
+Defining, meanwhile, our geodetic line (as we have already done) as the shortest distance between two points on the surface of a solid of revolution, we find that the geodetics of the cylinder give us one of the simplest of cases. Here it is plain that the geodetics are of three kinds: (1) a series of annuli around the cylinder, that is to say, a system of circles, in planes parallel to one another and at right angles to the axis of the cylinder (Fig. 236, *a*); (2) a series of straight lines parallel to the axis; and (3) a series of spiral curves winding round the wall of the cylinder (\ *b*, *c*). These three systems are all of frequent occurrence, and are all illustrated in the local thickenings of the wall of the cylindrical cells or vessels of plants.
+
+The spiral, or rather helicoid, geodetic is particularly common in cylindrical structures, and is beautifully shewn for instance in the spiral coil which stiffens the tracheal tubes of an insect, or the so-called “tracheides” of a woody stem. A similar

@@ -1,0 +1,17 @@
+:folio: 0492
+:page: 471
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+regular and delicate, with the meshes just as beautifully hexagonal, as in the siliceous shells of the oceanic Radiolaria. This is only another proof (if proof be needed) that the peculiar conformation of these little skeletons is not due to the material of which they are composed, but to the moulding of that material upon an underlying vesicular structure.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 225. *Aulastrum triceros*, Hkl.
+
+Let us next suppose that, upon some such lattice-work as has just been described, another and external layer of cells or vesicles is developed, and that instead of (or perhaps only in addition to) a second hexagonal lattice-work, which might develop concentrically to the first in the boundary-furrows of this new layer of cells, the siliceous matter now tends to be deposited radially, or normally to the surface of the sphere, just in the lines where the external layer of vesicles meet one another, three by three. The result will be that, when the vesicles themselves are removed, a series of radiating spicules will be revealed, directed outwards from each of the angles of the original hexagon; as is seen in Fig. 225. And it may further happen that these radiating skeletal rods are continued at their distal ends into divergent rays, forming a triple fork, and corresponding (after a fashion

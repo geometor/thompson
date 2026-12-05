@@ -1,0 +1,11 @@
+:folio: 0602
+:page: 581
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+curvature is also constantly altering. But in the case of Nautilus, there are other aspects of the phenomenon, which we can illustrate, but only in part, in the following simple manner. Let us imagine a pack of cards, in which we have cut out of each card a similar concave arc of a logarithmic spiral, such as we actually see in the median section of the septum of a Nautilus. Then, while we hold the cards together, foursquare, in the ordinary position of the

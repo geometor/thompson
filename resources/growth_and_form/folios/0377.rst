@@ -1,0 +1,23 @@
+:folio: 0377
+:page: 356
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of the mother-cell: and it will at once follow that our oblique partition, throughout its whole extent, will assume the form of a complex, saddle-shaped or anticlastic surface.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 143. Diagrammatic explanation of S-shaped partition.
+
+Many such cases of partitions with complex or double curvature exist, but they are not always easy of recognition, nor is the particular case where they appear in a *terminal* cell a common one. We may see them, for instance, in the roots (or rhizoids) of Mosses, especially at the point of development of a new rootlet (Fig. 142, C); and again among Mosses, in the “paraphyses” of the male prothalli (e.g. in *Polytrichum*), we find more or less similar partitions (D). They are frequent also among many Fuci, as in the hairs or paraphyses of Fucus itself (B). In *Taonia atomaria*, as figured in Reinke’s memoir on the Dictyotaceae of the Gulf of Naples [#fn389]_, we see, in like manner, *oblique* partitions, which on more careful examination are seen to be curves of double curvature (Fig. 142, A).
+
+The physical cause and origin of these S-shaped partitions is somewhat obscure, but we may attempt a tentative explanation. When we assert a tendency for the cell to divide transversely to its long axis, we are not only stating empirically that the partition tends to appear in a small, rather than a large cross-section of the cell: but we are also implicitly ascribing to the cell a longitudinal *polarity* (Fig. 143, A), and implicitly asserting that it tends to
+
+----
+
+.. [#fn389] **[Note 389]** *Nova Acta K. Leop. Akad.* XI, 1, pl. IV.

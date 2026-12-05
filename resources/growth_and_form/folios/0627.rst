@@ -1,0 +1,20 @@
+:folio: 0627
+:page: 606
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+
+But that this, or something of the kind, does actually occur we can scarcely doubt. For example in the genus Peneroplis, the first portion of the shell consists of a series of chambers arranged in a spiral or nautiloid series; but as age advances the spiral is apt to be modified in various ways [#fn550]_. Sometimes the successive chambers grow rapidly broader, the whole shell becoming fan-shaped. Sometimes the chambers become narrower, till they no longer enfold the earlier chambers but only come in contact each with its immediate predecessor: the result being that the shell straightens out, and (taking into account the earlier spiral portion) may be described as crozier-shaped. Between these extremes of shape, and in regard to other variations of thickness or thinness, roughness or smoothness, and so on, there are innumerable gradations passing one into another and intermixed without regard to geographical distribution:—“wherever Peneroplides abound this wide variation exists, and nothing can be more easy than to pick out a number of striking specimens and give to each a distinctive name, but *in no other way can they be divided into* ‘\ *species.*’ [#fn551]_” Some writers have wondered at the peculiar variability of this particular shell [#fn552]_; but for all we know of the life-history of the Foraminifera, it may well be that a great number of the other forms which we distinguish as separate species and even genera are no more than temporary manifestations of the same variability [#fn553]_.
+
+----
+
+.. [#fn550] **[Note 550]** Cf. Brady, H. B., *Challenger Rep.*, *Foraminifera*, 1884, p. 203, pl. XIII.
+
+.. [#fn551] **[Note 551]** Brady, *op. cit.*, p. 206; Batsch, one of the earliest writers on Foraminifera, had already noticed that this whole series of ear-shaped and crozier-shaped shells was filled in by gradational forms; *Conchylien des Seesandes*, 1791, p. 4, pl. VI, fig. 15\ *a*–\ *f*. See also, in particular, Dreyer, *Peneroplis*; *eine Studie zur biologischen Morphologie und zur Speciesfrage*, Leipzig, 1898; also Eimer und Fickert, Artbildung und Verwandschaft bei den Foraminiferen, *Tübinger zool. Arbeiten*, III, p. 35, 1899.
+
+.. [#fn552] **[Note 552]** Doflein, *Protozoenkunde*, 1911, p. 263; “Was diese Art veranlässt in dieser Weise gelegentlich zu varüren, ist vorläufig noch ganz räthselhaft.”
+
+.. [#fn553] **[Note 553]** In the case of Globigerina, some fourteen species (out of a very much larger number of described forms) were allowed by Brady (in 1884) to be distinct; and this list has been, I believe, rather added to than diminished. But these so-called species depend for the most part on slight differences of degree, differences in the angle of the spiral, in the ratio of magnitude of the segments, or in their area of contact one with another. Moreover with the exception of one or two “dwarf” forms, said to be limited to Arctic and Antarctic waters, there is no principle of geographical distribution to be discerned amongst them. A species found fossil in New Britain turns up in the North Atlantic: a species described from the West Indies is rediscovered at the ice-barrier of the Antarctic.

@@ -1,0 +1,23 @@
+:folio: 0130
+:page: 109
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+somewhere about 26° C. (or say 77° F.), or about the temperature of a warm summer’s day; while it is found, very naturally, to be considerably higher in the case of plants such as the melon or the maize, which are at home in warmer regions that our own.
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 25. Relation of rate of growth to temperature in certain plants. (From Sachs’s data.)
+
+In a large number of physical phenomena, and in a very marked degree in all chemical reactions, it is found that rate of action is affected, and for the most part accelerated, by rise of temperature; and this effect of temperature tends to follow a definite “exponential” law, which holds good within a considerable range of temperature, but is altered or departed from when we pass beyond certain normal limits. The law, as laid down by van’t Hoff for chemical reactions, is, that for an interval of *n* degrees the velocity varies as *x*\ :sup:`n`, *x* being called the “temperature coefficient” [#fn139]_ for the reaction in question.
+
+----
+
+.. [#fn139] **[Note 139]** For various instances of a “temperature coefficient” in physiological processes, see Kanitz, *Zeitschr. f. Elektrochemie*, 1907, p. 707; *Biol. Centralbl.* XXVII, p. 11, 1907; Hertzog, R. O., Temperatureinfluss auf die Entwicklungsgeschwindigkeit der Organismen, *Zeitschr. f. Elektrochemie*, XI, p 820, 1905; Krogh, Quantitative Relation between Temperature and Standard Metabolism, *Int. Zeitschr. f. physik.-chem. Biologie*, I, p. 491, 1914; Pütter, A., Ueber Temperaturkoefficienten, *Zeitschr. f. allgem. Physiol.* XVI, p. 574, 1914. Also Cohen, *Physical Chemistry for Physicians and Biologists* (English edition), 1903; Pike, F. H., and Scott. E. L., The Regulation of the Physico-chemical Condition of the Organism, *American Naturalist*, Jan. 1915, and various papers quoted therein.

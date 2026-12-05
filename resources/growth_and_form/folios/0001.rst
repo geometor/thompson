@@ -1,0 +1,11 @@
+:folio: 0001
+:page: cover
+:language: en
+:book: On Growth and Form (1917)
+:section: Front Cover & Endpapers
+:kind: cover
+:status: transcribed
+
+.. rubric:: Front Binding Cover
+
+Original dark cloth binding cover of the 1917 Cambridge University Press first edition (Marine Biological Laboratory Library copy, Woods Hole, Mass.).

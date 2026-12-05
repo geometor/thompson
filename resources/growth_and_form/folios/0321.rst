@@ -1,0 +1,29 @@
+:folio: 0321
+:page: 300
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+radius of the other sphere; in like manner, make the angle *c′pn* = 60°, cutting the line *cc′* in *c″*; then *c′* will be the centre of the second sphere, and *c″* that of the spherical partition.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 105.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 106.
+
+Whether the partition be or be not a plane surface, it is obvious that its *line of junction* with the rest of the system lies in a plane, and is at right angles to the axis of symmetry. The actual curvature of the partition-wall is easily seen in optical section; but in surface view, the line of junction is *projected* as a plane (Fig. 106), perpendicular to the axis, and this appearance has also helped to lend support and authority to “Sachs’s Rule.”
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 107. Filaments, or chains of cells, in various lower Algae. (A) *Nostoc*; (B) *Anabaena*; (C) *Rivularia*; (D) *Oscillatoria*.
+
+Many spherical cells, such as Protococcus, divide into two equal halves, which are therefore separated by a plane partition. Among the other lower Algae, akin to Protococcus, such as the Nostocs and Oscillatoriae, in which the cells are imbedded in a gelatinous matrix, we find a series of forms such as are represented in Fig. 107. Sometimes the cells are solitary or disunited; sometimes they run in pairs or in rows, separated one from another by flat partitions; and sometimes the conjoined cells are approximately hemispherical, but at other times each half is more than a hemisphere. These various conditions depend,

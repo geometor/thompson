@@ -1,0 +1,29 @@
+:folio: 0449
+:page: 428
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+this phenomenon, still somewhat problematic, the student must consult the text-books of physical and colloid chemistry [#fn436]_.
+
+But, speaking very generally, we may say the appearance of Liesegang’s rings is but a particular and striking case of a more general phenomenon, namely the influence on crystallisation of the presence of foreign bodies or “impurities,” represented in this case by the “gel” or colloid matrix [#fn437]_. Faraday shewed long ago that to the presence of slight impurities might be ascribed the banded structure of ice, of banded quartz or agate, onyx, etc.; and Quincke and Tomlinson have added to our scanty knowledge of the same phenomenon [#fn438]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 205. Liesegang’s Rings. (After Leduc.)
+
+Besides the tendency to rhythmic action, as manifested in Liesegang’s rings, the association of colloid matter with a crystalloid in solution may lead to other well-marked effects. These, according to Professor J. H. Bowman [#fn439]_, may be grouped somewhat as follows: (1) total prevention of crystallisation; (2) suppression of certain of the lines of crystalline growth; (3) extension of the crystal to abnormal proportions, with a tendency for it to become a compound crystal; (4) a curving or gyrating of the crystal or its parts.
+
+----
+
+.. [#fn436] **[Note 436]** Cf. Taylor’s *Chemistry of Colloids*, pp. 146–148, 1915.
+
+.. [#fn437] **[Note 437]** Cf. S. C. Bradford, The Liesegang Phenomenon and Concretionary Structure in Rocks, *Nature*, XCVII, p. 80, 1916; cf. *Sci. Progress*, X, p. 369, 1916.
+
+.. [#fn438] **[Note 438]** Cf. Faraday, On Ice of Irregular Fusibility, *Phil. Trans.*, 1858, p. 228; *Researches in Chemistry, etc.*, 1859, p. 374; Tyndall, *Forms of Water*, p. 178, 1872; Tomlinson, C., On some effects of small Quantities of Foreign Matter on Crystallisation, *Phil. Mag.* (5) XXXI, p. 393, 1891, and other papers.
+
+.. [#fn439] **[Note 439]** A Study in Crystallisation, *J. of Soc. of Chem. Industry*, XXV, p. 143, 1906.

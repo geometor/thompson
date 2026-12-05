@@ -1,17 +1,21 @@
 :layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: On Growth and Form
 :breadcrumb_title: On Growth and Form
+:title: On Growth and Form
 :book_title: On Growth and Form
 :book_subtitle: Sir D'Arcy Wentworth Thompson (Cambridge, 1917)
 :author: Sir D'Arcy Wentworth Thompson
 :year: 1917
+:folios: 0006, 0007, 0010, 0011, 0014
+:folio: 0010
+:kicker: Cambridge University Press · 1917 · 17 Chapters · 824 Folios · 3 Synchronized Tracks
+:description: The complete 1917 Cambridge first edition (xv + 793 pp., 408 figures), assembled directly from 824 archival scans of the Marine Biological Laboratory Woods Hole copy.
 :excerpt: Sir D'Arcy Wentworth Thompson's classic mathematical and physical analysis of biological morphology, scaling laws, surface tension, cellular foams, equiangular spirals, phyllotaxis, bone architecture, and coordinate transformations.
-:kicker: Cambridge University Press · 1917 · 17 Chapters · 3 Synchronized Tracks
-:description: The complete first edition (xv + 793 pp., 408 figures) examining magnitude and scaling, cellular tissues.
 :card_image: _static/figures/fig_nautilus_chambered_spiral.svg
+:media_style: vector
 
 .. _growth-and-form-index:
 
@@ -24,7 +28,7 @@ On Growth and Form
 
    | **Author:** :person:`Sir D'Arcy Wentworth Thompson <thompson>`
    | **First Edition (Cambridge, 1917):** *On Growth and Form*, by D'Arcy Wentworth Thompson, Cambridge: at the University Press, 1917 (xv + 793 pp., 17 chapters, 408 figures).
-   | **Digital Scriptorium Codex:** Synchronized 3-track edition (*English · Summary · Notes*) with 10 theme-adaptive ``.euclid-graphic`` SVG plates curated within the GEOMETOR canon.
+   | **Digital Scriptorium Codex:** Source-first 3-track edition (*English · Summary · Notes*) compiled from 824 archival page scans with 10 theme-adaptive ``.euclid-graphic`` SVG plates.
 
 .. epigraph::
 
@@ -39,10 +43,7 @@ Table of Contents
 
 .. collection::
    :sort: order
-   :docs: ch_01/index, ch_02/index, ch_03/index, ch_04/index, ch_05/index,
-      ch_06/index, ch_07/index, ch_08/index, ch_09/index, ch_10/index,
-      ch_11/index, ch_12/index, ch_13/index, ch_14/index, ch_15/index,
-      ch_16/index, ch_17/index
+   :docs: ch_01/index, ch_02/index, ch_03/index, ch_04/index, ch_05/index, ch_06/index, ch_07/index, ch_08/index, ch_09/index, ch_10/index, ch_11/index, ch_12/index, ch_13/index, ch_14/index, ch_15/index, ch_16/index, ch_17/index
 
 ----
 

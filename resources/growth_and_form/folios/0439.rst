@@ -1,0 +1,23 @@
+:folio: 0439
+:page: 418
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+crux of the difficulty; for they at once bid us enquire whether in nature, external to and antecedent to life, there be not some asymmetry to which we may refer the further propagation or “begetting” of the new asymmetries: or whether in default thereof, we be rigorously confined to the conclusion, from which Japp “saw no escape,” that “at the moment when life first arose, a directive force came into play,—a force of precisely the same character as that which enables the intelligent operator, by the exercise of his will, to select one crystallised enantiomorph and reject its asymmetric opposite [#fn417]_.”
+
+Observe that it is only the first beginnings of chemical asymmetry that we need to discover; for when asymmetry is once manifested, it is not disputed that it will continue “to beget asymmetry.” A plausible suggestion is now at hand, which if it be confirmed and extended will supply or at least sufficiently illustrate the kind of explanation which is required [#fn418]_.
+
+We know in the first place that in cases where ordinary non-polarised light acts upon a chemical substance, the amount of chemical action is proportionate to the amount of light absorbed. We know in the second place [#fn419]_, in certain cases, that light circularly polarised is absorbed in different amounts by the right-handed or left-handed varieties, as the case may be, of an asymmetric substance. And thirdly, we know that a portion of the light which comes to us from the sun is already plane-polarised light, which becomes in part circularly polarised, by reflection (according to Jamin) at the surface of the sea, and then rotated in a particular direction under the influence of terrestrial magnetism. We only require to be assured that the relation between absorption of light and chemical activity will continue to hold good in the case of circularly polarised light; that is to say
+
+----
+
+.. [#fn417] **[Note 417]** In accordance with Emil Fischer’s conception of “asymmetric synthesis,” it is now held to be more likely that the process is synthetic than analytic: more likely, that is to say, that the plant builds up from the first one asymmetric body to the exclusion of the other, than that it “selects” or “picks out” (as Japp supposed) the right-handed or the left-handed molecules from an original, optically inactive, mixture of the two; cf. A. McKenzie, Studies in Asymmetric Synthesis, *Journ. Chem. Soc.* (Trans.), LXXXV, p. 1249, 1904.
+
+.. [#fn418] **[Note 418]** See for a fuller discussion, Hans Przibram, *Vitalität*, 1913, Kap. iv, Stoffwechsel (Assimilation und Katalyse).
+
+.. [#fn419] **[Note 419]** Cf. Cotton, *Ann. de Chim. et de Phys.* (7), VIII, pp. 347–432 (cf. p. 373), 1896.

@@ -1,0 +1,30 @@
+:folio: 0096
+:page: 75
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+According to His [#fn104]_, the following are the mean lengths of the unborn human embryo, from month to month.
+
+.. code-block:: text
+
+    Months          0   1    2    3    4    5    6    7    8    9      10
+                                                                     (Birth)
+    Length in mm.   0  7·5   40   84  162  275  352  402  443  472   490–500
+    Increment per
+      month in mm.  —  7·5  32·5  44   78  113   77   50   41   29    18–28
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 8. Mean monthly increments of length or stature of child (in cms.).
+
+These data link on very well to those of Rüssow, which we have just considered, and (though His’s measurements for the pre-natal months are more detailed than are those of Rüssow for the first year of post-natal life) we may draw a continuous curve of growth (Fig. 7) and curve of acceleration of growth (Fig. 8) for the combined periods. It will at once be seen that there is a “point of inflection” somewhere about the fifth month of intra-uterine life [#fn105]_: up to that date growth proceeds with a continually increasing
+
+----
+
+.. [#fn104] **[Note 104]** *Unsere Körperform*, Leipzig, 1874.
+
+.. [#fn105] **[Note 105]** No such point of inflection appears in the curve of weight according to C. M. Jackson’s data (On the Prenatal Growth of the Human Body, etc., *Amer. Journ. of Anat.* IX, 1009, pp. 126, 156), nor in those quoted by him from Ahlfeld, Fehling and others. But it is plain that the very rapid increase of the monthly weights, approximately in the ratio of the cubes of the corresponding lengths, would tend to conceal any such breach of continuity, unless it happened to be very marked indeed. Moreover in the case of Jackson’s data (and probably also in the others) the actual age of the embryos was not determined, but was estimated from their lengths. The following is Jackson’s estimate of average weights at intervals of a lunar month: Months 0 1 2 3 4 5 6 7 8 9 10 Wt in gms. ·0 ·04 3 36 120 330 600 1000 1500 2200 3200

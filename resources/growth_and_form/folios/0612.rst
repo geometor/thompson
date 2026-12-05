@@ -1,0 +1,23 @@
+:folio: 0612
+:page: 591
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+is obviously forthcoming in the foraminiferal, but not at all in the radiolarian, shell. Our second fundamental condition of the production of a logarithmic spiral is that each successive increment shall be so posited and so conformed that its addition to the system leaves the form of the whole system unchanged. We have now to enquire into this latter condition; and to determine whether the successive increments, or successive chambers, of the foraminiferal shell actually constitute *gnomons* to the entire structure.
+
+It is obvious enough that the spiral shells of the Foraminifera closely resemble true logarithmic spirals. Indeed so precisely do the minute shells of many Foraminifera repeat or simulate the spiral shells of Nautilus and its allies that to the naturalists of the early nineteenth century they were known as the *Céphalopodes microscopiques* [#fn543]_, until Dujardin shewed that their little bodies comprised no complex anatomy of organs, but consisted merely of that slime-like organic matter which he taught us to call “sarcode,” and which we learned afterwards from Schwann to speak of as “protoplasm.”
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 309. *Nummulina antiquior*, R. and V. (After V. von Möller.)
+
+One striking difference, however, is apparent between the shell of Nautilus and the little nautiloid or rotaline shells of the Foraminifera: namely that the septa in these latter, and in all other
+
+----
+
+.. [#fn543] **[Note 543]** Cf. D’Orbigny, Alc., Tableau méthodique de la classe des Céphalopodes, *Ann. des Sci. Nat.* (1), VII, pp. 245–315, 1826; Dujardin. Félix, Observations nouvelles sur les prétendus Céphalopodes microscopiques, *ibid.* (2), III, pp. 108, 109, 312–315, 1835; Recherches sur les organismes inférieurs, *ibid.* IV, pp. 343–377, 1835, etc.

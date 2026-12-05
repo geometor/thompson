@@ -1,0 +1,31 @@
+:folio: 0220
+:page: 199
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+important forces, capillary and electrical, which play an essential part in the dynamics of the cell. Even in the thickened, largely solidified cellulose wall of the plant-cell, apart from the mechanical resistances which it affords, the osmotic forces developed in connection with it are of essential importance.
+
+But if the cell acts, after this fashion, as a whole, each part interacting of necessity with the rest, the same is certainly true of the entire multicellular organism: as Schwann said of old, in very precise and adequate words, “the whole organism subsists only by means of the *reciprocal action* of the single elementary parts [#fn256]_.”
+
+As Wilson says again, “the physiological autonomy of the individual cell falls into the background ... and the apparently composite character which the multicellular organism may exhibit is owing to a secondary distribution of its energies among local centres of action [#fn257]_.”
+
+It is here that the homology breaks down which is so often drawn, and overdrawn, between the unicellular organism and the individual cell of the metazoon [#fn258]_.
+
+Whitman, Adam Sedgwick [#fn259]_, and others have lost no opportunity of warning us against a too literal acceptation of the cell-theory, against the view that the multicellular organism is a colony (or, as Haeckel called it (in the case of the plant), a “republic”) of independent units of life [#fn260]_. As Goethe said long ago, “Das lebendige ist zwar in Elemente
+
+----
+
+.. [#fn256] **[Note 256]** *Theory of Cells*, p. 191.
+
+.. [#fn257] **[Note 257]** *The Cell in Development*, etc. p. 59; cf. pp. 388, 413.
+
+.. [#fn258] **[Note 258]** E.g. Brücke, *Elementarorganismen*, p. 387: “Wir müssen in der Zelle einen kleinen Thierleib sehen, und dürfen die Analogien, welche zwischen ihr und den kleinsten Thierformen existiren, niemals aus den Augen lassen.”
+
+.. [#fn259] **[Note 259]** Whitman, C. O., The Inadequacy of the Cell-theory, *Journ. of Morphol.* VIII, pp. 639–658, 1893; Sedgwick, A., On the Inadequacy of the Cellular Theory of Development, *Q.J.M.S.* XXXVII, pp. 87–101, 1895, XXXVIII, pp. 331–337, 1896. Cf. Bourne, G. C., A Criticism of the Cell-theory; being an answer to Mr Sedgwick’s article, etc., *ibid.* XXXVIII, pp. 137–174, 1896.
+
+.. [#fn260] **[Note 260]** Cf. Hertwig, O., *Die Zelle und die Gewebe*, 1893, p. 1; “Die Zellen, in welche der Anatom die pflanzlichen und thierischen Organismen zerlegt, sind die Träger der Lebensfunktionen; sie sind, wie Virchow sich ausgedrückt hat, die ‘Lebenseinheiten.’ Von diesem Gesichtspunkt aus betrachtet, erscheint der Gesammtlebensprocess eines zusammengesetzten Organismus nichts Anderes zu sein als das höchst verwickelte Resultat der einzelnen Lebensprocesse seiner zahlreichen, verschieden functionirenden Zellen.”

@@ -1,0 +1,6 @@
+:folio: 0814
+:page: 793
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0814.png`` (leaf ``n813``, printed p. 793): Index page starting at ``Wilson, E. B.``. Concludes the 1917 Cambridge Index with the printer's colophon (``CAMBRIDGE: PRINTED BY J. B. PEACE, M.A., AT THE UNIVERSITY PRESS``) and MBL Woods Hole Library stamp.

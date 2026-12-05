@@ -1,0 +1,6 @@
+:folio: 0060
+:page: 39
+:kind: body
+:unit: ch_02
+
+Archival scan ``0060.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n59``, printed p. 39) — *Chapter II: On Magnitude*. 1917 source illustrations on this folio: Fig. 2. Authorial footnote(s) transcribed on this folio: Note 65, Note 66.
