@@ -3,6 +3,8 @@
 :breadcrumb_title: Summary
 :order: 14
 :tracks: English: index | Summary: summary | Notes: notes
+:folio: 0656
+:folios: 0656, 0657, 0658, 0659, 0660, 0661, 0662, 0663, 0664, 0665, 0666, 0667, 0668, 0669, 0670, 0671, 0672
 
 .. _growth-and-form-ch_14-summary:
 .. _growth-and-form-unit-4-phyllotaxis-summary:

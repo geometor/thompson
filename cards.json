@@ -2072,12 +2072,13 @@
       "url": "https://geometor.github.io/thompson/growth_and_form/",
       "subtitle": "Sir D’Arcy Wentworth Thompson (Cambridge, 1917)",
       "kicker": "GEOMETOR • thompson",
-      "hero_kicker": "Cambridge University Press · 1917 · 17 Chapters · 3 Synchronized Tracks",
-      "description": "The complete first edition (xv + 793 pp., 408 figures) examining magnitude and scaling, cellular tissues.",
+      "hero_kicker": "Cambridge University Press · 1917 · 17 Chapters · 824 Folios · 3 Synchronized Tracks",
+      "description": "The complete 1917 Cambridge first edition (xv + 793 pp., 408 figures), assembled directly from 824 archival scans of the Marine Biological Laboratory Woods Hole copy.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
       "image": "https://geometor.github.io/thompson/_static/figures/fig_nautilus_chambered_spiral.svg",
       "image_alt": "On Growth and Form",
+      "media_style": "vector",
       "facets": {
         "author": "Sir D’Arcy Wentworth Thompson",
         "year": "1917",
@@ -3013,6 +3014,18 @@
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
       "image_alt": "Log"
     },
+    "modules/api/geometor/thompson/assemble/index": {
+      "id": "modules/api/geometor/thompson/assemble/index",
+      "docname": "modules/api/geometor/thompson/assemble/index",
+      "type": "article",
+      "title": "geometor.thompson.assemble",
+      "url": "https://geometor.github.io/thompson/modules/api/geometor/thompson/assemble/",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Deterministic source-first Book Codex assembler for Thompson’s On Growth and Form (1917).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "geometor.thompson.assemble"
+    },
     "modules/api/geometor/thompson/cli/index": {
       "id": "modules/api/geometor/thompson/cli/index",
       "docname": "modules/api/geometor/thompson/cli/index",
@@ -3092,7 +3105,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/thompson/sources/",
       "kicker": "GEOMETOR • thompson",
-      "description": "On Growth and Form is transcribed directly from Public Domain archival scans indexed in resources/growth_and_form/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description": "On Growth and Form (Cambridge University Press, First Edition, 1917) is compiled deterministically from visually verified archival page scans of the Marine Biological Laboratory Library copy (Woods Hole, Mass., Internet Archive…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
       "image_alt": "Sources",
@@ -3100,17 +3113,46 @@
         "sources"
       ]
     },
+    "sources/thompson-1917-mbl-ia": {
+      "id": "sources/thompson-1917-mbl-ia",
+      "docname": "sources/thompson-1917-mbl-ia",
+      "type": "source_record",
+      "title": "On Growth and Form — 1917 Marine Biological Laboratory Archival Witness",
+      "url": "https://geometor.github.io/thompson/sources/thompson-1917-mbl-ia.html",
+      "kicker": "GEOMETOR • thompson",
+      "description": "Archival first-edition scan witness of Sir D’Arcy Wentworth Thompson’s On Growth and Form (Cambridge: At the University Press, 1917) from the Marine Biological Laboratory Library, Woods Hole, Mass.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
+      "image_alt": "On Growth and Form — 1917 Marine Biological Laboratory Archival Witness",
+      "facets": {
+        "author": "Sir D’Arcy Wentworth Thompson",
+        "year": "1917",
+        "year_sort": 1917,
+        "year_display": "1917",
+        "era": "Archival Facsimile (Marine Biological Laboratory Library)",
+        "site_url": "https://archive.org/details/ongrowthform1917thom",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "thompson:1917"
+      },
+      "labels": [
+        "source-thompson-1917-mbl-ia"
+      ]
+    },
     "sources/thompson-1917-pg55264": {
       "id": "sources/thompson-1917-pg55264",
       "docname": "sources/thompson-1917-pg55264",
       "type": "source_record",
-      "title": "On Growth and Form (1st ed., 1917)",
+      "title": "On Growth and Form (1st ed., 1917 — Project Gutenberg #55264)",
       "url": "https://geometor.github.io/thompson/sources/thompson-1917-pg55264.html",
       "kicker": "GEOMETOR • thompson",
       "description": "1917 Cambridge 1st edition text via Project Gutenberg #55264.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
-      "image_alt": "On Growth and Form (1st ed., 1917)",
+      "image_alt": "On Growth and Form (1st ed., 1917 — Project Gutenberg #55264)",
       "facets": {
         "author": "D’Arcy Wentworth Thompson",
         "year": "1917",
@@ -3123,7 +3165,7 @@
         ]
       },
       "bib": {
-        "citation_key": "thompson_1917_pg55264"
+        "citation_key": "thompson:1917"
       },
       "labels": [
         "source-thompson-1917-pg55264"
@@ -3402,6 +3444,7 @@
     "person-turing": "growth_and_form/people/turing",
     "growth-and-form-summary": "growth_and_form/summary",
     "sources": "sources/index",
+    "source-thompson-1917-mbl-ia": "sources/thompson-1917-mbl-ia",
     "source-thompson-1917-pg55264": "sources/thompson-1917-pg55264",
     "usage": "usage/index"
   }

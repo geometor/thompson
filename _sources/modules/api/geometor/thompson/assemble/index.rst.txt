@@ -1,0 +1,96 @@
+geometor.thompson.assemble
+==========================
+
+.. py:module:: geometor.thompson.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Thompson's *On Growth and Form* (1917).
+
+   Assembles 100% of the Book Codex reading tracks under ``docsrc/growth_and_form/`` directly from
+   ``resources/growth_and_form/`` on every ``publish assemble`` invocation:
+
+   - Book Root ``.. collection::`` container compiled declaratively from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - Book Root analytical synopsis compiled from ``summaries/index.rst``
+   - All 17 chapters (``ch_01``–``ch_17``, covering the Stephen Hales epigraph, Prefatory Note,
+     Aquinas/Newton/Jellett epigraphs, Chapters I–XVII, and Epilogue across 783 treatise folios
+     within the complete 824-scan witness) compiled across 3 synchronized tracks:
+
+     - ``index.rst`` (de-paginated verbatim 1917 Cambridge first-edition prose compiled directly
+       from ``folios/<NNNN>.rst``, seamlessly healing cross-folio paragraphs, split italics, and
+       floating full-page tables/plates, preserving all 10 calibrated ``.euclid-graphic`` SVG
+       plates wired at the folio layer, and collecting all 663 authorial endnotes in reference order)
+     - ``summary.rst`` (analytical synopsis compiled from ``summaries/<slug>.rst``)
+     - ``notes.rst`` (scholarly commentary & concordance loci compiled from ``notes/<slug>.rst``
+       plus a deterministic **Archival Folio Provenance** table linking every folio to Internet
+       Archive ``ongrowthform1917thom`` and GitHub witness files)
+
+   Usage::
+
+       python -m geometor.thompson.assemble --check
+       python -m geometor.thompson.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.thompson.assemble.EDITION_SLUG
+   geometor.thompson.assemble.BOOK_DOCSRC
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.thompson.assemble.default_repo_root
+   geometor.thompson.assemble.compile_unit_en_body
+   geometor.thompson.assemble.assemble_edition
+   geometor.thompson.assemble.assemble_all
+   geometor.thompson.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'growth_and_form'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'growth_and_form'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/thompson`` repository.
+
+
+.. py:function:: compile_unit_en_body(unit: dict[str, Any], folios_dir: pathlib.Path) -> tuple[str, list[str]]
+
+   Compile de-paginated 1917 English RST body for one chapter unit from ``folios/<NNNN>.rst``.
+
+   Returns ``(body_rst, rubric_footnote_refs)`` where ``rubric_footnote_refs`` holds any
+   authorial footnote markers (such as ``[#fn641]_`` on Chapter XVII) carried by a stripped
+   chapter-opening rubric.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble ``docsrc/growth_and_form/`` deterministically from archival folios.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/thompson``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.thompson.assemble``.
+
+

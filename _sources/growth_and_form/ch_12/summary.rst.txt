@@ -3,6 +3,8 @@
 :breadcrumb_title: Summary
 :order: 12
 :tracks: English: index | Summary: summary | Notes: notes
+:folio: 0608
+:folios: 0608, 0609, 0610, 0611, 0612, 0613, 0614, 0615, 0616, 0617, 0618, 0619, 0620, 0621, 0622, 0623, 0624, 0625, 0626, 0627, 0628, 0629, 0630, 0631, 0632
 
 .. _growth-and-form-ch_12-summary:
 
