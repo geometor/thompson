@@ -1,0 +1,6 @@
+:folio: 0011
+:page: iv
+:kind: frontmatter
+:unit: ch_01
+
+Visually inspected scan ``0011.png`` (leaf ``n10``, title page verso p. [iv]): epigraph from Stephen Hales, *Vegetable Staticks* (1727), p. 318, 1738, facing the opening of the Prefatory Note on p. [v]. Assembled at the opening of ``ch_01``.

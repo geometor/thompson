@@ -1,0 +1,11 @@
+:folio: 0105
+:page: 84
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the little larva frees itself from the egg; there is a retardation of growth about ten days later, when the external gills disappear; and finally, the complete metamorphosis, with the loss of the tail, the growth of the legs and the cessation of branchial respiration, is accompanied by a loss of weight amounting to wellnigh half the weight of the full-grown larva.

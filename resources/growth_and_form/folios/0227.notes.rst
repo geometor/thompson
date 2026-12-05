@@ -1,0 +1,6 @@
+:folio: 0227
+:page: 206
+:kind: body
+:unit: ch_05
+
+Archival scan ``0227.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n226``, printed p. 206) — *Chapter V: The Forms of Cells*.

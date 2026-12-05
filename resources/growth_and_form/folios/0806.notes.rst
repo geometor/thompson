@@ -1,0 +1,6 @@
+:folio: 0806
+:page: 785
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0806.png`` (leaf ``n805``, printed p. 785): Index page starting at ``Gadow, H. F.``.

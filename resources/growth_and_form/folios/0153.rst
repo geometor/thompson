@@ -1,0 +1,26 @@
+:folio: 0153
+:page: 132
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+This very important, and perhaps even fundamental phenomenon of growth would seem to have been first recognised by Professor Chodat of Geneva, as we are told by his pupil Monnier [#fn168]_. “On peut bien, ainsi que M. Chodat l’a proposé, considérer l’accroissement comme une réaction chimique complexe, dans laquelle le catalysateur est la cellule vivante, et les corps en présence sont l’eau, les sels, et l’acide carbonique.”
+
+Very soon afterwards a similar suggestion was made by Loeb [#fn169]_, in connection with the synthesis of *nuclein* or nuclear protoplasm; for he remarked that, as in an autocatalysed chemical reaction, the velocity of the synthesis increases during the initial stage of cell-division in proportion to the amount of nuclear matter already synthesised. In other words, one of the products of the reaction, i.e. one of the constituents of the nucleus, accelerates the production of nuclear from cytoplasmic material.
+
+The phenomenon of autocatalysis is by no means confined to living or protoplasmic chemistry, but at the same time it is characteristically, and apparently constantly, associated therewith. And it would seem that to it we may ascribe a considerable part of the difference between the growth of the organism and the simpler growth of the crystal [#fn170]_: the fact, for instance, that the cell can grow in a very low concentration of its nutritive solution, while the crystal grows only in a supersaturated one; and the fundamental fact that the nutritive solution need only contain the more or less raw materials of the complex constituents of the cell, while the crystal grows only in a solution of its own actual substance [#fn171]_.
+
+As F. F. Blackman has pointed out, the multiplication of an organism, for instance the prodigiously rapid increase of a bacterium,
+
+----
+
+.. [#fn168] **[Note 168]** Monnier, A., Les matières minérales, et la loi d’accroissement des Végétaux, *Publ. de l’Inst. de Bot. de l’Univ. de Genève* (7), III, 1905. Cf. Robertson, On the Normal Rate of Growth of an Individual, and its Biochemical Significance, *Arch. f. Entw. Mech.* XXV, pp. 581–614, XXVI, pp. 108–118, 1908; Wolfgang Ostwald, *Die zeitlichen Eigenschaften der Entwickelungsvorgänge*, 1908; Hatai, S., Interpretation of Growth-curves from a Dynamical Standpoint, *Anat. Record*, V, p. 373, 1911.
+
+.. [#fn169] **[Note 169]** *Biochem. Zeitschr.* II, 1906, p. 34.
+
+.. [#fn170] **[Note 170]** Even a crystal may be said, in a sense, to display “autocatalysis”: for the bigger its surface becomes, the more rapidly does the mass go on increasing.
+
+.. [#fn171] **[Note 171]** Cf. Loeb, The Stimulation of Growth, *Science*, May 14, 1915.

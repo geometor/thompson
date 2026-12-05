@@ -1,0 +1,6 @@
+:folio: 0816
+:page: adv_1
+:kind: backmatter
+:unit: backmatter
+
+Visually inspected scan ``0816.png`` (leaf ``n815``, publisher's catalogue p. 1): 1917 Cambridge University Press biological catalogue bound at rear (Assheton through Bateson).

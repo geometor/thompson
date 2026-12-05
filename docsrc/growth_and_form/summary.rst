@@ -2,6 +2,8 @@
 :type: summary
 :breadcrumb_title: Summary
 :order: 1
+:folio: 0010
+:folios: 0006, 0007, 0010, 0011, 0014
 
 .. _growth-and-form-summary:
 

@@ -1,0 +1,25 @@
+:folio: 0370
+:page: 349
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of the case, it constitutes precisely one-quarter of a cylinder. Our plane transverse partition, wherever it was placed, had always the same area, viz. *a*\ :sup:`2`; and it is obvious that a cylindrical wall, if it cut off a small corner, may be much less than this. We want, accordingly, to determine what is the particular volume which might be partitioned off with equal economy of wall-space in one way as the other, that is to say, what area of cylindrical wall would be neither more nor less than the area *a*\ :sup:`2`. The calculation is very easy.
+
+The *surface-area* of a cylinder of length *a* is 2π\ *r* ⋅ *a*, and that of our quarter-cylinder is, therefore, *a* ⋅ π\ *r*\ /2; and this being, by hypothesis, = *a*\ :sup:`2`, we have *a* = π\ *r*\ /2, or *r* = 2\ *a*\ /π.
+
+The *volume* of a cylinder, of length *a*, is *a*\ π\ *r*\ :sup:`2`, and that of our quarter-cylinder is (\ *a* ⋅ π\ *r*\ :sup:`2`)/4, which (by substituting the value of *r*) is equal to (\ *a*\ :sup:`3`)/π.
+
+Now precisely this same volume is, obviously, shut off by a transverse partition of area *a*\ :sup:`2`, if the third side of the rectangular space be equal to *a*\ /π. And this fraction, if we take *a* = 1, is equal to 0·318..., or rather less than one-third. And, as we have just seen, the radius, or side, of the corresponding quarter-cylinder will be twice that fraction, or equal to ·636 times the side of the cubical cell.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 137.
+
+If then, in the process of division of a cubical cell, it so divide that the two portions be not equal in volume but that one portion by anything less than about three-tenths of the whole, or three-sevenths of the other portion, there will be a tendency for the cell to divide, not by means of a plane transverse partition, but by means of a curved, cylindrical wall cutting off one corner of the original cell; and the part so cut off will be one-quarter of a cylinder.
+
+By a similar calculation we can shew that a *spherical* wall, cutting off one solid angle of the cube, and constituting an octant of a sphere, would likewise be of less area than a plane partition as soon as the volume to be enclosed was not greater than about

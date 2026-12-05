@@ -1,0 +1,6 @@
+:folio: 0009
+:page: xvi
+:kind: frontmatter
+:unit: ch_01
+
+Visually verified scan ``0009.png`` (leaf ``n8``, verso of misbound p. ``xv``): the three programmatic epigraphs from St. Thomas Aquinas (*De Potentia Dei*, Q. iii, a. 11), Sir Isaac Newton (Preface to the *Principia*), and J. H. Jellett (*Brit. Assoc. Address*, 1874). Canonically stands on p. [xvi] immediately facing Chapter I (p. 1); assembled into ``ch_01`` in canonical reading order.

@@ -1,0 +1,19 @@
+:folio: 0767
+:page: 746
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+curved orthogonal system in Fig. 2, we at once obtain a very fair representation of an allied genus, belonging to a different family of amphipods, namely *Stegocephalus*. As we proceed further from our type our co-ordinates will require greater deformation, and the resultant figure will usually be somewhat less accurate. In Fig. 3 I show a network, to which, if we transfer our diagram of *Harpinia* or of *Stegocephalus*, we shall obtain a tolerable representation of the aberrant genus *Hyperia*, with its narrow abdomen, its reduced pleural lappets, its great eyes, and its inflated head.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig 370. 1. *Harpinia plumosa* Kr. 2. *Stegocephalus inflatus* Kr. 3. *Hyperia galba*.
+
+.. rubric:: * * *
+
+The hydroid zoophytes constitute a “polymorphic” group, within which a vast number of species have already been distinguished; and the labours of the systematic naturalist are constantly adding to the number. The specific distinctions are for the most part based, not upon characters directly presented

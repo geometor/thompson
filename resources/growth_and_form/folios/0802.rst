@@ -1,0 +1,129 @@
+:folio: 0802
+:page: 781
+:language: en
+:book: On Growth and Form (1917)
+:unit: index
+:section: Index
+:kind: backmatter
+:status: transcribed
+
+.. rubric:: Index (p. 781)
+
+| Babak, E., 32
+| Babirussa, teeth of, 634
+| Baboon, skull of, 771
+| Bacillus, 39;
+| B. ramosus, 133
+| Bacon, Lord, 4, 5, 51, 53, 131, 656, 716
+| Bacteria, 245, 250
+| Baer, K. E., von, 3, 55, 57, 155
+| Balancement, 714, 776
+| Balfour, F. M., 57, 348
+| Baltzer, Fr., 327
+| Bamboo, growth of, 77
+| Barclay, J., 334
+| Barfurth, D., 85
+| Barlow, W., 202
+| Barratt, J. O. W., 285
+| Bartholinus, E., 329
+| Bashforth, Fr., 663
+| Bast-fibres, strength of, 679
+| Baster, Job, 138
+| Bateson, W., 104, 431
+| Bather, F. A., 578
+| Batsch, A. J. G. K., 606
+| Baudrimont, A., and St Ange, 124
+| Baumann and Roos, 136
+| Bayliss, W. M., 135, 277
+| Beads or globules, 234
+| Beak, shape of, 632
+| Beal, W. J., 643
+| Beam, loaded, 674
+| Bee’s cell, 327, 779
+| Begonia, 412, 733
+| Beisa antelope, horns of, 616, 621
+| Bellerophon, 550
+| Bénard, H., 259, 319, 448, 590
+| Bending moments, 19, 677, 696
+| Beneden, Ed. van, 153, 170, 198
+| Bergson, H., 7, 103, 251, 611, 721
+| Bernard, Claude, 2, 13, 127
+| Bernoulli, James, 580;
+| John, 30, 54
+| Berthold, G., 8, 234, 298, 306, 322, 346, 351, 357, 358, 372, 399
+| Bethe, A., 276
+| Bialaszewicz, K., 114, 125
+| Biedermann, W., 431
+| Bilharzia, egg of, 656
+| Binuclearity, 286
+| Biocrystallisation, 454
+| Biogenetisches Grundgesetz, 608
+| Biometrics, 78
+| Bird, flight of, 24;
+| form of, 673
+| Bisection of solids, 352, etc.
+| Bishop, John 31
+| Bivalve shells, 561
+| Bjerknes, V. 186
+| Blackman, F. F. 108, 110, 114, 124, 131, 132
+| Blackwall, J. 234
+| Blake, J. F. 536, 547, 553, 578, 583, 728
+| Blastosphere, 56, 344
+| Blood-corpuscles, form of, 270;
+| size of, 36
+| Blood-vessels, 665
+| Boas, Fr., 79
+| Bodo, 230, 269
+| Boerhaave, Hermann, 380
+| Bonanni, F., 318
+| Bone, 425, 435;
+| repair of, 687;
+| structure of, 673, 680
+| Bonnet, Ch., 108, 138, 334, 635
+| Borelli, J. A., 8, 27, 29, 318, 677, 690
+| Bosanquet, B., 5
+| Boscovich, Father R. J., S.J., 8
+| Bose, J. C., 87
+| Bostryx, 502
+| Bottazzi, F., 127
+| Bottomley, J. T., 135
+| Boubée, N., 529
+| Bourgery, J. M., 683
+| Bourne, G. C., 199
+| Bourrelet, Plateau’s, 297, 339, 446, 470, 477
+| Boveri, Th., 38, 147, 170, 198
+| Bowditch, H. P., 61, 79
+| Bower, F. O., 406
+| Bowman, J. H., 428
+| Boyd, R., 61
+| Boys, C. V., 233
+| Brachiopods, 561, 568, 577
+| Bradford, S. C., 428
+| Brady, H. B., 255, 606
+| Brain, growth of, 89;
+| weight of, 90
+| Branchipus, 128, 342
+| Brandt, K., 459, 482
+| Brauer, A., 180
+| Braun, A., 636
+| Bravais, L. and A., 202, 502, 636
+| Bredig, G., 178
+| Brewster, Sir D., 209, 337, 350, 431
+| Bridge, T. W., 671
+| Bridge construction, 18, 691
+| Brine shrimps, 127
+| Brooke, Sir V., 614, 624, 628, 631
+| Browne, Sir T., 324, 329, 480, 650, 652, 733
+| Brownian movement, 45, 279, 421
+| Brücke, C., 160, 199
+| Buccinum, 520, 527
+| Buch, Leopold von, 528, 583
+| Buchner, Hans, 133
+| Budding, 213, 399
+| Buffon, on the bee’s cell, 333
+| Bühle, C. A., 653
+| Bulimus, 549, 556
+| Burnet, J., 509
+| Bütschli, O., 165, 170, 171, 204, 432, 434, 458, 492
+| Büttel-Reepen, H. von, 332
+| Byk, A., 419

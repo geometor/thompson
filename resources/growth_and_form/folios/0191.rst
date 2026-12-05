@@ -1,0 +1,23 @@
+:folio: 0191
+:page: 170
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+fashion of a magnetic or “paramagnetic” body, arrange themselves in an orderly way between the two poles of the field of force, cling to one another as it were in threads [#fn225]_, and are only prevented by the friction of the surrounding medium from approaching and congregating around the adjacent poles.
+
+As the field of force strengthens, the more will the lines of force be drawn in towards the interpolar axis, and the less evident will be those remoter lines which constitute the terminal, or extrapolar, asters: a clear space, free from materialised lines of force, may thus tend to be set up on either side of the spindle, the so-called “Bütschli space” of the histologists [#fn226]_. On the other hand, the lines of force constituting the spindle will be less concentrated if they find a path of less resistance at the periphery of the cell: as happens, in our experiment of the iron-filings, when we encircle the field of force with an iron ring. On this principle, the differences observed between cells in which the spindle is well developed and the asters small, and others in which the spindle is weak and the asters enormously developed, can be easily explained by variations in the potential of the field, the large, conspicuous asters being probably correlated with a marked permeability of the surface of the cell.
+
+The visible field of force, though often called the “nuclear spindle,” is formed outside of, but usually near to, the nucleus. Let us look a little more closely into the structure of this body, and into the changes which it presently undergoes.
+
+Within its spherical outline (Fig. 42), it contains an “alveolar”
+
+----
+
+.. [#fn225] **[Note 225]** Whence the name “mitosis” (Greek μίτος, a thread), applied first by Flemming to the whole phenomenon. Kollmann (\ *Biol. Centralbl.* II, p. 107, 1882) called it *divisio per fila*, or *divisio laqueis implicata*. Many of the earlier students, such as Van Beneden (Rech. sur la maturation de l’œuf, *Arch. de Biol.* IV, 1883), and Hermann (Zur Lehre v. d. Entstehung d. karyokinetischen Spindel, *Arch. f. mikrosk. Anat.* XXXVII, 1891) thought they recognised actual muscular threads, drawing the nuclear material asunder towards the respective foci or poles; and some such view was long maintained by other writers, Boveri, Heidenhain, Flemming, R. Hertwig, and many more. In fact, the existence of contractile threads, or the ascription to the spindle rather than to the poles or centrosomes of the active forces concerned in nuclear division, formed the main tenet of all those who declined to go beyond the “contractile properties of protoplasm” for an explanation of the phenomenon. (Cf. also J. W. Jenkinson, *Q. J. M. S.* XLVIII, p. 471, 1904.)
+
+.. [#fn226] **[Note 226]** Cf. Bütschli, O., Ueber die künstliche Nachahmung der karyokinetischen Figur, *Verh. Med. Nat. Ver. Heidelberg*, V, pp. 28–41 (1892), 1897.

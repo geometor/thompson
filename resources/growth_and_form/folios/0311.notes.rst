@@ -1,0 +1,6 @@
+:folio: 0311
+:page: 290
+:kind: body
+:unit: ch_06
+
+Archival scan ``0311.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n310``, printed p. 290) — *Chapter VI: A Note on Adsorption*. 1917 source illustrations on this folio: Fig. 98.

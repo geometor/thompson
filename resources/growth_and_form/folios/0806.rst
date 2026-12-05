@@ -1,0 +1,128 @@
+:folio: 0806
+:page: 785
+:language: en
+:book: On Growth and Form (1917)
+:unit: index
+:section: Index
+:kind: backmatter
+:status: transcribed
+
+.. rubric:: Index (p. 785)
+
+| Gadow, H. F., 628
+| Galathea, 273
+| Galen, 3, 465, 656
+| Galileo, 8, 19, 28, 562, 677, 720
+| Gallardo, A., 163
+| Galloway, Principal, 672
+| Gamble, F. A., 458
+| Ganglion-cells, size of, 37
+| Gans, R., 46
+| Garden of Cyrus, 324, 329
+| Gastrula, 344
+| Gauss, K. F., 207, 278, 723
+| Gebhardt, W., 430, 683
+| Gelatination, water of, 203
+| Generating curves and spirals, 526, 561, 615, 637, 641
+| Geodetics, 440, 488
+| Geoffroy St Hilaire, Et. de, 714
+| Geotropism, 211
+| Gerassimow, J. J., 35
+| Gerdy, P. N., 491
+| Geryon, 744
+| Gestaltungskraft, 485
+| Giard, A., 156
+| Gilmore, C. W., 707
+| Giraffe, 705, 730, 738
+| Girardia, 321, 408
+| Glaisher, J., 250
+| Glassblowing, 238, 737
+| Gley, E., 135, 136
+| Globigerina, 214, 234, 440, 495, 589, 602, 604, 606
+| Gnomon, 509, 515, 591
+| Goat, horns of, 613
+| Goat moth, wings of, 430
+| Goebel, K., 321, 397, 408
+| Goethe, 20, 38, 199, 714, 719
+| Golden Mean, 511, 643, 649
+| Goldschmidt, R., 286
+| Goniatites, 550, 728
+| Gonothyraea, 747
+| Goodsir, John, 156, 196, 580
+| Gottlieb, H., 699
+| Gourd, form of, 737
+| Grabau, A. H., 531, 539, 550
+| Graham, Thomas, 162, 201, 203
+| Grant, Kerr, 259
+| Grantia, 445
+| Graphic statics, 682
+| Gravitation, 12, 32
+| Gray, J., 188
+| Greenhill, Sir A. G., 19
+| Gregory, D. F., 330, 675
+| Greville, R. K., 386
+| Gromia, 234, 257
+| Gruber, A., 165
+| Gryphaea, 546, 576, 577
+| Guard-cells, 394
+| Gudernatsch, J. F., 136
+| Guillemot, egg of, 652
+| Gulliver, G., 36
+| Günther, F. C., 633, 654
+| Gurwitsch, A., 285
+| Häcker, V., 458
+| Haddock, 774
+| Haeckel, E., 199, 445, 454, 455, 457, 467, 480, 481
+| Hair, pigmentation of, 430
+| Hales, Stephen, 36, 59, 95, 669
+| Haliotis, 514, 527, 546, 547, 554, 555, 557, 561
+| Hall, C. E., 119
+| Haller, A. von, 2, 54, 56, 59, 64, 68
+| Hardesty, Irving, 37
+| Hardy, W. B., 160, 162, 172, 187, 287
+| Harlé, N., 28
+| Harmozones, 135
+| Harpa, 526, 528, 559
+| Harper, R. A., 283
+| Harpinia, 746
+| Harting, P., 282, 420, 426, 434
+| Hartog, M., 163, 327
+| Harvey, E. N. and H. W., 187
+| Hatai, S., 132, 135
+| Hatchett, C., 420
+| Hatschek, B., 180
+| Haughton, Rev. S., 334, 666
+| Haüy, R. J., 720
+| Hay, O. P., 707
+| Haycraft, J. B., 211, 690
+| Head, length of, 93
+| Heart, growth of, 89;
+| muscles of, 490
+| Heath, Sir T., 511
+| Hegel, G. W. F., 4
+| Hegler, 680, 688
+| Heidenhain, M., 170, 212
+| Heilmann, Gerhard, 757, 768, 772
+| Helicoid, 230;
+| cyme, 502, 605
+| Helicometer, 529
+| Helicostyla, 557
+| Heliolites, 326
+| Heliozoa, 264, 460
+| Helix, 528, 557
+| Helmholtz, H. von, 2, 9, 25
+| Henderson, W. P., 323
+| Henslow, G., 636
+| Heredity, 158, 286, 715
+| Hermann, F., 170
+| Hero of Alexandria, 509
+| Heron-Allen, E., 257, 415, 465
+| Herpetomonas, 268
+| Hertwig, O., 56, 114, 153, 199, 310;
+| R., 170, 285
+| Hertzog, R. O., 109
+| Hess, W., 666, 668
+| Heteronymous horns, 619
+| Heterophyllia, 388
+| Hexactinellids, 429, 452, 453
+| Hexagonal symmetry, 319, 323, 471, 513

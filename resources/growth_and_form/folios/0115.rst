@@ -1,0 +1,21 @@
+:folio: 0115
+:page: 94
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the stature at birth by about 1 per cent. exceeds it at the age of twenty by about 4 per cent. After the age of twenty, Quetelet’s data are few and irregular, but it is clear that the span goes on for a long while increasing in proportion to the stature. How far the phenomenon is due to actual growth of the arms and how far to the increasing breadth of the chest is not yet ascertained.
+
+[Illustration: Fig. 19. Ratio of stature in Man, to span of outstretched arms.
+
+(From Quetelet’s data.)]
+
+The differences of rate of growth in different parts of the body are very simply brought out by the following table, which shews the relative growth of certain parts and organs of a young trout, at intervals of a few days during the period of most rapid development. It would not be difficult, from a picture of the little trout at any one of these stages, to draw its approximate form at any other, by the help of the numerical data here set forth [#fn126]_.
+
+----
+
+.. [#fn126] **[Note 126]** Cf. Jenkinson, Growth, Variability and Correlation in Young Trout, *Biometrika*, VIII, pp. 444–455, 1912.

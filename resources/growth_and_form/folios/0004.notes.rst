@@ -1,0 +1,5 @@
+:folio: 0004
+:page: flyleaf_front_r
+:kind: blank
+
+Visually inspected scan ``0004.png`` (leaf ``n3``): unprinted front flyleaf recto with former owner signature of zoologist Herbert Wilbur Rand.

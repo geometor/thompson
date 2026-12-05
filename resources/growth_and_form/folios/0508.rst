@@ -1,0 +1,11 @@
+:folio: 0508
+:page: 487
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+seen, that certain of the geometric forms assumed by the symmetrical Radiolarian shells are just such as the “space-lattice” theory would seem to be inapplicable to, but it is in other ways obvious that symmetry of *crystallisation*, whether liquid or solid, has no close parallel, but only a series of analogies, in the protoplasmic symmetry of the living cell.

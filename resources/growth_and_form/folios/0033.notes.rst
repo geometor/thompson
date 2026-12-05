@@ -1,0 +1,6 @@
+:folio: 0033
+:page: 12
+:kind: body
+:unit: ch_01
+
+Archival scan ``0033.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n32``, printed p. 12) — *Chapter I: Introductory*. Authorial footnote(s) transcribed on this folio: Note 23.

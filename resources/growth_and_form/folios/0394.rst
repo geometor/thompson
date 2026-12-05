@@ -1,0 +1,23 @@
+:folio: 0394
+:page: 373
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+in this case be precisely accurate, for the simple reason that Berthold’s figures are taken from different individuals, and are therefore only approximately consecutive and not strictly continuous. The last of the six drawings in Fig. 144 is already too
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 155. Theoretical arrangement of successive partitions in a discoid cell; for comparison with Fig. 144.
+
+complicated for diagrammatisation, that is to say it is too complicated for us to decipher with certainty the precise order of appearance of the numerous partitions which it contains. But in Fig. 156 I shew one more diagrammatic figure, of a disc which
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 156. Theoretical division of a discoid cell into sixty-four chambers: no allowance being made for the mutual tractions of the cell-walls.
+
+has divided, according to the theoretical plan, into about sixty-four cells; and making due allowance for the successive changes which the mutual tensions and tractions of the partitions must

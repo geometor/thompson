@@ -1,0 +1,6 @@
+:folio: 0485
+:page: 464
+:kind: plate
+:unit: ch_09
+
+Archival scan ``0485.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n484``, printed p. 464) — *Chapter IX: On Concretions, Spicules, and Spicular Skeletons*. Full-page archival illustration plate verified directly against scan. 1917 source illustrations on this folio: Fig. 219.

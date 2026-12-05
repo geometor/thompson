@@ -1,0 +1,23 @@
+:folio: 0108
+:page: 87
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the flattened, lancet-shaped Leptocephalus larva and the little black cylindrical, almost thread-like elver, whose magnitude is less than that of the Leptocephalus in every dimension, even, at first, in length (Fig. 15).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 16. Growth in length of Spirogyra. (From Ostwald, after Hofmeister.)
+
+From the higher study of the physiology of growth we learn that such fluctuations as we have described are but special interruptions in a process which is never actually continuous, but is perpetually interrupted in a rhythmic manner [#fn115]_. Hofmeister shewed, for instance, that the growth of Spirogyra proceeds by fits and starts, by periods of activity and rest, which alternate with one another at intervals of so many minutes (Fig. 16). And Bose, by very refined methods of experiment, has shewn that plant-growth really proceeds by tiny and perfectly rhythmical pulsations recurring at regular intervals of a few seconds of time. Fig. 17 shews, according to Bose’s observations [#fn116]_, the growth of a crocus, under a very high magnification. The stalk grows by little jerks, each with an amplitude of about ·002 mm., every
+
+----
+
+.. [#fn115] **[Note 115]** That the metamorphoses of an insect are but phases in a process of growth, was firstly clearly recognised by Swammerdam, *Biblia Naturae*, 1737, pp. 6, 579 etc.
+
+.. [#fn116] **[Note 116]** From Bose, J. C., *Plant Response*, London, 1906, p. 417.

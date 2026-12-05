@@ -1,0 +1,17 @@
+:folio: 0095
+:page: 74
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+*annual* velocities already represented on our acceleration-curves, we shall see that the one series of observations joins on very well with the other; and in short we see at once that our acceleration-curve rises steadily and rapidly as we pass back towards the date of birth.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 7. Curve of growth (in length or stature) of child, before and after birth. (From His and Rüssow’s data.)
+
+But birth itself, in the case of a viviparous animal, is but an unimportant epoch in the history of growth. It is an epoch whose relative date varies according to the particular animal: the foal and the lamb are born relatively later, that is to say when development has advanced much farther, than in the case of man; the kitten and the puppy are born earlier and therefore more helpless than we are; and the mouse comes into the world still earlier and more inchoate, so much so that even the little marsupial is scarcely more unformed and embryonic. In all these cases alike, we must, in order to study the curve of growth in its entirety, take full account of prenatal or intra-uterine growth.

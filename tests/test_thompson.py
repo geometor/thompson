@@ -35,7 +35,9 @@ EXPECTED_SVGS = (
 
 def test_version_and_exports() -> None:
     """Verify package version and top-level exports."""
-    assert thompson.__version__ == "0.1.5"
+    assert thompson.__version__ == "0.2.0"
+    assert callable(thompson.assemble_edition)
+    assert callable(thompson.assemble_all)
     assert callable(thompson.compile_codex)
     assert callable(thompson.load_apparatus)
     assert callable(thompson.verify_sources_manifest)

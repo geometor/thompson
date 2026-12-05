@@ -1,0 +1,37 @@
+:folio: 0398
+:page: 377
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+considered) is responsible for many inaccurate or incomplete representations of the mutual arrangement of aggregated cells.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 160. Segmenting egg of *Trochus*. (After Robert.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 161. Two views of segmenting egg of *Cynthia partita*. (After Conklin.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 162. (\ *a*) Section of apical cone of *Salvinia*. (After Pringsheim [#fn394]_.) (\ *b*) Diagram of probable actual arrangement.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 163. Egg of *Pyrosoma*. (After Korotneff).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 164. Egg of *Echinus*, segmenting under pressure. (After Driesch.)
+
+In the accompanying series of figures (Figs. 160–167) I have
+
+----
+
+.. [#fn394] **[Note 394]** This, like many similar figures, is manifestly drawn under the influence of Sachs’s theoretical views, or assumptions, regarding orthogonal trajectories, coaxial circles, confocal ellipses, etc.

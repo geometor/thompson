@@ -1,0 +1,5 @@
+:folio: 0002
+:page: inside_front_cover
+:kind: archive_boilerplate
+
+Visually inspected scan ``0002.png`` (leaf ``n1``): inside front cover board with white binding strip.

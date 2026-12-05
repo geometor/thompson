@@ -1,0 +1,5 @@
+:folio: 0003
+:page: bookplate
+:kind: archive_boilerplate
+
+Visually inspected scan ``0003.png`` (leaf ``n2``): Marine Biological Laboratory Library (Woods Hole) gift bookplate recording presentation from the estate of Herbert W. Rand on January 9, 1964 (upper portion masked during digitization).

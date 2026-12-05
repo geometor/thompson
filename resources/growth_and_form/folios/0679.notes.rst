@@ -1,0 +1,6 @@
+:folio: 0679
+:page: 658
+:kind: body
+:unit: ch_15
+
+Archival scan ``0679.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n678``, printed p. 658) — *Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures*.

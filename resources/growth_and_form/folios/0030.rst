@@ -1,0 +1,25 @@
+:folio: 0030
+:page: 9
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_01
+:section: Chapter I: Introductory
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of the body, as of all that is of the earth earthy, physical science is, in my humble opinion, our only teacher and guide [#fn18]_.
+
+Often and often it happens that our physical knowledge is inadequate to explain the mechanical working of the organism; the phenomena are superlatively complex, the procedure is involved and entangled, and the investigation has occupied but a few short lives of men. When physical science falls short of explaining the order which reigns throughout these manifold phenomena,—an order more characteristic in its totality than any of its phenomena in themselves,—men hasten to invoke a guiding principle, an entelechy, or call it what you will. But all the while, so far as I am aware, no physical law, any more than that of gravity itself, not even among the puzzles of chemical “stereometry,” or of physiological “surface-action” or “osmosis,” is known to be *transgressed* by the bodily mechanism.
+
+Some physicists declare, as Maxwell did, that atoms or molecules more complicated by far than the chemist’s hypotheses demand are requisite to explain the phenomena of life. If what is implied be an explanation of psychical phenomena, let the point be granted at once; we may go yet further, and decline, with Maxwell, to believe that anything of the nature of *physical* complexity, however exalted, could ever suffice. Other physicists, like Auerbach [#fn19]_, or Larmor [#fn20]_, or Joly [#fn21]_, assure us that our laws of thermodynamics do not suffice, or are “inappropriate,” to explain the maintenance or (in Joly’s phrase) the “accelerative absorption”
+
+----
+
+.. [#fn18] **[Note 18]** In a famous lecture (Conservation of Forces applied to Organic Nature, *Proc. Roy. Instit.*, April 12, 1861), Helmholtz laid it down, as “the fundamental principle of physiology,” that “There may be other agents acting in the living body than those agents which act in the inorganic world; but those forces, as far as they cause chemical and mechanical influence in the body, must be *quite of the same character* as inorganic forces: in this at least, that their effects must be ruled by necessity, and must always be the same when acting in the same conditions; and so there cannot exist any arbitrary choice in the direction of their actions.” It would follow from this, that, like the other “physical” forces, they must be subject to mathematical analysis and deduction. Cf. also Dr T. Young’s Croonian Lecture On the Heart and Arteries, *Phil. Trans.* 1809, p. 1; *Coll. Works*, I, 511.
+
+.. [#fn19] **[Note 19]** *Ektropismus, oder die physikalische Theorie des Lebens*, Leipzig, 1910.
+
+.. [#fn20] **[Note 20]** Wilde Lecture, *Nature*, March 12, 1908; *ibid.* Sept. 6, 1900, p. 485; *Aether and Matter*, p. 288. Cf. also Lord Kelvin, *Fortnightly Review*, 1892, p. 313.
+
+.. [#fn21] **[Note 21]** Joly, The Abundance of Life, *Proc. Roy. Dublin Soc.* VII, 1890; and in *Scientific Essays*, etc. 1915, p. 60 *et seq.*

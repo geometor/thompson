@@ -1,0 +1,6 @@
+:folio: 0072
+:page: 51
+:kind: body
+:unit: ch_03
+
+Archival scan ``0072.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n71``, printed p. 51) — *Chapter III: The Rate of Growth*. Authorial footnote(s) transcribed on this folio: Note 79, Note 80.

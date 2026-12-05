@@ -1,0 +1,23 @@
+:folio: 0630
+:page: 609
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+complication of the individual within its own lifetime is held to be at least a partial recapitulation of the unknown history of its race and dynasty [#fn555]_.
+
+We encounter many difficulties when we try to extend such concepts as these to the Foraminifera. We are led for instance to assert, as Rhumbler does, that the increasing complexity of the shell, and of the manner in which one chamber is fitted on another, makes for advantage; and the particular advantage on which Rhumbler rests his argument is *strength*. Increase of strength, *die Festigkeitssteigerung*, is according to him the guiding principle in foraminiferal evolution, and marks the historic stages of their development in geologic time. But in days gone by I used to see the beach of a little Connemara bay bestrewn with millions upon millions of foraminiferal shells, simple Lagenae, less simple Nodosariae, more complex Rotaliae: all drifted by wave and gentle current from their sea-cradle to their sandy grave: all lying bleached and dead: one more delicate than another, but all (or vast multitudes of them) perfect and unbroken. And so I am not inclined to believe that niceties of form affect the case very much: nor in general that foraminiferal life involves a struggle for existence wherein breakage is a constant danger to be averted, and increased strength an advantage to be ensured [#fn556]_.
+
+In the course of the same argument Rhumbler remarks that Foraminifera are absent from the coarse sands and gravels [#fn557]_, as Williamson indeed had observed many years ago: so averting, or
+
+----
+
+.. [#fn555] **[Note 555]** A difficulty arises in the case of forms (like Peneroplis) where the young shell appears to be more complex than the old, the first formed portion being closely coiled while the later additions become straight and simple: “die biformen Arten verhalten sich, kurz gesagt. gerade umgekehrt als man nach dem biogenetischen Grundgesetz erwarten sollte,” Rhumbler, *op. cit.*, p. 33 etc.
+
+.. [#fn556] **[Note 556]** “Das Festigkeitsprinzip als Movens der Weiterentwicklung ist zu interessant und für die Aufstellung meines Systems zu wichtig um die Frage unerörtert zu lassen, warum diese Bevorzügung der Festigkeit stattgefunden hat. Meiner Ansicht nach lautet die Antwort auf diese Frage einfach, weil die Foraminiferen meistens unter Verhältnissen leben, die ihre Schalen in hohem Grade der Gefahr des Zerbrechens aussetzen; es muss also eine fortwahrende Auslese des Festeren stattfinden,” Rhumbler, *op. cit.*, p. 22.
+
+.. [#fn557] **[Note 557]** “Die Foraminiferen kiesige oder grobsandige Gebiete des Meeresbodens *nicht lieben*, u.s.w.”: where the last two words have no particular meaning, save only that (as M. Aurelius says) “of things that use to be, we say commonly that they love to be.”

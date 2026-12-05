@@ -1,0 +1,6 @@
+:folio: 0708
+:page: 687
+:kind: body
+:unit: ch_16
+
+Archival scan ``0708.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n707``, printed p. 687) — *Chapter XVI: On Form and Mechanical Efficiency*.

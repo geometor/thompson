@@ -1,0 +1,17 @@
+:folio: 0134
+:page: 113
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+temperatures, yet it serves as a very satisfactory guide to the relations between rate and temperature within the ordinary limits of healthy growth. Miss Leitch holds that the curve is *not* a van’t Hoff curve; and this, in strict accuracy, we need not dispute. But the phenomenon seems to me to be one into which the van’t Hoff ratio enters largely, though doubtless combined with other factors which we cannot at present determine or eliminate.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 27. Relation of rate of growth to temperature in rootlets of Pea. (From Miss I. Leitch’s data.)
+
+While the above results conform fairly well to the law of the temperature coefficient, it is evident that the imbibition of water plays so large a part in the process of elongation of the root or stem that the phenomenon is rather a physical than a chemical one: and on this account, as Blackman has remarked, the data commonly given for the rate of growth in plants are apt to be

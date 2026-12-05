@@ -1,0 +1,23 @@
+:folio: 0059
+:page: 38
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the body is more than the *sum* of the properties of the cells of which it is composed: as Goethe said, “Das Lebendige ist zwar in Elemente zerlegt, aber man kann es aus diesen nicht wieder zusammenstellen und beleben.”
+
+Among certain lower and microscopic organisms, such for instance as the Rotifera, we are still more palpably struck by the small number of cells which go to constitute a usually complex organ, such as kidney, stomach, ovary, etc. We can sometimes number them in a few units, in place of the thousands that make up such an organ in larger, if not always higher, animals. These facts constitute one among many arguments which combine to teach us that, however important and advantageous the subdivision of organisms into cells may be from the constructional, or from the dynamical point of view, the phenomenon has less essential importance in theoretical biology than was once, and is often still, assigned to it.
+
+Again, just as Sachs shewed that there was a limit to the amount of cytoplasm which could gather round a single nucleus, so Boveri has demonstrated that the nucleus itself has definite limitations of size, and that, in cell-division after fertilisation, each new nucleus has the same size as its parent-nucleus [#fn64]_.
+
+In all these cases, then, there are reasons, partly no doubt physiological, but in very large part purely physical, which set limits to the normal magnitude of the organism or of the cell. But as we have already discussed the existence of absolute and definite limitations, of a physical kind, to the *possible* increase in magnitude of an organism, let us now enquire whether there be not also a lower limit, below which the very existence of an organism is impossible, or at least where, under changed conditions, its very nature must be profoundly modified.
+
+Among the smallest of known organisms we have, for instance, *Micromonas mesnili*, Bonel, a flagellate infusorian, which measures about ·34 *µ*, or ·00034 mm., by ·00025 mm.; smaller even than this we have a pathogenic micrococcus of the rabbit, *M. progrediens*, Schröter, the diameter of which is said to be only ·00015 mm. or ·15 *µ*, or 1·5 × 10\ :sup:`−5` cm.,—about equal to the thickness of
+
+----
+
+.. [#fn64] **[Note 64]** Boveri. *Zellen-studien, V. Ueber die Abhängigkeit der Kerngrösse und Zellenzahl der Seeigellarven von der Chromosomenzahl der Ausgangszellen.* Jena, 1905.

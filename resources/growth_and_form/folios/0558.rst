@@ -1,0 +1,16 @@
+:folio: 0558
+:page: 537
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+\(1) The following method is useful and easy when we have a portion of a single whorl, such as to shew both its inner and its outer edge. A broken whorl of an Ammonite, a curved shell such as Dentalium, or a horn of similar form to the latter, will fall under this head. We have merely to draw a tangent, *GEH*, to the outer whorl at any point *E*; then draw to the inner whorl a tangent parallel to *GEH*, touching the curve in some point *F*. The straight line joining the points of contact, *EF*, must evidently pass through the pole: and, accordingly, the angle *GEF* is the angle required. In shells which bear *longitudinal* striae or other ornaments, any pair of these will suffice for our purpose, instead of the actual boundaries of the whorl. But it is obvious that this method will be apt to fail us when the angle α is very small; and when, consequently, the points *E* and *F* are very remote.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 274.
+
+\(2) In shells (or horns) shewing rings, or other *transverse* ornamentation, we may take it that these ornaments are set at a constant angle to the spire, and therefore to the radii. The angle (θ) between two of them, as *AC*, *BD*, is therefore equal to the angle θ between the polar radii from *A* and *B*, or from *C* and *D*; and therefore *BD*\ /\ *AC* = *e*\ :sup:`θ cot α`, which gives us the angle α in terms of known quantities.

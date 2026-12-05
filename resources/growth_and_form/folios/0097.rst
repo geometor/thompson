@@ -1,0 +1,11 @@
+:folio: 0097
+:page: 76
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+velocity; but after that date, though growth is still rapid, its velocity tends to fall away. There is a slight break between our two separate sets of statistics at the date of birth, while this is the very epoch regarding which we should particularly like to have precise and continuous information. Undoubtedly there is a certain slight arrest of growth, or diminution of the rate of growth, about the epoch of birth: the sudden change in the

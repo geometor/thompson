@@ -1,0 +1,11 @@
+:folio: 0824
+:page: target_2
+:language: en
+:book: On Growth and Form (1917)
+:section: Back Cover & Archival Targets
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Digitization Calibration Target II
+
+*Archival grayscale/color reference checker photographed over the back cloth cover.*

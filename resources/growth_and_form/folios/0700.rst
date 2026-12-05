@@ -1,0 +1,35 @@
+:folio: 0700
+:page: 679
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+Schwendener [#fn620]_ shewed that the strength was concentrated in the little bundles of “bast-tissue” but that these bast-fibres had a tensile strength per square mm. of section, up to the limit of elasticity, not less than that of steel-wire of such quality as was in use in his day.
+
+For instance, we see in the following table the load which various fibres, and various wires, were found capable of sustaining, not up to the breaking-point, but up to the “elastic limit,” or point beyond which complete recovery to the original length took place no longer after release of the load.
+
+.. code-block:: text
+
+                               Stress, or load in gms.   Strain, or amount
+                                   per sq. mm., at         of stretching,
+                                Limit of Elasticity         per mille
+    Secale cereale                   15–20                   4·4
+    Lilium auratum                   19                      7·6
+    Phormium tenax                   20                     13·0
+    Papyrus antiquorum               20                     15·2
+    Molinia coerulea                 22                     11·0
+    Pincenectia recurvata            25                     14·5
+    Copper wire                        12·1                    1·0
+    Brass wire                         13·3                    1·35
+    Iron wire                          21·9                    1·0
+    Steel wire                         24·6                    1·2
+
+In other respects, it is true, the plant-fibres were inferior to the wires; for the former broke asunder very soon after the limit of elasticity was passed, while the iron-wire could stand, before snapping, three times the load which was measured by its limit of elasticity: in the language of a modern engineer, the bast-fibres had a low “yield-point,” little above the elastic limit. But nevertheless, within certain limits, plant-fibre and wire were just as good and strong one as the other. And then Schwendener proceeds to shew, in many beautiful diagrams, the various ways in which these strands of strong tensile tissue are arranged in various cases: sometimes, in the simpler cases, forming numerous small bundles arranged in a peripheral ring, not quite at the periphery, for a certain amount of space has to be left for living and active tissue; sometimes in a sparser ring of larger and
+
+----
+
+.. [#fn620] **[Note 620]** *Das mechanische Prinzip. im anatomischen Bau der Monocotylen*, Leipzig, 1874.

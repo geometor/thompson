@@ -1,0 +1,13 @@
+:folio: 0500
+:page: 479
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: plate
+:status: transcribed
+:floating_plate: true
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 231. Skeletons of various Radiolarians, after Haeckel. 1. *Circoporus sexfurcus*; 2. *C. octahedrus*; 3. *Circogonia icosahedra*; 4. *Circospathis novena*; 5. *Circorrhegma dodecahedra*.

@@ -1,0 +1,25 @@
+:folio: 0445
+:page: 424
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+added to the mixture, the spheroidal globules tended to become rough, by an outgrowth of spinous or digitiform projections; and in some cases, but not without the presence of the phosphate, the result was an irregularly shaped knobby spicule, precisely similar to those which are characteristic of the Alcyonaria [#fn427]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 200. Additional illustrations of Alcyonarian spicules: *Eunicea*. (After Studer.)
+
+The rough spicules of the Alcyonaria are extraordinarily variable in shape and size, as, looking at them from the chemist’s or the physicist’s point of view, we should expect them to be. Partly upon the form of these spicules, and partly on the general form or mode of branching of the entire colony of polypes, a vast number of separate “species” have been based by systematic zoologists. But it is now admitted that even in specimens of a single species, from one and the same locality, the spicules may vary immensely in shape and size: and Professor Hickson declares (in a paper published while these sheets are passing through the press) that after many years of laborious work in striving to determine species of these animal colonies, he feels “quite convinced that we have been engaged in a more or less fruitless task [#fn428]_”.
+
+The formation of a tooth has very lately been shown to be a phenomenon of the same order. That is to say, “calcification in both dentine and enamel
+
+----
+
+.. [#fn427] **[Note 427]** Spicules extremely like those of the Alcyonaria occur also in a few sponges; cf. (e.g.), Vaughan Jennings, *Journ. Linn. Soc.* XXIII, p. 531, pl. 13, fig. 8, 1891.
+
+.. [#fn428] **[Note 428]** *Mem. Manchester Lit. and Phil. Soc.* LX, p. 11, 1916.

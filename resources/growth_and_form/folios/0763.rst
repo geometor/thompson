@@ -1,0 +1,33 @@
+:folio: 0763
+:page: 742
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+toe is a precisely identical function of the form *F* (\ *e*\ :sup:`x`, *y*\ :sub:`1`) = 0, where *x*\ :sub:`1`, *y*\ :sub:`1` are oblique co-ordinate axes inclined to one another at an angle of 50°.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 366. (After Albert Dürer.)
+
+Dürer was acquainted with these oblique co-ordinates also, and I have copied two illustrative figures from his book [#fn656]_.
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 367. *Oithona nana.*
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 368. *Sapphirina.*
+
+In Fig. 367 I have sketched the common Copepod *Oithona nana*,
+
+----
+
+.. [#fn656] **[Note 656]** It was these very drawings of Dürer’s that gave to Peter Camper his notion of the “facial angle.” Camper’s method of comparison was the very same as ours, save that he only drew the axes, without filling in the network, of his coordinate system; he saw clearly the essential fact, that the skull *varies as a whole*, and that the “facial angle” is the index to a general deformation. “The great object was to shew that natural differences might be reduced to rules, of which the direction of the facial line forms the *norma* or canon; and that these directions and inclinations are always accompanied by correspondent form, size and position of the other parts of the cranium,” etc.; from Dr T. Cogan’s preface to Camper’s work *On the Connexion between the Science of Anatomy and the Arts of Drawing, Painting and Sculpture* (1768?), quoted in Dr R. Hamilton’s Memoir of Camper, in *Lives of Eminent Naturalists* (\ *Nat. Libr.*), Edin. 1840.

@@ -1,0 +1,25 @@
+:folio: 0051
+:page: 30
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+and tends to leave a certain balance of advantage, in regard to leaping power, on the side of the larger animal [#fn49]_.
+
+But on the other hand, the question of strength of materials comes in once more, and the factors of stress and strain and bending moment make it, so to speak, more and more difficult for nature to endow the larger animal with the length of lever with which she has provided the flea or the grasshopper.
+
+To Kirby and Spence it seemed that “This wonderful strength of insects is doubtless the result of something peculiar in the structure and arrangement of their muscles, and principally their extraordinary power of contraction.” This hypothesis, which is so easily seen, on physical grounds, to be unnecessary, has been amply disproved in a series of excellent papers by F. Plateau [#fn50]_.
+
+A somewhat simple problem is presented to us by the act of walking. It is obvious that there will be a great economy of work, if the leg swing at its normal *pendulum-rate*; and, though this rate is hard to calculate, owing to the shape and the jointing of the limb, we may easily convince ourselves, by counting our steps, that the leg does actually swing, or tend to swing, just as a pendulum does, at a certain definite rate [#fn51]_. When we walk quicker, we cause the leg-pendulum to describe a greater arc, but we do not appreciably cause it to swing, or vibrate, quicker, until we shorten the pendulum and begin to run. Now let two individuals, *A* and *B*, walk in a similar fashion, that is to say, with a similar *angle* of swing. The *arc* through which the leg swings, or the *amplitude* of each step, will therefore vary as the length of leg, or say as *a*\ /\ *b*; but the time of swing will vary as the square
+
+----
+
+.. [#fn49] **[Note 49]** See also (\ *int. al.*), John Bernoulli, *de Motu Musculorum*, Basil., 1694; Chabry, Mécanisme du Saut, *J. de l’Anat. et de la Physiol.* XIX, 1883; Sur la longueur des membres des animaux sauteurs, *ibid.* XXI, p. 356, 1885; Le Hello, De l’action des organes locomoteurs, etc., *ibid.* XXIX, p. 65–93, 1893, etc.
+
+.. [#fn50] **[Note 50]** Recherches sur la force absolue des muscles des Invertébrés, *Bull. Acad. E. de Belgique* (3), VI, VII, 1883–84; see also *ibid.* (2), XX, 1865, XXII, 1866; *Ann. Mag. N. H.* XVII, p. 139, 1866, XIX, p. 95, 1867. The subject was also well treated by Straus-Dürckheim, in his *Considérations générales sur l’anatomie comparée des animaux articulés*, 1828.
+
+.. [#fn51] **[Note 51]** The fact that the limb tends to swing in pendulum-time was first observed by the brothers Weber (\ *Mechanik der menschl. Gehwerkzeuge*, Göttingen, 1836). Some later writers have criticised the statement (e.g. Fischer, Die Kinematik des Beinschwingens etc., *Abh. math. phys. Kl. k. Sächs. Ges.* XXV–XXVIII, 1899–1903), but for all that, with proper qualifications, it remains substantially true.

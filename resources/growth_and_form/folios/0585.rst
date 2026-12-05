@@ -1,0 +1,41 @@
+:folio: 0585
+:page: 564
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+which is equivalent to
+
+| *r* = (2\ *a* *b*\ :sup:`2` cos θ)/((\ *b*\ :sup:`2` cos\ :sup:`2` θ) + (\ *a*\ :sup:`2` sin\ :sup:`2` θ)),
+
+| or, eliminating the sine-function,
+
+| *r* = (2\ *a* *b*\ :sup:`2` cos θ)/((\ *b*\ :sup:`2` − *a*\ :sup:`2`) cos\ :sup:`2` θ + *a*\ :sup:`2`).
+
+Obviously, in the case when *a* = *b*, this gives us the circular system which we have already considered. For other values, or ratios, of *a* and *b*, and for all values of θ, we can easily construct a table, of which the following is a sample:
+
+| \_Chords of an ellipse, whose major and minor axes (a, b) are in
+| certain given ratios.\_
+
+.. code-block:: text
+
+     θ  a/b = 1/3   1/2      2/3      1/1     3/2    2/1     3/1
+     0°      1·0        1·0     1·0     1·0     1·0     1·0     1·0
+    10       1·01       1·01    1·002    ·985    ·948    ·902    ·793
+    20       1·05       1·03    1·005    ·940    ·820    ·695    ·485
+    30       1·115      1·065   1·005    ·866    ·666    ·495    ·289
+    40       1·21       1·11     ·995    ·766    ·505    ·342    ·178
+    50       1·34       1·145    ·952    ·643    ·372    ·232    ·113
+    60       1·50       1·142    ·857    ·500    ·258    ·152    ·071
+    70       1·59       1·015    ·670    ·342    ·163    ·092    ·042
+    80       1·235       ·635    ·375    ·174    ·078    ·045    ·020
+    90       0·0        0·0     0·0     0·0     0·0     0·0     0·0
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 288.
+
+The coaxial ellipses which we then draw, from the values given in the table, are such as are shewn in Fig. 288 for the ratio *a*\ /\ *b* = 3/1, and in Fig. 289 for the ratio *a*\ /\ *b* = ½; these are fair approximations to the actual outlines, and to the actual arrangement of the lines of growth, in such forms as Solecurtus or Cultellus, and in Tellina or Psammobia. It is not difficult to introduce a constant into our equation to meet the case of a shell which is somewhat unsymmetrical on either side of the median axis. It is a somewhat more troublesome matter, however, to bring these configurations into relation with a “law of growth,” as was so easily done in the case of the circular figure: in other words, to

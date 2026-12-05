@@ -1,0 +1,13 @@
+:folio: 0547
+:page: 526
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+traced out by the gradual growth and revolution of a radius vector from the pole to a given point of the generating curve.
+
+Both systems of lines, the *generating spirals* (as these latter may be called), and the closed *generating curves* corresponding to successive margins or lips of the shell, may be easily traced in a great variety of cases. Thus, for example, in Dolium, Eburnea, and a host of others, the generating spirals are beautifully marked out by ridges, tubercles or bands of colour. In Trophon, Scalaria, and (among countless others) in the Ammonites, it is the successive generating curves which more conspicuously leave their impress on the shell. And in not a few cases, as in Harpa, *Dolium perdix*, etc., both alike are conspicuous, ridges and colour-bands intersecting one another in a beautiful isogonal system.

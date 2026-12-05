@@ -1,0 +1,11 @@
+:folio: 0822
+:page: back_cover
+:language: en
+:book: On Growth and Form (1917)
+:section: Back Cover & Archival Targets
+:kind: cover
+:status: transcribed
+
+.. rubric:: Back Binding Cover
+
+Original dark cloth rear cover board bearing typed archive label ``Thompson, D'Arcy Wentworth, 1860-1948`` at upper left.

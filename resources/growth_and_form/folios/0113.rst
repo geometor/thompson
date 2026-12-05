@@ -1,0 +1,36 @@
+:folio: 0113
+:page: 92
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+These equations are applicable to ages between fifteen and eighty; if we take narrower limits, say between fifteen and fifty, we can get a closer agreement by using somewhat altered constants. In the two sexes, and in different races, these empirical constants will be greatly changed [#fn123]_. Donaldson has further shewn that the correlation between brain-weight and body-weight is very much closer in the rat than in man [#fn124]_.
+
+The falling ratio of weight of brain to body with increase of size or age finds its parallel in comparative anatomy, in the general law that the larger the animal the less is the relative weight of the brain.
+
+.. code-block:: text
+
+                               Weight of     Weight of
+                             entire animal    brain
+                                  gms.         gms.       Ratio
+    Marmoset                       335          12·5      1 : 26
+    Spider monkey                 1845         126        1 : 15
+    Felis minuta                  1234          23·6      1 : 56
+    F. domestica                  3300          31        1 : 107
+    Leopard                     27,700         164        1 : 168
+    Lion                       119,500         219        1 : 546
+    Elephant                 3,048,000        5430        1 : 560
+    Whale (Globiocephalus)   1,000,000        2511        1 : 400
+
+For much information on this subject, see Dubois, “Abhängigkeit des Hirngewichtes von der Körpergrösse bei den Säugethieren,” *Arch. f. Anthropol.* XXV, 1897. Dubois has attempted, but I think with very doubtful success, to equate the weight of the brain with that of the animal. We may do this, in a very simple way, by representing the weight of the body as a *power* of that of the brain; thus, in the above table of the weights of brain and body in four species of cat, if we call *W* the weight of the body (in grammes), and *w* the weight of the brain, then if in all four cases we express the ratio by *W* = *w*\ :sup:`n`, we find that *n* is almost constant, and differs little from 2·24 in all four species: the values being respectively, in the order of the table 2·36, 2·24, 2·18, and 2·17. But this evidently amounts to no more than an empirical rule; for we can easily see that it depends on the particular scale which we have used, and that if the weights had been taken, for instance, in kilogrammes or in milligrammes, the agreement or coincidence would not have occurred [#fn125]_.
+
+----
+
+.. [#fn123] **[Note 123]** *Biometrika*, IV, pp. 13–104, 1904.
+
+.. [#fn124] **[Note 124]** Donaldson, H. H., A Comparison of the White Rat with Man in respect to the Growth of the entire Body, *Boas Memorial Vol.*, New York, 1906, pp. 5–26.
+
+.. [#fn125] **[Note 125]** Besides many papers quoted by Dubois on the growth and weight of the brain, and numerous papers in *Biometrika*, see also the following: Ziehen, Th., *Das Gehirn: Massverhältnisse*, in Bardeleben’s *Handb. der Anat. des Menschen*, IV, pp. 353–386, 1899. Spitzka, E. A., Brain-weight of Animals with special reference to the Weight of the Brain in the Macaque Monkey, *J. Comp. Neurol.* XIII, pp. 9–17, 1903. Warneke, P., Mitteilung neuer Gehirn und Körpergewichtsbestimmungen bei Säugern, nebst Zusammenstellung der gesammten bisher beobachteten absoluten und relativen Gehirngewichte bei den verschiedenen Species, *J. f. Psychol. u. Neurol.* XIII, pp. 355–403, 1909. Donaldson, H. H., On the regular seasonal Changes in the relative Weight of the Central Nervous System of the Leopard Frog, *Journ. of Morph.* XXII, pp. 663–694, 1911.

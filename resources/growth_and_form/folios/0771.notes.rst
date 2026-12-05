@@ -1,0 +1,6 @@
+:folio: 0771
+:page: 750
+:kind: body
+:unit: ch_17
+
+Archival scan ``0771.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n770``, printed p. 750) — *Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms*. 1917 source illustrations on this folio: Fig. 377, Fig. 378, Fig. 379, Fig. 380, Fig. 381, Fig. 382. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_transform_coaxial_mesh.svg``. Authorial footnote(s) transcribed on this folio: Note 657.

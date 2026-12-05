@@ -1,0 +1,6 @@
+:folio: 0703
+:page: 682
+:kind: body
+:unit: ch_16
+
+Archival scan ``0703.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n702``, printed p. 682) — *Chapter XVI: On Form and Mechanical Efficiency*. 1917 source illustrations on this folio: Fig. 335. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_culmann_femur_trajectories.svg``.

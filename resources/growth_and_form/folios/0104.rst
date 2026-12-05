@@ -1,0 +1,24 @@
+:folio: 0104
+:page: 83
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+Fig. 13 shews the curve of growth of the silkworm [#fn112]_, during its whole larval life, up to the time of its entering the chrysalis stage.
+
+The silkworm moults four times, at intervals of about a week, the first moult being on the sixth or seventh day after hatching. A distinct retardation of growth is exhibited on our curve in the case of the third and fourth moults; while a similar retardation accompanies the first and second moults also, but the scale of our diagram does not render it visible. When the worm is about seven weeks old, a remarkable process of “purgation” takes place, as a preliminary to entering on the pupal, or chrysalis, stage; and the great and sudden loss of weight which accompanies this process is the most marked feature of our curve.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 12. Growth in weight of Mouse. (After W. Ostwald.)
+
+The rate of growth in the tadpole [#fn113]_ (Fig. 14) is likewise marked by epochs of retardation, and finally by a sudden and drastic change. There is a slight diminution in weight immediately after
+
+----
+
+.. [#fn112] **[Note 112]** Luciani e Lo Monaco, *Arch. Ital. de Biologie*, XXVII, p. 340, 1897.
+
+.. [#fn113] **[Note 113]** Schaper, *Arch. f. Entwickelungsmech.* XIV, p. 356, 1902. Cf. Barfurth, Versuche über die Verwandlung der Froschlarven, *Arch. f. mikr. Anat.* XXIX, 1887.

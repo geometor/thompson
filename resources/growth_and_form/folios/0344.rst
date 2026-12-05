@@ -1,0 +1,27 @@
+:folio: 0344
+:page: 323
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+cells of the epidermis appear as a necessary consequence of the simpler laws of growth which gave its simple form to the leaf as a whole. In this last case, however, as in all the others, the rule still holds that only three partitions (in surface view) meet in a point; and at their point of meeting the walls are for a short distance manifestly curved, so as to permit the junction to take place at or nearly at the normal angle of 120°.
+
+Briefly speaking, wherever we have a system of cylinders or spheres, associated together with sufficient mutual interaction to bring them into complete surface contact, there, in section or in surface view, we tend to get a pattern of hexagons.
+
+While the formation of an hexagonal pattern on the basis of ready-formed and symmetrically arranged material units is a very common, and indeed the general way, it does not follow that there are not others by which such a pattern can be obtained. For instance, if we take a little triangular dish of mercury and set it vibrating (either by help of a tuning-fork, or by simply tapping on the sides) we shall have a series of little waves or ripples starting inwards from each of the three faces; and the intercrossing, or interference of these three sets of waves produces crests and hollows, and intermediate points of no disturbance, *whose loci are seen* as a beautiful pattern of minute hexagons. It is possible that the very minute and astonishingly regular pattern of hexagons which we see, for instance, on the surface of many diatoms, may be a phenomenon of this order [#fn363]_. The same may be the case also in Arcella, where an apparently hexagonal pattern is found not to consist of simple hexagons, but of “straight lines in three sets of parallels, the lines of each set making an angle of sixty degrees with those of the other two sets [#fn364]_.” We must also bear in mind, in the case of the minuter forms, the large possibilities of optical illusion. For instance, in one of Abbe’s “diffraction-plates,” a pattern of dots, set at equal interspaces, is reproduced on a very minute scale by photography; but under certain conditions of microscopic illumination and focussing, these isolated dots appear as a pattern of hexagons.
+
+.. rubric:: * * *
+
+A symmetrical arrangement of hexagons, such as we have just been studying, suggests various simple geometrical corollaries, of which the following may perhaps be a useful one.
+
+We may sometimes desire to estimate the number of hexagonal areas or facets in some structure where these are numerous, such for instance as the
+
+----
+
+.. [#fn363] **[Note 363]** Cf. some of J. H. Vincent’s photographs of ripples, in *Phil. Mag.* 1897–1899; or those of F. R. Watson, in *Phys. Review*, 1897, 1901, 1916. The appearance will depend on the rate of the wave, and in turn on the surface-tension; with a low tension one would probably see only a moving “jabble.” FitzGerald thought diatom-patterns might be due to electromagnetic vibrations (\ *Works*, p. 503, 1902).
+
+.. [#fn364] **[Note 364]** Cushman, J. A. and Henderson, W. P., *Amer. Nat.* XL, pp. 797–802, 1906.

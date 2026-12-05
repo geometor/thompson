@@ -1,0 +1,6 @@
+:folio: 0088
+:page: 67
+:kind: body
+:unit: ch_03
+
+Archival scan ``0088.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n87``, printed p. 67) — *Chapter III: The Rate of Growth*. Full-page landscape statistical table verified directly against scan.

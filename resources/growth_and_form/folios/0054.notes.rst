@@ -1,0 +1,6 @@
+:folio: 0054
+:page: 33
+:kind: body
+:unit: ch_02
+
+Archival scan ``0054.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n53``, printed p. 33) — *Chapter II: On Magnitude*.

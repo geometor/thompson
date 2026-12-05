@@ -1,0 +1,53 @@
+:folio: 0019
+:page: xii
+:language: en
+:book: On Growth and Form (1917)
+:unit: frontmatter
+:section: List of Illustrations
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: List of Illustrations (p. xii)
+
+| 209. Otoliths of plaice, shewing “age-rings” (Wallace) . . . 432
+| 210. Spicules, or calcospherites, of *Astrosclera* (Lister) . . . 436
+| 211. 2. C- and S-shaped spicules of sponges and holothurians (Sollas and Théel) . . . 442
+| 213. An amphidisc of *Hyalonema* . . . 442
+| 214–7. Spicules of calcareous, tetractinellid and hexactinellid sponges, and of various holothurians (Haeckel, Schultze, Sollas and Théel) . . . 445–452
+| 218. Diagram of a solid body confined by surface-energy to a liquid boundary-film . . . 460
+| 219. *Astrorhiza limicola* and *arenaria* (Brady) . . . 464
+| 220. A nuclear “\ *reticulum plasmatique*” (Carnoy) . . . 468
+| 221. A spherical radiolarian, *Aulonia hexagona* (Haeckel) . . . 469
+| 222. *Actinomma arcadophorum* (\ *do.*) . . . 469
+| 223. *Ethmosphaera conosiphonia* (\ *do.*) . . . 470
+| 224. Portions of shells of *Cenosphaera favosa* and *vesparia* (\ *do.*) . . . 470
+| 225. *Aulastrum triceros* (\ *do.*) . . . 471
+| 226. Part of the skeleton of *Cannorhaphis* (\ *do.*) . . . 472
+| 227. A Nassellarian skeleton, *Callimitra carolotae* (\ *do.*) . . . 472
+| 228, 9. Portions of *Dictyocha stapedia* (\ *do.*) . . . 474
+| 230. Diagram to illustrate the conformation of *Callimitra* . . . 476
+| 231. Skeletons of various radiolarians (Haeckel) . . . 479
+| 232. Diagrammatic structure of the skeleton of *Dorataspis* (\ *do.*) . . . 481
+| 233, 4. *Phatnaspis cristata* (Haeckel), and a diagram of the same . . . 483
+| 235. *Phractaspis prototypus* (Haeckel) . . . 484
+| 236. Annular and spiral thickenings in the walls of plant-cells . . . 488
+| 237. A radiograph of the shell of *Nautilus* (Green and Gardiner) . . . 494
+| 238. A spiral foraminifer, *Globigerina* (Brady) . . . 495
+| 239–42. Diagrams to illustrate the development or growth of a logarithmic spiral . . . 407–501
+| 243. A helicoid and a scorpioid cyme . . . 502
+| 244. An Archimedean spiral . . . 503
+| 245–7. More diagrams of the development of a logarithmic spiral . . . 505, 6
+| 248–57. Various diagrams illustrating the mathematical theory of gnomons . . . 508–13
+| 258. A shell of *Haliotis*, to shew how each increment of the shell constitutes a gnomon to the preexisting structure . . . 514
+| 259, 60. Spiral foraminifera, *Pulvinulina* and *Cristellaria*, to illustrate the same principle . . . 514, 5
+| 261. Another diagram of a logarithmic spiral . . . 517
+| 262. A diagram of the logarithmic spiral of *Nautilus* (Moseley) . . . 519
+| 263, 4. Opercula of *Turbo* and of *Nerita* (Moseley) . . . 521, 2
+| 265. A section of the shell of *Melo ethiopicus* . . . 525
+| 266. Shells of *Harpa* and *Dolium*, to illustrate generating curves and gene . . . 526
+| 267. D’Orbigny’s Helicometer . . . 529
+| 268. Section of a nautiloid shell, to shew the “protoconch” . . . 531
+| 269–73. Diagrams of logarithmic spirals, of various angles . . . 532–5
+| 274, 6, 7. Constructions for determining the angle of a logarithmic spiral . . . 537, 8
+| 275. An ammonite, to shew its corrugated surface pattern . . . 537
+| 278–80. Illustrations of the “angle of retardation” . . . 542–4

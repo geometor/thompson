@@ -1,0 +1,11 @@
+:folio: 0417
+:page: 396
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of a boundary-surface, which, whether it become at once a solid or semi-solid partition or whether it remain semi-fluid, exercises in all cases an effect on the position and the form of the boundary which comes into being with the next act of division. In contrast to this general process stands the phenomenon known as “free cell-formation,” in which, out of a common mass of protoplasm, a number of separate cells are *simultaneously*, or all but simultaneously, differentiated. In a number of cases it happens that, to begin with, a number of “mother-cells” are formed simultaneously, and each of these divides, by two successive divisions, into four “daughter-cells.” These daughter-cells will tend to group themselves, just as would four soap-bubbles, into a “tetrad,” the four cells corresponding to the angles of a regular tetrahedron. For the system of four bodies is evidently here in perfect symmetry; the partition-walls and their respective edges meet at equal angles: three walls everywhere meeting in an edge, and the four edges converging to a point in the geometrical centre of the system. This is the typical mode of development of pollen-grains, common among Monocotyledons and all but universal among Dicotyledonous plants. By a loosening of the surrounding tissue and an expansion of the cavity, or anther-cell, in which

@@ -1,0 +1,21 @@
+:folio: 0278
+:page: 257
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_05
+:section: Chapter V: The Forms of Cells
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+under which the shell of Lagena is formed, nor the nature of the force by which, during its formation, the surface is stretched out into the unduloid form; but we may be pretty sure that it is suspended vertically in the sea, that is to say in a position of symmetry as regards its vertical axis, about which the unduloid surface of revolution is symmetrically formed. At the same time we have other types of the same shell in which the form is more or less flattened; and these are doubtless the cases in which such symmetry of position was not present, or was replaced by a broader, lateral contact with the surface pellicle [#fn305]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 85. (After Darling.)
+
+While Orbulina is a simple spherical drop, Lagena suggests to our minds a “hanging drop,” drawn out to a long and slender neck by its own weight, aided by the viscosity of the material. Indeed the various hanging drops, such as Mr C. R. Darling shews us, are the most beautiful and perfect unduloids, with spherical ends, that it is possible to conceive. A suitable liquid, a little denser than water and incapable of mixing with it (such as ethyl benzoate), is poured on a surface of water. It spreads
+
+----
+
+.. [#fn305] **[Note 305]** That the Foraminifera not only can but do hang from the surface of the water is confirmed by the following apt quotation which I owe to Mr E. Heron-Allen: “Quand on place, comme il a été dit, le dépôt provenant du lavage des fucus dans un flacon que l’on remplit de nouvelle eau, on voit au bout d’une heure environ les animaux [\ *Gromia dujardinii*] se mettre en mouvement et commencer à grimper. Six heures après ils tapissent l’extérieur du flacon, de sorte que les plus élevés sont à trente-six ou quarante-deux millimetres du fond; le lendemain beaucoup d’entre eux, *après avoir atteint le niveau du liquide, ont continué à ramper à sa surface, en se laissant pendre au-dessous* comme certains mollusques gastéropodes.” (Dujardin, F., Observations nouvelles sur les prétendus céphalopodes microscopiques, *Ann. des Sci. Nat.* (2), III, p. 312, 1835.)

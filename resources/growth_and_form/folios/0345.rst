@@ -1,0 +1,35 @@
+:folio: 0345
+:page: 324
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+cornea of an insect’s eye, or in the minute pattern of hexagons on many diatoms. An approximate enumeration is easily made as follows.
+
+For the area of a hexagon (if we call δ the short diameter, that namely which bisects two of the opposite sides) is δ\ :sup:`2` × (√3)/2, the area of a circle being *d*\ :sup:`2` ⋅ π/4. Then, if the diameter (\ *d*) of a circular area include *n* hexagons, the area of that circle equals (\ *n* ⋅ δ)\ :sup:`2` × π/4. And, dividing this number by the area of a single hexagon, we obtain for the number of areas in the circle, each equal to a hexagonal facet, the expression *n*\ :sup:`2` × π/4 × 2/(√3) = 0·907\ *n*\ :sup:`2`, or (9/10) ⋅ *n*\ :sup:`2`, nearly.
+
+This calculation deals, not only with the complete facets, but with the areas of the broken hexagons at the periphery of the circle. If we neglect these latter, and consider our whole field as consisting of successive rings of hexagons about a central one, we may obtain a still simpler rule [#fn365]_. For obviously, around our central hexagon there stands a zone of six, and around these a zone of twelve, and around these a zone of eighteen, and so on. And the total number, excluding the central hexagon, is accordingly:
+
+.. code-block:: text
+
+    For one zone      6 = 2 × 3    = 3 × 1 × 2,
+    For two zones    18 = 3 × 6    = 3 × 2 × 3,
+    For three zones  36 = 4 × 9    = 3 × 3 × 4,
+    For four zones   60 = 5 × 12   = 3 × 4 × 5,
+    For five zones   90 = 6 x 15   = 3 × 5 × 6,
+
+and so forth. If *N* be the number of zones, and if we add one to the above numbers for the odd central hexagon, the rule evidently is, that the total number, *H*, = 3\ *N*\ (\ *N* + 1) + 1. Thus, if in a preparation of a fly’s cornea, I can count twenty-five facets in a line from a central one, the total number in the entire circular field is (3 × 25 × 26) + 1 = 1951 [#fn366]_.
+
+.. rubric:: * * *
+
+The same principles which account for the development of hexagonal symmetry hold true, as a matter of course, not only of individual *cells* (in the biological sense), but of any close-packed bodies of uniform size and originally circular outline; and the hexagonal pattern is therefore of very common occurrence, under widely different circumstances. The curious reader may consult Sir Thomas Browne’s quaint and beautiful account, in the *Garden of Cyrus*, of hexagonal (and also of quincuncial) symmetry in plants and animals, which “doth neatly declare how nature Geometrizeth, and observeth order in all things.”
+
+----
+
+.. [#fn365] **[Note 365]** This does not merely neglect the *broken* ones but *all* whose centres lie between this circle and a hexagon inscribed in it.
+
+.. [#fn366] **[Note 366]** For more detailed calculations see a paper by “H.M.” [? H. Munro], in *Q. J. M. S.* VI, p. 83, 1858.

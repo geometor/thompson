@@ -1,0 +1,6 @@
+:folio: 0805
+:page: 784
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0805.png`` (leaf ``n804``, printed p. 784): Index page starting at ``Ebner, V. von``.

@@ -1,0 +1,14 @@
+:folio: 0003
+:page: bookplate
+:language: en
+:book: On Growth and Form (1917)
+:section: Front Cover & Endpapers
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Library Bookplate
+
+| Presented by
+| The estate of
+| Herbert W. Rand
+| January 9, 1964

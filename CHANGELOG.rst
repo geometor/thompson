@@ -2,6 +2,14 @@
 changelog
 =========
 
+0.2.0 (2026-12-04)
+------------------
+
+- **added**: Ingested and aligned all **824 archival page scans** of D'Arcy Wentworth Thompson's 1917 Cambridge University Press First Edition (*On Growth and Form*, Marine Biological Laboratory Library, Woods Hole copy, Internet Archive ``ongrowthform1917thom``; 1942 Second Edition strictly excluded) under ``resources/growth_and_form/folios/`` (``0001``–``0824``), populating page-aligned ``<NNNN>.rst``, ``<NNNN>.notes.rst``, and ``<NNNN>.json`` triplets for 100% side-by-side ``publish folio`` reviewability with zero Docutils errors.
+- **added**: Verified physical binding collation via multimodal scan inspection—documenting the early-bound preliminary leaf ``xv``–``[xvi]`` at scans ``0008``–``0009``, exact ``folio = page + 21`` bijection across all 793 numbered pages (``0022``–``0814``), all 8 full-page tables/plates, exact List of Illustrations (``0015``–``0021``, ``0008``) and printed Index (``0801``–``0814``) page boundaries, printer's colophon, and Cambridge University Press catalogue leaves (``0816``–``0817``).
+- **added**: Canonical ``resources/growth_and_form/structure_map.json``, 824-entry ``folio_map.json``, source-backed ``summaries/`` and ``notes/``, deterministic source-first assembler ``src/geometor/thompson/assemble.py`` (``publish assemble`` compatible), archival witness dossier ``docsrc/sources/thompson-1917-mbl-ia.rst``, and cold-rebuild parity suite ``tests/test_assemble.py``.
+- **changed**: Reassembled ``docsrc/growth_and_form/`` deterministically from the 824 archival folios with 4-digit footer-only ``:folios:`` badges (2,359/2,359 resolved), seamless cross-folio paragraph/italic/plate merging, complete 663/663 authorial endnote resolution, all 10 calibrated ``.euclid-graphic`` SVG plates wired at the folio layer, and Archival Folio Provenance tables in every chapter ``notes.rst``, achieving ``0/0`` on ``publish audit-book --strict``.
+
 0.1.6 (2026-12-01)
 ------------------
 

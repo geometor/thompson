@@ -1,0 +1,27 @@
+:folio: 0532
+:page: 511
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+each half of the figure, accordingly, is now a gnomon to the other. Another elegant example is when we start with a rectangle (\ *A*) whose sides are in the proportion of 1 : ½(√5 − 1), or, approximately, 1 : 0·618. The gnomon to this figure is a square (\ *B*) erected on its longer side, and so on successively (Fig. 252).
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 253.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 254.
+
+In any triangle, as Aristotle tells us, one part is always a gnomon to the other part. For instance, in the triangle *ABC* (Fig. 253), let us draw *CD*, so as to make the angle *BCD* equal to the angle *A*. Then the part *BCD* is a triangle similar to the whole triangle *ABC*, and *ADC* is a gnomon to *BCD*. A very elegant case is when the original triangle *ABC* is an isosceles triangle having one angle of 36°, and the other two angles, therefore, each equal to 72° (Fig. 254). Then, by bisecting one of the angles of the base, we subdivide the large isosceles triangle into two isosceles triangles, of which one is similar to the whole figure and the other is its gnomon [#fn502]_. There is good reason to believe that this triangle was especially studied by the Pythagoreans; for it lies at the root of many interesting geometrical constructions, such as the regular pentagon, and the mystical “pentalpha,” and a whole range of other curious figures beloved of the ancient mathematicians [#fn503]_.
+
+----
+
+.. [#fn502] **[Note 502]** This is the so-called *Dreifachgleichschenkelige Dreieck*; cf. Naber, *op. infra cit.* The ratio 1 : 0·618 is again not hard to find in this construction.
+
+.. [#fn503] **[Note 503]** See, on the mathematical history of the Gnomon, Heath’s *Euclid*, I, *passim*, 1908; Zeuthen, *Theorème de Pythagore*, Genève, 1904; also a curious and interesting book, *Das Theorem des Pythagoras*, by Dr. H. A. Naber, Haarlem, 1908.

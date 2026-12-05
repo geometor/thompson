@@ -1,0 +1,6 @@
+:folio: 0014
+:page: vii
+:kind: frontmatter
+:unit: frontmatter
+
+Visually inspected scan ``0014.png`` (leaf ``n13``, p. [vii]): printed Table of Contents listing Chapters I–XVII (pp. 1–719), Epilogue (p. 778), and Index (p. 780), with MBL Woods Hole Library stamp and accession number ``15942``.

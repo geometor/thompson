@@ -1,0 +1,32 @@
+:folio: 0554
+:page: 533
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+a radial direction of any two whorls (\ *W*). We have then merely to apply the formula
+
+| *r*\ :sub:`n + 1`\ /\ *r*\ :sub:`n` = *e*\ :sup:`θ cot α`, or *W*\ :sub:`n + 1`\ /\ *W*\ :sub:`n`
+| = *e*\ :sup:`θ cot α`,
+
+which we may simply write *r* = *e*\ :sup:`θ cot α`, etc.; since our first radius or whorl is regarded, for the purpose of comparison, as being equal to unity.
+
+Thus, in the diagram, *OC*\ /\ *OE*, or *EF*\ /\ *BD*, or *DC*\ /\ *EF*, being in each case radii, or diameters, at right angles to one another, are all equal to *e*\ :sup:`π/2 cot α`. While in like manner, *EO*\ /\ *OF*, *EG*\ /\ *FH*, or *GO*\ /\ *HO*, all equal *e*\ :sup:`π cot α`; and *BC*\ /\ *BA*, or *CO*\ /\ *OB* = *e*\ :sup:`2π cot α`.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 270.
+
+As soon, then, as we have prepared tables for these values, the determination of the constant angle α in a particular shell becomes a very simple matter.
+
+A complete table would be cumbrous, and it will be sufficient to deal with the simple case of the ratio between the breadths of adjacent, or immediately succeeding, whorls.
+
+Here we have *r* = *e*\ :sup:`2π cot α`, or log *r* = log *e* × 2π × cot α, from which we obtain the following figures [#fn513]_:
+
+----
+
+.. [#fn513] **[Note 513]** It is obvious that the ratios of opposite whorls, or of radii 180° apart, are represented by the square roots of these values; and the ratios of whorls or radii 90° apart, by the square roots of these again.

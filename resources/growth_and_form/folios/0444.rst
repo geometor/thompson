@@ -1,0 +1,21 @@
+:folio: 0444
+:page: 423
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+they very closely resemble the little calcareous bodies in the tissues of a trematode or a cestode worm, or in the oesophageal glands of an earthworm [#fn426]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 199. Large irregular calcareous concretions, or spicules, deposited in a piece of dead cartilage, in presence of calcium phosphate. (After Harting.)
+
+When the albumin was somewhat scanty, or when it was mixed with gelatine, and especially when a little phosphate of lime was
+
+----
+
+.. [#fn426] **[Note 426]** Cf. Claparède, *Z. f. w. Z.* XIX, p. 604, 1869.

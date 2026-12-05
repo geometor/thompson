@@ -1,0 +1,38 @@
+:folio: 0557
+:page: 536
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+curvature had already greatly diminished. That is to say we might suppose that, however small the angle a, and however rapidly the whorls accordingly increased, there would nevertheless be a manifest spiral convolution in the immediate neighbourhood of the pole, as the starting point of the curve. But it may be shewn that this is not so.
+
+| For, taking the formula *r* = *a*\ ε\ :sup:`θ cot α`,
+
+| this, for any given spiral, is equivalent to *a*\ ε\ :sup:`kθ`.
+
+| Therefore log(\ *r*\ /\ *a*) = *k*\ θ,
+
+| or, 1/\ *k* = θ/log(\ *r*\ /\ *a*).
+
+| Then, if θ increase by 2π, while *r* increases to *r*\ :sub:`1`,
+
+| 1/\ *k* = (θ + 2π)/log(\ *r*\ :sub:`1`\ /\ *a*),
+
+| which leads, by subtraction to
+
+| 1/\ *k* ⋅ log(\ *r*\ :sub:`1`\ /\ *r*) = 2π.
+
+| Now, as α tends to 0, *k* (i.e. cot α) tends to ∞, and therefore, as
+| *k* → ∞, log(\ *r*\ :sub:`1`\ /\ *r*) → ∞ and also *r*\ :sub:`1`\ /\ *r* → ∞.
+
+Therefore if one whorl exists, the radius vector of the other is infinite; in other words, there is nowhere, even in the near neighbourhood of the pole, a complete revolution of the spire. Our spiral shells of small constant angle, such as Dentalium, may accordingly be considered to represent sufficiently well the true commencement of their respective spirals.
+
+Let us return to the problem of how to ascertain, by direct measurement, the spiral angle of any particular shell. The method already employed is only applicable to complete spirals, that is to say to those in which the angle of the spiral is large, and furthermore it is inapplicable to portions, or broken fragments, of a shell. In the case of the broken fragment, it is plain that the determination of the angle is not merely of theoretic interest, but may be of great practical use to the conchologist as being the one and only way by which he may restore the outline of the missing portions. We have a considerable choice of methods, which have been summarised by, and are partly due to, a very careful student of the Cephalopoda, the late Rev. J. F. Blake [#fn515]_.
+
+----
+
+.. [#fn515] **[Note 515]** On the Measurement of the Curves formed by Cephalopods and other Mollusks. *Phil. Mag.* (5), VI, pp. 241–263, 1878.

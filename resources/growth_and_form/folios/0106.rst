@@ -1,0 +1,24 @@
+:folio: 0106
+:page: 85
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 13. Growth in weight of Silkworm. (From Ostwald, after Luciani and Lo Monaco.)
+
+While as a general rule, the better the animals be fed the quicker they grow and the sooner they metamorphose, Barfürth has pointed out the curious fact that a short spell of starvation, just before metamorphosis is due, appears to hasten the change.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 14. Growth in weight of Tadpole. (From Ostwald, after Schaper.)
+
+The negative growth, or actual loss of bulk and weight which often, and perhaps always, accompanies metamorphosis, is well shewn in the case of the eel [#fn114]_. The contrast of size is great between
+
+----
+
+.. [#fn114] **[Note 114]** Joh. Schmidt, Contributions to the Life-history of the Eel, *Rapports du Conseil Intern. pour l’exploration de la Mer*, vol. V, pp. 137–274, Copenhague, 1906.

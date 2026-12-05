@@ -1,0 +1,33 @@
+:folio: 0140
+:page: 119
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of easy determination, and it is a point of considerable interest to compare the phenomenon in evergreen and in deciduous trees. I happen to have no measurements at hand with which to make this comparison in the case of our native trees, but from a paper by Mr Charles E. Hall [#fn150]_ I have compiled certain mean values for growth in the climate of Uruguay.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 30. Half-yearly increments of growth, in cadets of various ages. (From Daffner’s data.)
+
+*Mean monthly increase in Girth of Evergreen and Deciduous Trees, at San Jorge, Uruguay.* (\ *After C. E. Hall.*) *Values expressed as percentages of total annual increase.*
+
+.. code-block:: text
+
+                Jan.  Feb.  Mar.  Apr.  May  June July  Aug.  Sept.  Oct.  Nov.  Dec.
+    Evergreens   9·1   8·8   8·6   8·9  7·7   5·4  4·3   6·0   9·1   11·1  10·8  10·2
+
+.. code-block:: text
+
+    Deciduous
+      trees     20·3  14·6   9·0   2·3  0·8   0·3   0·7  1·3   3·5    9·9  16·7  21·0
+
+The measurements taken were those of the girth of the tree, in mm., at three feet from the ground. The evergreens included species of Pinus, Eucalyptus and Acacia; the deciduous trees included Quercus, Populus, Robinia and Melia. I have merely taken mean values for these two groups, and expressed the monthly values as percentages of the mean annual increase. The result (as shewn by Fig. 31) is very much what we might have expected. The growth of the deciduous trees is completely arrested in winter-time, and the arrest is all but complete over
+
+----
+
+.. [#fn150] **[Note 150]** *Trans. Botan. Soc. Edinburgh*, XVIII, 1891, p. 456.

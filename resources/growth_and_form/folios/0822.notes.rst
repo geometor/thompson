@@ -1,0 +1,5 @@
+:folio: 0822
+:page: back_cover
+:kind: cover
+
+Visually inspected scan ``0822.png`` (leaf ``n821``): pebbled dark cloth back cover with typed author slip.

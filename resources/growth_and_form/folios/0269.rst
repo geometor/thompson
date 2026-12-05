@@ -1,0 +1,30 @@
+:folio: 0269
+:page: 248
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_05
+:section: Chapter V: The Forms of Cells
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 76. Various species of *Salpingoeca*.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 77. Various species of *Tintinnus*, *Dinobryon* and *Codonella*. (After Saville Kent and others.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 78. *Vaginicola.*
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 79. *Folliculina.*
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 80. *Trachelophyllum.* (After Wreszniowski.)
+
+Precisely the same series of unduloid forms may be traced in even greater variety among various other families or genera of the Infusoria. Sometimes, as in Vorticella itself, the unduloid is seen merely in the contour of the soft semifluid body of the living animal. At other times, as in Salpingoeca, Tintinnus, and many other genera, we have a distinct membranous cup, separate from the animal, but originally secreted by, and moulded upon, its semifluid living surface. Here we have an excellent illustration of the contrast between the different ways in which such a structure may be regarded and interpreted. The teleological explanation is that it is developed for the sake of protection, as a domicile and shelter for the little organism within. The mechanical explanation of the physicist (seeking only after the “efficient,” and not the “final” cause), is that it is

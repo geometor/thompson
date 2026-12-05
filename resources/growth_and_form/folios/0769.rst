@@ -1,0 +1,31 @@
+:folio: 0769
+:page: 748
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+hydroids which we inscribe therein (Fig. 372). The comparative smoothness or denticulation of the margin of the calycle, and the number of its denticles, constitutes an independent variation, and requires separate description; we have already seen (p. 236) that this denticulation is in all probability due to a particular physical cause.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 372. *a*, *Cladocarpus crenatus*, F.; *b*, *Aglaophenia pluma*, L.; *c*, *A. rhynchocarpa*, A.; *d*, *A cornuta*, K.; *e*, *A. ramulosa*, K.
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 373. *Argyropelecus Olfersi.*
+
+.. picture:: /_static/figures/fig_transform_affine_shear.svg
+   :alt: Rectangular Cartesian grid inscribing Argyropelecus Olfersi deformed by a 70-degree oblique affine shear into Sternoptyx diaphana (Figs. 373-374).
+   :caption: **Coordinate Transformation I — Rectangular Grid to $70^\circ$ Oblique Affine Shear (Ch. XVII, Figs. 373–374, p. 748).** Global shear $(x', y') = (x + y\cos 70^\circ, y\sin 70^\circ)$ maps *Argyropelecus Olfersi* into *Sternoptyx diaphana*.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 374. *Sternoptyx diaphana.*
+
+Among the fishes we discover a great variety of deformations, some of them of a very simple kind, while others are more striking and more unexpected. A comparatively simple case, involving a simple shear, is illustrated by Figs. 373 and 374. Fig. 373 represents, within Cartesian co-ordinates, a certain little oceanic fish known as *Argyropelecus Olfersi*. Fig. 474 represents precisely the same outline, transferred to a system of oblique co-ordinates whose

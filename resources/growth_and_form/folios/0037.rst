@@ -1,0 +1,24 @@
+:folio: 0037
+:page: 16
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+
+.. rubric:: Chapter II: On Magnitude
+
+To terms of magnitude, and of direction, must we refer all our conceptions of form. For the form of an object is defined when we know its magnitude, actual or relative, in various directions; and growth involves the same conceptions of magnitude and direction, with this addition, that they are supposed to alter in time. Before we proceed to the consideration of specific form, it will be worth our while to consider, for a little while, certain phenomena of spatial magnitude, or of the extension of a body in the several dimensions of space [#fn24]_.
+
+We are taught by elementary mathematics that, in similar solid figures, the surface increases as the square, and the volume as the cube, of the linear dimensions. If we take the simple case of a sphere, with radius *r*, the area of its surface is equal to 4π\ *r*\ :sup:`2`, and its volume to (4/3)π\ *r*\ :sup:`3`; from which it follows that the ratio of volume to surface, or *V*\ /\ *S*, is (1/3)\ *r*. In other words, the greater the radius (or the larger the sphere) the greater will be its volume, or its mass (if it be uniformly dense throughout), in comparison with its superficial area. And, taking *L* to represent any linear dimension, we may write the general equations in the form
+
+| *S* ∝ *L*\ :sup:`2`, *V* ∝ *L*\ :sup:`3`,
+| or *S* = *k* ⋅ *L*\ :sup:`2`, and *V* = *k′* ⋅ *L*\ :sup:`3`;
+| and *V*\ /\ *S* ∝ *L*.
+
+From these elementary principles a great number of consequences follow, all more or less interesting, and some of them of great importance. In the first place, though growth in length (let
+
+----
+
+.. [#fn24] **[Note 24]** Cf. Hans Przibram, *Anwendung elementarer Mathematik auf Biologische Probleme* (in Roux’s *Vorträge*, Heft III), Leipzig, 1908, p. 10.

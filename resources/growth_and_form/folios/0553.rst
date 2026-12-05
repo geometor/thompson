@@ -1,0 +1,39 @@
+:folio: 0553
+:page: 532
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+view as our chief object the investigation (on elementary lines) of the possible manner and range of variation of the molluscan shell.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 269.
+
+There is yet another equation to the logarithmic spiral, very commonly employed, and without the help of which we shall find that we cannot get far. It is as follows:
+
+| *r* = ε\ :sup:`θ cot α`.
+
+This follows directly from the fact that the angle α (the angle between the radius vector and the tangent to the curve) is constant.
+
+For, then,
+
+| tan α (= tan ϕ) = *r* *d*\ θ/\ *dr*,
+
+| therefore *dr*\ /\ *r* = *d*\ θ cot α,
+
+| and, integrating,
+
+| log *r* = θ cot α,
+
+| or *r* = ε\ :sup:`θ cot α`.
+
+.. rubric:: * * *
+
+As we have seen throughout our preliminary discussion, the two most important constants (or chief “specific characters,” as the naturalist would say) in any given logarithmic spiral, are (1) the magnitude of the angle of the spiral, or “constant angle,” α, and (2) the rate of increase of the radius vector for any given angle of revolution, θ. Of this latter, the simplest case is when θ = 2π, or 360°; that is to say when we compare the breadths, along the same radius vector, of two successive whorls. As our two magnitudes, that of the constant angle, and that of the ratio of the radii or breadths of whorl, are related to one another, we may determine either of them by actual measurement and proceed to calculate the other.
+
+In any complete spiral, such as that of Nautilus, it is (as we have seen) easy to measure any two radii (\ *r*), or the breadths in

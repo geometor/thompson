@@ -1,0 +1,19 @@
+:folio: 0611
+:page: 590
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+delicate structures endure; in dead shells, such as we are much more familiar with, every trace of them is broken and rubbed away. The growth of these long needles is explained (as we have already briefly mentioned, on p. 440) by the phenomenon which Lehmann calls *orientirte Adsorption*—the tendency for a crystalline structure to grow by accretion, not necessarily in the outward form of a “crystal,” but continuing in any direction or orientation which has once been impressed upon it: in this case the spicular growth is simply in direct continuation of the radial symmetry of the micro-crystalline elements of the shell-wall. Over the surface of the shell the radiating spicules tend to occur in a hexagonal pattern, symmetrically grouped around the pores which perforate the shell. Rhumbler has suggested that this arrangement is due to diffusion-currents, forming little eddies about the base of the pseudopodia issuing from the pores: the idea being borrowed from Bénard, to whom is due the discovery of this type or order of vortices [#fn541]_. In one of Bénard’s experiments a thin layer of paraffin is strewn with particles of graphite, then warmed to melting, whereupon each little solid granule becomes the centre of a vortex; by the interaction of these vortices the particles tend to be repelled to equal distances from one another, and in the end they are found to be arranged in a hexagonal pattern [#fn542]_. The analogy is plain between this experiment and those diffusion experiments by which Leduc produces his beautiful hexagonal systems of artificial cells, with which we have dealt in a previous chapter (p. 320).
+
+But let us come back to the shell itself, and consider particularly its spiral form. That the shell in the Foraminifera should tend towards a spiral form need not surprise us; for we have learned that one of the fundamental conditions of the production of a concrete spiral is just precisely what we have here, namely the gradual development of a structure by means of successive increments superadded to its exterior, which then form part, successively, of a permanent and rigid structure. This condition
+
+----
+
+.. [#fn541] **[Note 541]** Bénard, H, Les tourbillons cellulaires, *Ann. de Chimie* (8), XXIV, 1901. Cf. also the pattern of cilia on an Infusorian, as figured by Bütschli in Bronn’s *Protozoa*, III, p. 1281, 1887.
+
+.. [#fn542] **[Note 542]** A similar hexagonal pattern is obtained by the mutual repulsion of floating magnets in Mr R. W. Wood’s experiments, *Phil. Mag.* XLVI, pp. 162–164, 1898.

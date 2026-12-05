@@ -1,0 +1,6 @@
+:folio: 0016
+:page: ix
+:kind: frontmatter
+:unit: frontmatter
+
+Visually verified scan ``0016.png`` (leaf ``n15``, printed p. ix): List of Illustrations (Figs. 53–103).

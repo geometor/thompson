@@ -1,0 +1,5 @@
+:folio: 0815
+:page: blank_794
+:kind: blank
+
+Visually inspected scan ``0815.png`` (leaf ``n814``): blank verso of p. 793.

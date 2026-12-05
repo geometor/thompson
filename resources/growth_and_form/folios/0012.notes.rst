@@ -1,0 +1,6 @@
+:folio: 0012
+:page: v
+:kind: frontmatter
+:unit: ch_01
+
+Visually inspected scan ``0012.png`` (leaf ``n11``, p. [v]): opening page of Thompson's Prefatory Note (*'for indeed it is "all preface" from beginning to end'*).

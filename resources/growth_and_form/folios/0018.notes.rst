@@ -1,0 +1,6 @@
+:folio: 0018
+:page: xi
+:kind: frontmatter
+:unit: frontmatter
+
+Visually verified scan ``0018.png`` (leaf ``n17``, printed p. xi): List of Illustrations (Figs. 154–208).

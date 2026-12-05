@@ -1,0 +1,37 @@
+:folio: 0424
+:page: 403
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the growth of the whole system is mainly in a vertical direction, which is as much as to say that the more actively growing protoplasm, or at least the strongest osmotic force, will be found near the apex; where indeed there is obviously more external surface for osmotic action. It will therefore be that one of the two cells which contains, or constitutes, the apex which will grow more rapidly than the other, and which therefore will be the first to divide, and indeed in any case, it will usually be this one of the two which will tend to divide first, inasmuch as the triangular and not the quadrangular half is bound to constitute the apex [#fn405]_. It is obvious that (unless the act of division be so long postponed that the cell has become quasi-cylindrical) it will divide by another oblique partition, starting from, and running at right angles to, the first. And so division will proceed,
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 185. Gemma of Moss. (After Campbell.)
+
+by oblique alternate partitions, each one tending to be, at first, perpendicular to that on which it is based and also to the peripheral wall; but all these points of contact soon tending, by reason of the equal tensions of the three films or surfaces which meet there, to form angles of 120°. There will always be, in such a case, a single apical cell, of a more or less distinctly triangular form. The annexed figure of the developing antheridium of a Liverwort (Riccia) is a typical example of such a case. In Fig. 185 which represents a “gemma” of a Moss, we see just the same thing; with this addition, that here the lower of the two original cells has grown even more quickly than the other, constituting a long cylindrical stalk, and dividing in accordance with its shape, by means of transverse septa.
+
+In all such cases as these, the cells whose development we have studied will in turn tend to subdivide, and the manner in which they will do so must depend upon their own proportions; and in all cases, as we have already seen, there will sooner or later be a tendency to the formation of periclinal walls, cutting off an “epidermal layer of cells,” as Fig. 186 illustrates very well.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 186. Development of antheridium of *Riccia*. (After Campbell.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 187. Section of growing shoot of Selaginella, diagrammatic.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 188. Embryo of Jungermannia. (After Kienitz-Gerloff.)
+
+The method of division by means of oblique partitions is a common one in the case of ‘growing points’; for it evidently
+
+----
+
+.. [#fn405] **[Note 405]** Cf. p. 369.

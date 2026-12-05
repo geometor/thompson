@@ -1,0 +1,21 @@
+:folio: 0452
+:page: 431
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+smaller intermediate rhythms, likewise manifested in certain cases of the same kind; that the alternate banding of the antennae (for instance in *Sesia spheciformis*), a pigmentation not concurrent with the segmented structure of the antenna, is explicable in the same way; and that the “ocelli,” for instance of the Emperor moth, are typical illustrations of the common concentric type. Darwin’s well-known disquisition [#fn442]_ on the ocellar pattern of the feathers of the Argus Pheasant, as a result of sexual selection, will occur to the reader’s mind, in striking contrast to this or to any other direct physical explanation [#fn443]_. To turn from the distribution of pigment to more deeply seated structural characters, Leduc has shewn how, for instance, the laminar structure of the cornea or the lens is again, apparently, a similar phenomenon. In the lens of the fish’s eye, we have a very curious appearance, the consecutive lamellae being roughened or notched by close-set, interlocking sinuosities; and precisely the same appearance, save that it is not quite so regular, is presented in one of Küster’s figures as the effect of precipitating a little sodium phosphate in a gelatinous medium. Biedermann has studied, from the same point of view, the structure and development of the molluscan shell, the problem which Rainey had first attacked more than fifty years before [#fn444]_; and Liesegang himself has applied his results to the formation of pearls, and to the development of bone [#fn445]_.
+
+----
+
+.. [#fn442] **[Note 442]** *Descent of Man*, II, pp. 132–153, 1871.
+
+.. [#fn443] **[Note 443]** As a matter of fact, the phenomena associated with the development of an “ocellus” are or may be of great complexity, inasmuch as they involve not only a graded distribution of pigment, but also, in “optical” coloration, a symmetrical distribution of structure or form. The subject therefore deserves very careful discussion, such as Bateson gives to it (\ *Variation*, chap. xii). This, by the way, is one of the very rare cases in which Bateson appears inclined to suggest a purely physical explanation of an organic phenomenon: “The suggestion is strong that the whole series of rings (in *Morpho*) may have been formed by some one central disturbance, somewhat as a series of concentric waves may be formed by the splash of a stone thrown into a pool, etc.”
+
+.. [#fn444] **[Note 444]** Cf. also Sir D. Brewster, On optical properties of Mother of Pearl, *Phil. Trans.* 1814, p. 397.
+
+.. [#fn445] **[Note 445]** Biedermann, W., Ueber die Bedeutung von Kristallisationsprozessen der Skelette wirbelloser Thiere, namentlich der Molluskenschalen, *Z. f. allg. Physiol.* I, p. 154, 1902; Ueber Bau und Entstehung der Molluskenschale, *Jen. Zeitschr.* XXXVI, pp. 1–164, 1902. Cf. also Steinmann, Ueber Schale und Kalksteinbildungen, *Ber. Naturf. Ges. Freiburg i. Br* IV, 1889; Liesegang, *Naturw. Wochenschr.* p. 641, 1910.

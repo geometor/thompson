@@ -1,0 +1,23 @@
+:folio: 0129
+:page: 108
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+conditions. Réaumur was the first to shew, and the observation was repeated by Bonnet [#fn136]_, that the rate of growth or development of the chick was dependent on temperature, being retarded at temperatures below and somewhat accelerated at temperatures above the normal temperature of incubation, that is to say the temperature of the sitting hen. In the case of plants the fact that growth is greatly affected by temperature is a matter of familiar knowledge; the subject was first carefully studied by Alphonse De Candolle, and his results and those of his followers are discussed in the textbooks of Botany [#fn137]_.
+
+That variation of temperature constitutes only one factor in determining the rate of growth is admirably illustrated in the case of the Bamboo. It has been stated (by Lock) that in Ceylon the rate of growth of the Bamboo is directly proportional to the humidity of the atmosphere: and again (by Shibata) that in Japan it is directly proportional to the temperature. The two statements have been ingeniously and satisfactorily reconciled by Blackman [#fn138]_, who suggests that in Ceylon the temperature-conditions are all that can be desired, but moisture is apt to be deficient: while in Japan there is rain in abundance but the average temperature is somewhat too low. So that in the one country it is the one factor, and in the other country it is the other, which is *essentially* variable.
+
+The annexed diagram (Fig. 25), shewing the growth in length of the roots of some common plants during an identical period of forty-eight hours, at temperatures varying from about 14° to 37° C., is a sufficient illustration of the phenomenon. We see that in all cases there is a certain optimum temperature at which the rate of growth is a maximum, and we can also see that on either side of this optimum temperature the acceleration of growth, positive or negative, with increase of temperature is rapid, while at a distance from the optimum it is very slow. From the data given by Sachs and others, we see further that this optimum temperature is very much the same for all the common plants of our own climate which have as yet been studied; in them it is
+
+----
+
+.. [#fn136] **[Note 136]** Réaumur: *L’art de faire éclore et élever en toute saison des oiseaux domestiques, foit par le moyen de la chaleur du fumier*, Paris, 1749.
+
+.. [#fn137] **[Note 137]** Cf. (\ *int. al.*) de Vries, H., Matériaux pour la connaissance de l’influence de la température sur les plantes, *Arch. Néerl.* V, 385–401, 1870. Köppen, Wärme und Pflanzenwachstum, *Bull. Soc. Imp. Nat. Moscou.* XLIII, pp. 41–110, 1870.
+
+.. [#fn138] **[Note 138]** Blackman, F. F., *Ann. of Botany*, XIX, p. 281, 1905.

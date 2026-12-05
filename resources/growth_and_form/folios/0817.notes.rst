@@ -1,0 +1,6 @@
+:folio: 0817
+:page: adv_2
+:kind: backmatter
+:unit: backmatter
+
+Visually inspected scan ``0817.png`` (leaf ``n816``, publisher's catalogue p. 2): continuation of 1917 Cambridge University Press biological catalogue (Francis Darwin through Seward; C. F. Clay, Manager).

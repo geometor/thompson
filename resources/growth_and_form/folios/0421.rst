@@ -1,0 +1,16 @@
+:folio: 0421
+:page: 400
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+
+\(1) Suppose, in the first place, that the axis of growth lies symmetrically in one of the original quadrantal cells of a segmenting disc; and let this growing cell elongate with comparative rapidity before it subdivides. When it does divide, it will necessarily do so by a transverse partition, concave towards the apex of the cell: and, as further elongation takes place, the cylindrical structure which will be developed thereby will tend to be again and again subdivided by similar concave transverse partitions. If at any time, through this process of concurrent elongation and subdivision, the apical cell become equivalent to, or less than, a hemisphere, it will next divide by means of a longitudinal, or vertical partition; and similar longitudinal partitions will arise in the other segments of the cylinder, as soon as it comes about that their length (in the direction of the axis) is less than their breadth.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 182.
+
+But when we think of this structure in the solid, we at once perceive that each of these flattened segments of the cylinder, into which our cylinder has divided, is equivalent to a flattened circular disc; and its further division will accordingly tend to proceed like any other flattened disc, namely into four quadrants, and afterwards by anticlines and periclines in the usual way.

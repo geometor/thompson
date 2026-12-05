@@ -1,0 +1,52 @@
+:folio: 0564
+:page: 543
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+the opposite side of the radius vector to *P*, and is therefore imaginary. This final condition is exhibited in Argonauta.
+
+The limiting values of λ are easily ascertained.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig 279
+
+In Fig. 279 we have portions of two successive whorls, whose corresponding points on the same radius vector (as *R* and *R′*) are, therefore, at a distance apart corresponding to 2π. Let *r* and *r′* refer to the inner, and *R*, *R′* to the outer sides of the two whorls. Then, if we consider
+
+| *R* = *a* *e*\ :sup:`θ cot α`,
+
+| it follows that *R′* = *a* *e*\ :sup:`(θ + 2π)cot α`,
+
+| *r* = λ\ *a* *e*\ :sup:`θ cot α` = *a* *e*\ :sup:`(θ − β)cot α`,
+
+| and *r′* = λ\ *a* *e*\ :sup:`(θ + 2π)cot α` = *a* *e*\ :sup:`(θ + 2π − β)cot α`.
+
+Now in the three cases (\ *a*, *b*, *c*) represented in Fig. 278, it is plain that *r′* ⪌ *R*, respectively. That is to say,
+
+| λ\ *a* *e*\ :sup:`(θ + 2π)cot α` ⪌ *a* *e*\ :sup:`θ cot α`,
+
+| and λ\ *e*\ :sup:`2π cot α` ⪌ 1.
+
+The case in which λ\ *e*\ :sup:`2π cot α` = 1, or −log λ = 2π cot α log ε, is the case represented in Fig. 278, *b*: that is to say, the particular case, for each value of α, where the consecutive whorls just touch, without interspace or overlap. For such cases, then, we may tabulate the values of λ, as follows:
+
+.. code-block:: text
+
+    Constant angle      Ratio (λ) of rate of growth of inner border of tube,
+    α of spiral             as compared with that of the outer border
+
+.. code-block:: text
+
+         89°                           ·896
+         88                            ·803
+         87                            ·720
+         86                            ·645
+         85                            ·577
+         80                            ·330
+         75                            ·234
+         70                            ·1016
+         65                            ·0534

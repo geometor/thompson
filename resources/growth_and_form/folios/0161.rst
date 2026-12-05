@@ -1,0 +1,21 @@
+:folio: 0161
+:page: 140
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+day; or it may have had within the first three days a change of direction, or “point of inflection,” and may then have sprung at once from the base-line at zero. That is to say, there may
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 35. Curve of regenerative growth in tadpoles’ tails. (From M. L. Durbin’s data.)
+
+have been an intervening “latent period,” during which no growth
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 36. Mean daily increments, corresponding to Fig. 35.

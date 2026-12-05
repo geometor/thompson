@@ -1,0 +1,6 @@
+:folio: 0032
+:page: 11
+:kind: body
+:unit: ch_01
+
+Archival scan ``0032.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n31``, printed p. 11) — *Chapter I: Introductory*.

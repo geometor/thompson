@@ -1,0 +1,11 @@
+:folio: 0515
+:page: 494
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+of the florets in the sunflower; a true spiral, though not, by the way, so easy of investigation, is presented to us by the outline of a cordate leaf; and yet again, we can recognise typical though transitory spirals in the coil of an elephant’s trunk, in the “circling

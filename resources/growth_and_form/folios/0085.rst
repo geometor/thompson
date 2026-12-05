@@ -1,0 +1,23 @@
+:folio: 0085
+:page: 64
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+which draws us down when we would fain rise up [#fn97]_. For against gravity we fight all our days, in every movement of our limbs, in every beat of our hearts; it is the indomitable force that defeats us in the end, that lays us on our deathbed, that lowers us to the grave [#fn98]_.
+
+Side by side with the curve which represents growth in length, or stature, our diagram shows the curve of weight [#fn99]_. That this curve is of a very different shape from the former one, is accounted for in the main (though not wholly) by the fact which we have already dealt with, that, whatever be the law of increment in a linear dimension, the law of increase in volume, and therefore in weight, will be that these latter magnitudes tend to vary as the cubes of the linear dimensions. This however does not account for the change of direction, or “point of inflection” which we observe in the curve of weight at about one or two years old, nor for certain other differences between our two curves which the scale of our diagram does not yet make clear. These differences are due to the fact that the form of the child is altering with growth, that other linear dimensions are varying somewhat differently from length or stature, and that consequently the growth in bulk or weight is following a more complicated law.
+
+Our curve of growth, whether for weight or length, is a direct picture of velocity, for it represents, as a connected series, the successive epochs of time at which successive weights or lengths are attained. But, as we have already in part seen, a great part of the interest of our curve lies in the fact that we can see from it, not only that length (or some other magnitude) is changing, but that the *rate of change* of magnitude, or rate of growth, is itself changing. We have, in short, to study the phenomenon of *acceleration*: we have begun by studying a velocity, or rate of
+
+----
+
+.. [#fn97] **[Note 97]** “\ *Lou pes, mèstre de tout* [Le poids, maître de tout], *mèstre sènso vergougno, Que te tirasso en bas de sa brutalo pougno*,” J. H. Fabre, *Oubreto prouvençalo*, p. 61.
+
+.. [#fn98] **[Note 98]** The continuity of the phenomenon of growth, and the natural passage from the phase of increase to that of decrease or decay, are admirably discussed by Enriques, in “La morte,” *Riv. di Scienza*, 1907, and in “Wachsthum und seine analytische Darstellung,” *Biol. Centralbl.* June, 1909. Haller (\ *Elem*. VII, p. 68) recognised *decrementum* as a phase of growth, not less important (theoretically) than *incrementum*: “\ *tristis, sed copiosa, haec est materies*.”
+
+.. [#fn99] **[Note 99]** Cf. (\ *int. al.*), Friedenthal, H., Das Wachstum des Körpergewichtes ... in verschiedenen Lebensältern, *Zeit. f. allg. Physiol.* IX, pp. 487–514, 1909.

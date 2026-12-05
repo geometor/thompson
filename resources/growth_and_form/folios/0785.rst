@@ -1,0 +1,21 @@
+:folio: 0785
+:page: 764
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+system, as is shown in the figure. In this case I have attempted to produce the network beyond the region which is actually required to include the diagram of the horse’s skull, in order to show better the form of the general transformation, with a part only of which we have actually to deal.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 399. Horse’s skull.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 400. Rabbit’s skull.
+
+It is at first sight not a little surprising to find that we can pass, by a cognate and even simpler transformation, from our Perissodactyle skulls to that of the rabbit; but the fact that we can easily do so is a simple illustration of the undoubted affinity which exists between the Rodentia, especially the family of the Leporidae, and the more primitive Ungulates. For my part, I would go further; for I think there is strong reason to believe that the Perissodactyles are more closely related to the Leporidae than the former are to the other Ungulates, or than the Leporidae are to the rest of the Rodentia. Be that as it may, it is obvious from Fig. 400 that the rabbit’s skull conforms to a system of

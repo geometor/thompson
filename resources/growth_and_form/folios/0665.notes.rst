@@ -1,0 +1,6 @@
+:folio: 0665
+:page: 644
+:kind: body
+:unit: ch_14
+
+Archival scan ``0665.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n664``, printed p. 644) — *Chapter XIV: On Leaf-Arrangement, or Phyllotaxis*. 1917 source illustrations on this folio: Fig. 325. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_phyllotaxis_parastichy.svg``. Authorial footnote(s) transcribed on this folio: Note 580.

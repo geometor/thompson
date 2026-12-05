@@ -3,6 +3,8 @@
 :breadcrumb_title: Summary
 :order: 10
 :tracks: English: index | Summary: summary | Notes: notes
+:folio: 0509
+:folios: 0509, 0510, 0511, 0512, 0513
 
 .. _growth-and-form-ch_10-summary:
 

@@ -1,0 +1,21 @@
+:folio: 0703
+:page: 682
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+lines from the head to the tubular shaft of the bone, and these bundles of lines were crossed by others, with so nice a regularity of arrangement that each intercrossing was as nearly as possible an orthogonal one: that is to say, the one set of fibres crossed the other everywhere at right angles. A great engineer, Professor Culmann of Zürich (to whom, by the way, we owe the whole modern method of “graphic statics”), happened to see some of Meyer’s drawings and preparations, and he recognised in a moment that in the arrangement of the trabeculae we had
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 335. Crane-head and femur. (After Culmann and H. Meyer.)
+
+.. picture:: /_static/figures/fig_culmann_femur_trajectories.svg
+   :alt: Culmann's curved Fairbairn crane showing orthogonal principal compression and tension trajectories beside Meyer's cancellous trabecular arch system in the human femur (Fig. 335).
+   :caption: **Culmann's Fairbairn Crane and Meyer's Orthogonal Trabecular Trajectories in the Human Femur (Ch. XVI, Fig. 335, p. 682).** Cancellous bone lamellae align along shear-free lines of principal compression (solid) and tension (dashed).
+
+nothing more nor less than a diagram of the lines of stress, or directions of compression and tension, in the loaded structure: in short, that nature was strengthening the bone in precisely the manner and direction in which strength was needed. In the accompanying diagram of a crane-head, by Culmann, we recognise a slight modification (caused entirely by the curved shape of the structure) of the still simpler lines of tension and compression which we have already seen in our end-supported beam as represented in Fig. 332. In the shaft of the crane, the concave

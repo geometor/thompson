@@ -1,0 +1,35 @@
+:folio: 0114
+:page: 93
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+*The Length of the Head in Man at various Ages.*
+
+| (\ *After Quetelet, p. 207.*)
+
+.. code-block:: text
+
+                           Men                       Women
+             ──────────────────────────      ──────────────────────
+      Age    Total height  Head   Ratio      Height  Head†    Ratio
+                  m.        m.                m.      m.
+     Birth      0·500      0·111   4·50      0·494   0·111    4·45
+     1 year     0·698      0·154   4·53      0·690   0·154    4·48
+     2 years    0·791      0·173   4·57      0·781   0·172    4·54
+     3 years    0·864      0·182   4·74      0·854   0·180    4·74
+     5 years    0·987      0·192   5·14      0·974   0·188    5·18
+    10 years    1·273      0·205   6·21      1·249   0·201    6·21
+    15 years    1·513      0·215   7·04      1·488   0·213    6·99
+    20 years    1·669      0·227   7·35      1·574   0·220    7·15
+    30 years    1·686      0·228   7·39      1·580   0·221    7·15
+    40 years    1·686      0·228   7·39      1·580   0·221    7·15
+
+† A smooth curve, very similar to this, for the growth in “auricular height” of the girl’s head, is given by Pearson, in *Biometrika*, III, p. 141. 1904.
+
+As regards external form, very similar differences exist, which however we must express in terms not of weight but of length. Thus the annexed table shews the changing ratios of the vertical length of the head to the entire stature; and while this ratio constantly diminishes, it will be seen that the rate of change is greatest (or the coefficient of acceleration highest) between the ages of about two and five years.
+
+In one of Quetelet’s tables (\ *supra*, p. 63), he gives measurements of the total span of the outstretched arms in man, from year to year, compared with the vertical stature. The two measurements are so nearly identical in actual magnitude that a direct comparison by means of curves becomes unsatisfactory; but I have reduced Quetelet’s data to percentages, and it will be seen from Fig. 19 that the percentage proportion of span to height undergoes a remarkable and steady change from birth to the age of twenty years; the man grows more rapidly in stretch of arms than he does in height, and the span which was less than

@@ -1,0 +1,6 @@
+:folio: 0183
+:page: 162
+:kind: body
+:unit: ch_04
+
+Archival scan ``0183.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n182``, printed p. 162) — *Chapter IV: On the Internal Form and Structure of the Cell*. Authorial footnote(s) transcribed on this folio: Note 210, Note 211, Note 212.

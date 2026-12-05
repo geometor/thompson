@@ -1,0 +1,14 @@
+:folio: 0117
+:page: 96
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 20. Rate of growth in successive zones near the tip of the bean-root.
+
+The several values in this table lie very nearly (as we see by Fig. 20) in a smooth curve; in other words a definite law, or principle of continuity, connects the rates of growth at successive points along the growing axis of the root. Moreover this curve, in its general features, is singularly like those acceleration-curves which we have already studied, in which we plotted the rate of growth against successive intervals of time, as here we have plotted it against successive spatial intervals of an actual growing structure. If we suppose for a moment that the velocities of growth had been transverse to the axis, instead of, as in this case, longitudinal and parallel with it, it is obvious that these same velocities would have given us a leaf-shaped structure, of which our curve in Fig. 20 (if drawn to a suitable scale) would represent the actual outline on either side of the median axis; or, again, if growth had been not confined to one plane but symmetrical about the axis, we should have had a sort of turnip-shaped root,

@@ -1,0 +1,29 @@
+:folio: 0761
+:page: 740
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+value of *x*, will enable us, from any drawing of the ox’s foot, to construct a figure of that of the sheep or of the giraffe with remarkable accuracy.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 363.
+
+That underlying the varying amounts of extension to which the parts or segments of the limb have been subject there is a law, or principle of continuity, may be discerned from such a diagram as the above (Fig. 363), where the values of *y* in the case of the ox are plotted as a straight line, and the corresponding values for the sheep (extracted from the above table) are seen to form a more or less regular and even curve. This simple graphic result implies the existence of a comparatively simple equation between *y* and *y′*.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 364. (After Albert Dürer.)
+
+An elementary application of the principle of co-ordinates to the study of proportion, as we have here used it to illustrate the varying proportions of a bone, was in common use in the sixteenth and seventeenth centuries by artists in their study of the human form. The method is probably much more ancient, and may even be classical [#fn654]_; it is fully described and put in practice by Albert Dürer in his *Geometry*, and especially in his *Treatise on Proportion* [#fn655]_. In this latter work, the manner in which the
+
+----
+
+.. [#fn654] **[Note 654]** Cf. Vitruvius, III, 1.
+
+.. [#fn655] **[Note 655]** *Les quatres livres d’Albert Dürer de la proportion des parties et pourtraicts des corps humains*, Arnheim, 1613, folio (and earlier editions). Cf. also Lavater, *Essays on Physiognomy*, III, p. 271, 1799.

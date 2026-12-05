@@ -1,0 +1,23 @@
+:folio: 0148
+:page: 127
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+their young alive; males disappear altogether in the more concentrated brines, and then the females lay eggs, which, however, only begin to develop when the salinity is somewhat reduced.
+
+The best-known case is the little “brine-shrimp,” *Artemia salina*, found, in one form or another, all the world over, and first discovered more than a century and a half ago in the salt-pans at Lymington. Among many allied forms, one, *A. milhausenii*, inhabits the natron-lakes of Egypt and Arabia, where, under the name of “loul,” or “Fezzan-worm,” it is eaten by the Arabs [#fn162]_. This fact is interesting, because it indicates (and investigation has apparently confirmed) that the tissues of the creature are not impregnated with salt, as is the medium in which it lives. The fluids of the body, the *milieu interne* (as Claude Bernard called them [#fn163]_), are no more salt than are those of any ordinary crustacean or other animal, but contain only some 0·8 per cent. of NaCl [#fn164]_, while the *milieu externe* may contain 10, 20, or more per cent. of this and other salts; which is as much as to say that the skin, or body-wall, of the creature acts as a “semi-permeable membrane,” through which the dissolved salts are not permitted to diffuse, though water passes through freely: until a statical equilibrium (doubtless of a complex kind) is at length attained.
+
+Among the structural changes which result from increased concentration of the brine (partly during the life-time of the individual, but more markedly during the short season which suffices for the development of three or four, or perhaps more, successive generations), it is found that the tail comes to bear fewer and fewer bristles, and the tail-fins themselves tend at last to disappear; these changes corresponding to what have been
+
+----
+
+.. [#fn162] **[Note 162]** These “Fezzan-worms,” when first described, were supposed to be “insects’ eggs”; cf. Humboldt, *Personal Narrative*, VI, i, 8, note; Kirby and Spence, Letter X.
+
+.. [#fn163] **[Note 163]** Cf. *Introd. à l’étude de la médecine expérimentale*, 1885, p. 110.
+
+.. [#fn164] **[Note 164]** Cf. Abonyi, *Z. f. w. Z.* CXIV, p. 134, 1915. But Frédéricq has shewn that the amount of NaCl in the blood of Crustacea (\ *Carcinus moenas*) varies, and all but corresponds, with the density of the water in which the creature has been kept (\ *Arch. de Zool. Exp. et Gén.* (2), III, p. xxxv, 1885); and other results of Frédéricq’s, and various data given or quoted by Bottazzi (Osmotischer Druck und elektrische Leitungsfähigkeit der Flüssigkeiten der Organismen, in Asher-Spiro’s *Ergebn. d. Physiologie*, VII, pp. 160–402, 1908) suggest that the case of the brine-shrimps must be looked upon as an extreme or exceptional one.

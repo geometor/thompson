@@ -1,0 +1,35 @@
+:folio: 0385
+:page: 364
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+sector, such as that shewn in Fig. 149, that a *periclinal* partition is the smallest by which we can possibly bisect the cell; we want, accordingly, to know the limits below which the periclinal partition is always the best, and above which the anticlinal arc, as in the case of the whole quadrant, has the advantage in regard to smallness of surface area.
+
+This may be easily determined; for the preceding investigation is a perfectly general one, and the results hold good for sectors of any other arc, as well as for the quadrant, or arc of 90°. That is to say, the length of the partition-wall *MP* is always determined by the angle θ, according to our equation *MP* = *a*\ θ cot θ; and the angle θ has a definite relation to α, the angle of arc.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 149.
+
+Moreover, in the case of the periclinal boundary, *RS* (Fig. 147) (or *ab*, Fig. 149), we know that, if it bisect the cell,
+
+| *RS* = *a* ⋅ α/√2.
+
+Accordingly, the arc *RS* will be just equal to the arc *MP* when
+
+| θ cot θ = α/√2.
+
+| When      θ cot θ > α/√2 or *MP* > *RS*,
+
+| then division will take place as in *RS*.
+
+| When      θ cot θ < α/√2, or *MP* < *RS*,
+
+| then division will take place as in *MP*.
+
+In the accompanying diagram (Fig. 150), I have plotted the various magnitudes with which we are concerned, in order to exhibit the several limiting values. Here we see, in the first place, the curve marked α, which shews on the (left-hand) vertical scale the various possible magnitudes of that angle (viz. the angle

@@ -1,0 +1,39 @@
+:folio: 0061
+:page: 40
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+same scale the minute ultramicroscopic particles of colloid gold would be represented by the finest dots which we could make visible to the naked eye upon the paper.
+
+A bacillus of ordinary, typical size is, say, 1 µ in length. The length (or height) of a man is about a million and three-quarter times as great, i.e. 1·75 metres, or 1·75 × 10\ :sup:`6` µ; and the mass of the man is in the neighbourhood of five million, million, million (5 × 10\ :sup:`18`) times greater than that of the bacillus. If we ask whether there may not exist organisms as much less than the bacillus as the bacillus is less than the dimensions of a man, it is very easy to see that this is quite impossible, for we are rapidly approaching a point where the question of molecular dimensions, and of the ultimate divisibility of matter, begins to call for our attention, and to obtrude itself as a crucial factor in the case.
+
+Clerk Maxwell dealt with this matter in his article “Atom [#fn67]_,” and, in somewhat greater detail, Errera discusses the question on the following lines [#fn68]_. The weight of a hydrogen molecule is, according to the physical chemists, somewhere about 8·6 × 2 × 10\ :sup:`−22` milligrammes; and that of any other element, whose molecular weight is *M*, is given by the equation
+
+| (\ *M*) = 8·6 × *M* × 10\ :sup:`−22`.
+
+Accordingly, the weight of the atom of sulphur may be taken as
+
+| 8·6 × 32 × 10\ :sup:`−22` mgm. = 275 × 10\ :sup:`−22` mgm.
+
+The analysis of ordinary bacteria shews them to consist [#fn69]_ of about 85% of water, and 15% of solids; while the solid residue of vegetable protoplasm contains about one part in a thousand of sulphur. We may assume, therefore, that the living protoplasm contains about
+
+| 1/1000 × 15/100 = 15 × 10\ :sup:`−5`
+
+parts of sulphur, taking the total weight as = 1.
+
+But our little micrococcus, of 0·15 µ in diameter, would, if it were spherical, have a volume of
+
+| π/6 × 0·15\ :sup:`3` µ = 18 × 10\ :sup:`−4` cubic microns;
+
+----
+
+.. [#fn67] **[Note 67]** *Encyclopaedia Britannica*, 9th edit., vol. III, p. 42, 1875.
+
+.. [#fn68] **[Note 68]** Sur la limite de petitesse des organismes, *Bull. Soc. R. des Sc. méd. et nat. de Bruxelles*, Jan. 1903; *Rec. d’œuvres* (\ *Physiol. générale*), p. 325.
+
+.. [#fn69] **[Note 69]** Cf. A. Fischer, *Vorlesungen über Bakterien*, 1897, p. 50.

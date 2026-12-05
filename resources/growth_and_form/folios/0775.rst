@@ -1,0 +1,21 @@
+:folio: 0775
+:page: 754
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+to points where our rectangular co-ordinates intersect particular bones or other recognisable features in our typical crocodile, we shall easily discover that the lines joining these points in *Notosuchus* fall into such a co-ordinate network as that which is represented in Fig. 383, *c*. To all intents and purposes, then, this not very complex system, representing one harmonious “deformation,” accounts for *all* the differences between the two figures, and is sufficient to enable one at any time to reconstruct a detailed drawing, bone for bone, of the skull of *Notosuchus* from the model furnished by the common crocodile.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 384. Pelvis of (A) *Stegosaurus*; (B) *Camptosaurus*.
+
+The many diverse forms of Dinosaurian reptiles, all of which manifest a strong family likeness underlying much superficial diversity, furnish us with plentiful material for comparison by the method of transformations. As an instance, I have figured the pelvic bones of *Stegosaurus* and of *Camptosaurus* (Fig. 384, *a*, *b*) to show that, when the former is taken as our Cartesian type, a slight curvature and an approximately logarithmic extension of the *x*-axis brings us easily to the configuration of the other. In the original specimen of *Camptosaurus* described by Marsh [#fn658]_, the anterior portion of the iliac bone is missing; and in Marsh’s restoration this part of the bone is drawn as though it came somewhat abruptly to a sharp point. In my figure I
+
+----
+
+.. [#fn658] **[Note 658]** *Dinosaurs of North America*, pl. LXXXI, etc. 1896.

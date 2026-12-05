@@ -1,0 +1,32 @@
+:folio: 0542
+:page: 521
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+*Turbo duplicatus.*
+
+.. code-block:: text
+
+    Relative widths of  Logarithms of      Difference of
+    successive whorls   successive whorls  successive logarithms
+    131                 2·11727              —
+    112                 2·04922            ·06805
+     94                 1·97313            ·07609
+     80                 1·90309            ·07004
+     67                 1·82607            ·07702
+     57                 1·75587            ·07020
+     48                 1·68124            ·07463
+     41                 1·161278           ·06846
+                           Mean difference ·07207
+
+And ·07207 is the logarithm of 1·1805.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 263. Operculum of Turbo.
+
+The logarithmic spiral is not only very beautifully manifested in the molluscan shell, but also, in certain cases, in the little lid or “operculum” by which the entrance to the tubular shell is closed after the animal has withdrawn itself within. In the spiral shell of *Turbo*, for instance, the operculum is a thick calcareous structure, with a beautifully curved outline, which grows by successive increments applied to one portion of its edge, and shews, accordingly, a spiral line of growth upon its surface. The successive increments leave their traces on the surface of the operculum

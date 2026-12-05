@@ -1,0 +1,21 @@
+:folio: 0789
+:page: 768
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+separately. The enlargement of the eye, like the modification in form and number of the teeth, is a separate phenomenon, which supplements but in no way contradicts our general comparison of the skulls taken in their entirety.
+
+.. rubric:: * * *
+
+Before we leave the Perissodactyla and their allies, let us look a little more closely into the case of the horse and its immediate relations or ancestors, doing so with the help of a set of diagrams which I again owe to Mr Gerard Heilmann [#fn660]_. Here we start afresh, with the skull (Fig. 402, *A*) of *Hyracotherium* (or *Eohippus*), inscribed in a simple Cartesian network. At the other end of the series (\ *H*) is a skull of Equus, in its own corresponding network; and the intermediate stages (\ *B*–\ *G*) are all drawn by direct and simple interpolation, as in Mr Heilmann’s former series of drawings of *Archaeopteryx* and *Apatornis*. In this present case, the relative magnitudes are shewn, as well as the forms, of the several skulls. Alongside of these reconstructed diagrams, are set figures of certain extinct “horses” (Equidae or Palaeotheriidae), and in two cases, viz. *Mesohippus* and *Protohippus* (\ *M*, *P*), it will be seen that the actual fossil skull coincides in the most perfect fashion with one of the hypothetical forms or stages which our method shews to be implicitly involved in the transition from *Hyracotherium* to *Equus*. In a third case, that of *Parahippus* (\ *Pa*), the correspondence (as Mr Heilmann points out) is by no means exact. The outline of this skull comes nearest to that of the hypothetical transition stage *D*, but the “fit” is now a bad one; for the skull of *Parahippus* is evidently a longer, straighter and narrower skull, and differs in other minor characters besides. In short, though some writers have placed *Parahippus* in the direct line of descent between *Equus* and *Eohippus*, we see at once that there is no place for it there, and that it must, accordingly, represent a somewhat divergent branch or offshoot of the Equidae [#fn661]_. It may be noticed, especially in the case of *Protohippus*
+
+----
+
+.. [#fn660] **[Note 660]** These and also other coordinate diagrams will be found in Mr G. Heilmann’s book *Fuglenes Afstamning*, 398 pp., Copenhagen, 1916; see especially pp. 368–380.
+
+.. [#fn661] **[Note 661]** Cf. W. B. Scott (\ *Amer. Journ. of Science*, XLVIII, pp. 335–374, 1894), “We find that any mammalian series at all complete, such as that of the horses, is remarkably continuous, and that the progress of discovery is steadily filling up what few gaps remain. So closely do successive stages follow upon one another that it is sometimes extremely difficult to arrange them all in order, and to distinguish clearly those members which belong in the main line of descent, and those which represent incipient branches. Some phylogenies actually suffer from an embarrassment of riches.”

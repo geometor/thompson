@@ -1,0 +1,21 @@
+:folio: 0592
+:page: 571
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+increments or “rings of growth,” but has developed as a whole.) A thickened “rib” is often, perhaps generally, present on the dorsal side of the little conical shell. In a few cases (Limacina, Peraclis) the tube becomes spirally coiled, in a normal logarithmic spiral or helico-spiral.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 296. Diagrammatic transverse sections, or outlines of the mouth, in certain Pteropod shells: A, B, *Cleodora australis*; C, *C. pyramidalis*; D, *C. balantium*; E, *C. cuspidata*. (After Boas.)
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 297. Shells of thecosome Pteropods (after Boas). (1) *Cleodora cuspidata*; (2) *Hyalaea trispinosa*; (3) *H. globulosa*; (4) *H. uncinata*; (5) *H. inflexa*.
+
+In certain cases (e.g. Cleodora, Hyalaea) the tube or cone is curiously modified. In the first place, its cross-section, originally

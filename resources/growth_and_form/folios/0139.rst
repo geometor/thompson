@@ -1,0 +1,43 @@
+:folio: 0139
+:page: 118
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+will represent a vibration which is gradually dying out; the amplitude of the sine-curve will gradually diminish till it disappears; in short, our phenomenon is simply expressed by what is known as a “damped sine-curve.” Exactly the same thing occurs in man, though neither in his case nor in that of the fish have we sufficient data for its complete illustration.
+
+We can demonstrate the fact, however, in the case of man by the help of certain very interesting measurements which have been recorded by Daffner [#fn148]_, of the height of German cadets, measured at half-yearly intervals.
+
+| *Growth in height of German military Cadets, in half-yearly periods.*
+| (\ *Daffner.*)
+
+.. code-block:: text
+
+                         Height in cent.          Increment in cm.
+     Number          ───────────────────────    Winter    Summer
+    observed   Age   October  April  October    ½-year   ½-year   Year
+       12     11–12   139·4   141·0   143·3      1·6       2·3     3·9
+       80     12–13   143·0   144·5   147·4      1·5       2·9     4·4
+      146     13–14   147·5   149·5   152·5      2·0       3·0     5·0
+      162     14–15   152·2   155·0   158·5      2·5       3·5     6·0
+      162     15–16   158·5   160·8   163·8      2·3       3·0     5·3
+      150     16–17   163·5   165·4   167·7      1·9       2·3     4·2
+       82     17–18   167·7   168·9   170·4      1·2       1·5     2·7
+       22     18–19   169·8   170·6   171·5      0·8       0·9     1·7
+        6     19–20   170·7   171·1   171·5      0·4       0·4     0·8
+
+In the accompanying diagram (Fig. 30) the half-yearly increments are set forth, from the above table, and it will be seen that they form two even and entirely separate series. The curve joining up each series of points is an acceleration-curve; and the comparison of the two curves gives a clear view of the relative rates of growth during winter and summer, and the fluctuation which these velocities undergo during the years in question. The dotted line represents, approximately, the acceleration-curve in its continuous fluctuation of alternate seasonal decrease and increase.
+
+.. rubric:: * * *
+
+In the case of trees, the seasonal fluctuations of growth [#fn149]_ admit
+
+----
+
+.. [#fn148] **[Note 148]** *Das Wachstum des Menschen*, p. 329, 1902.
+
+.. [#fn149] **[Note 149]** The *diurnal* periodicity is beautifully shewn in the case of the Hop by Joh. Schmidt (\ *C. R. du Laboratoire de Carlsberg*, X, pp. 235–248, Copenhague, 1913).

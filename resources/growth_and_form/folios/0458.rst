@@ -1,0 +1,19 @@
+:folio: 0458
+:page: 437
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+“calcospherites” of Harting’s experiments; and as these grow they become closely aggregated together (Fig. 210), and assume an angular, polyhedral form, once more in complete accordance with the results of experiment [#fn457]_. Again, in many Monaxonid sponges, we have irregularly shaped, or branched spicules, roughened or tuberculated by secondary superficial deposits, and reminding one of the spicules of some Alcyonaria. These also must be looked upon as the simple result of chemical deposition, the form of the deposit being somewhat modified in conformity with the surrounding tissues, just as in the simple experiment the form of the concretionary precipitate is affected by the heterogeneity, visible or invisible, of the matrix. Lastly, the simple needles of amorphous silica, which constitute one of the commonest types of spicule, call for little in the way of explanation; they are accretions or deposits about a linear axis, or fine thread of organic material, just as the ordinary rounded calcospherite is deposited about some minute point or centre of crystallisation, and as ordinary crystallisation is often started by a particle of atmospheric dust; in some cases they also, like the others, are apt to be roughened by more irregular secondary deposits, which probably, as in Harting’s experiments, appear in this irregular form when the supply of material has become relatively scanty.
+
+.. rubric:: * * *
+
+Our few foregoing examples, diverse as they are in look and kind and ranging from the spicules of Astrosclera or Alcyonium to the otoliths of a fish, seem all to have their free origin in some larger or smaller fluid-containing space, or cavity of the body: pretty much as Harting’s calcospheres made their appearance in the albuminous content of a dish. But we now come at last to a much larger class of spicular and skeletal structures, for whose regular and often complex forms some other explanation than the intrinsic forces of crystallisation or molecular adhesion is manifestly necessary. As we enter on this subject, which is certainly no small or easy one, it may conduce to simplicity, and to brevity,
+
+----
+
+.. [#fn457] **[Note 457]** The peculiar spicules of Astrosclera are now said to consist of spherules, or calcospherites, of aragonite, spores of a certain red seaweed forming the nuclei, or starting-points, of the concretions (R. Kirkpatrick, *Proc. R. S.* LXXXIV (B), p. 579, 1911).

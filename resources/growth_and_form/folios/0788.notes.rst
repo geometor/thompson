@@ -1,0 +1,6 @@
+:folio: 0788
+:page: 767
+:kind: plate
+:unit: ch_17
+
+Archival scan ``0788.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n787``, printed p. 767) — *Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms*. Full-page archival illustration plate verified directly against scan. 1917 source illustrations on this folio: Fig. 402.

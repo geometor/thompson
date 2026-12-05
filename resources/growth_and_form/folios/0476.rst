@@ -1,0 +1,18 @@
+:folio: 0476
+:page: 455
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+
+Sollas and Dreyer, as we have seen, introduced in various ways the conception of physical causation,—as indeed Haeckel himself had done in regard to one particular, when he supposed the *position* of the spicules to be due to the constant passage of the water-currents. Though even here, by the way, if I understand Haeckel aright, he was thinking not merely of a direct or immediate physical causation, but of one manifesting itself through the agency of natural selection [#fn466]_. Sollas laid stress upon the “path of least resistance” as determining the direction of growth; while Dreyer dealt in greater detail with the various tensions and pressures to which the growing spicule was exposed, amid the alveolar or vesicular structure which was represented alike by the chambers of the sponge, by the reticulum of constituent cells, or by the minute structure of the intracellular protoplasm. But neither of these writers, so far as I can discover, was inclined to doubt for a moment the received canon of biology, which sees in such structures as these the characteristics of true organic species, and the indications of an hereditary affinity by which blood-relationship and the succession of evolutionary descent throughout geologic time can be ultimately deduced.
+
+Lastly, Minchin, in a well-known paper [#fn467]_, took sides with Schultze, and gave reasons for dissenting from such mechanical theories as those of Sollas and of Dreyer. For example, after pointing out that all protoplasm contains a number of “granules” or microsomes, contained in the alveolar framework and lodged at the nodes of the reticulum, he argued that these also ought to acquire a form such as the spicules possess, if it were the case that these latter owed their form to their very similar or identical position. “If vesicular tension cannot in any other instance cause the granules at the nodes to assume a tetraxon form, why should it do so for the sclerites?” In all probability the answer to this question is not far to seek. If the force which the “mechanical” hypothesis has in view were simply that of mechanical *pressure*,
+
+----
+
+.. [#fn466] **[Note 466]** *Op. cit.* p. 483. “Die geordnete, oft so sehr regelmässige und zierliche Zusammensetzung des Skeletsystems ist zum grössten Theile unmittelbares Product der Wasserströmung; die characteristische Lagerung der Spicula ist von der constanten Richtung des Wasserstroms hervorgebracht; zum kleinsten Theile ist sie die Folge von Anpassungen an untergeordnete äussere Existenzbedingungen.”
+
+.. [#fn467] **[Note 467]** Materials for a Monograph of the Ascones, *Q. J. M. S.* XL. pp. 469–587, 1898.

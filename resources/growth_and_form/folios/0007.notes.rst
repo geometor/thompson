@@ -1,0 +1,6 @@
+:folio: 0007
+:page: ii
+:kind: frontmatter
+:unit: frontmatter
+
+Visually inspected scan ``0007.png`` (leaf ``n6``): Cambridge University Press imprint verso bearing C. F. Clay's management credit, Cambridge heraldic shield, international agents, and *All rights reserved*.

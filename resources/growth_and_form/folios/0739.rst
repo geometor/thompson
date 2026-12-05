@@ -1,0 +1,11 @@
+:folio: 0739
+:page: 718
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+some slow, *general*, and more or less uniform or graded modification, spread over a number of correlated parts, and at times extending over the whole, or over great portions, of the body. Whether any such general tendency to widespread and correlated transformation exists, we shall attempt to discuss in the following chapter.

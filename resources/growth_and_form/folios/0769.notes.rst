@@ -1,0 +1,6 @@
+:folio: 0769
+:page: 748
+:kind: body
+:unit: ch_17
+
+Archival scan ``0769.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n768``, printed p. 748) — *Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms*. 1917 source illustrations on this folio: Fig. 372, Fig. 373, Fig. 374. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_transform_affine_shear.svg``. Retains the authentic 1917 Cambridge University Press typographical misprint ``Fig. 474`` for ``Fig. 374`` at the bottom of the page, visually verified against ``0769.png``.

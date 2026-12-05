@@ -3,8 +3,24 @@
   "rights_category": "public-domain",
   "sources": [
     {
+      "id": "thompson-1917-mbl-ia",
+      "title": "On Growth and Form — 1917 Marine Biological Laboratory Archival Witness",
+      "author": "Sir D'Arcy Wentworth Thompson",
+      "year": "1917",
+      "era": "Archival Facsimile (Marine Biological Laboratory Library)",
+      "languages": [
+        "English"
+      ],
+      "site_url": "https://archive.org/details/ongrowthform1917thom",
+      "local_path": "resources/growth_and_form/folios/",
+      "pages": 824,
+      "publisher": "Cambridge: At the University Press (Printed by J. B. Peace, M.A., 1917)",
+      "rights": "Public Domain (1917 First Edition)",
+      "excerpt": "Marine Biological Laboratory Library (Woods Hole, Mass.) 1917 Cambridge University Press first-edition archival scan set digitized via Internet Archive (ongrowthform1917thom)."
+    },
+    {
       "id": "thompson-1917-pg55264",
-      "title": "On Growth and Form (1st ed., 1917)",
+      "title": "On Growth and Form (1st ed., 1917 — Project Gutenberg #55264)",
       "author": "D'Arcy Wentworth Thompson",
       "year": "1917",
       "era": "Project Gutenberg",
@@ -12,11 +28,11 @@
         "English"
       ],
       "site_url": "https://www.gutenberg.org/ebooks/55264",
-      "local_path": "resources/gutenberg_55264_thompson_1917.txt",
-      "pages": null,
+      "local_path": "resources/growth_and_form/sources/gutenberg_55264_thompson_1917.txt",
+      "pages": 793,
       "publisher": "Cambridge University Press / Project Gutenberg #55264",
       "rights": "Public Domain (1917)",
-      "excerpt": "1917 Cambridge 1st edition text via Project Gutenberg #55264."
+      "excerpt": "1917 Cambridge 1st edition text via Project Gutenberg #55264, proofread from the Marine Biological Laboratory Woods Hole copy."
     }
   ]
 }

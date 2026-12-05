@@ -1,0 +1,37 @@
+:folio: 0561
+:page: 540
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+*intuslabiatus*; these measurements Grabau gives for every 45° of arc, but I have only set forth one quarter of these measurements, that is to say, the breadths of successive whorls measured along one diameter on both sides of the pole. The ratio between *alternate* measurements is therefore the same ratio as Moseley adopted, namely the ratio of breadth between *contiguous whorls* along a radius vector. I have then added to these observed values the corresponding calculated values of the angle α, as obtained from our usual formula.
+
+There is considerable irregularity in the ratios derived from these measurements, but it will be seen that this irregularity only implies a variation of the angle of the spiral between about 85° and 87°; and the values fluctuate pretty regularly about the mean, which is 86° 15′. Considering the difficulty of measuring the whorls, especially towards the centre, and in particular the difficulty of determining with precise accuracy the position of the pole, it is clear that in such a case as this we are scarcely justified in asserting that the law of the logarithmic spiral is departed from.
+
+In some cases, however, it is undoubtedly departed from. Here for instance is another table from Grabau, shewing the corresponding ratios in an Ammonite of the group of *Arcestes tornatus*. In this case we see a distinct tendency of the ratios to
+
+| *Ammonites tornatus.*
+
+.. code-block:: text
+
+                      Ratio of breadth of
+    Breadth of whorls  successive whorls   The spiral angle
+       (180° apart)      (360° apart)      (α) as calculated
+         0·25 mm.             —                  —   —
+         0·30               1·400               86° 56′
+         0·35               1·667               85  21
+         0·50               2·000               83  42
+         0·70               2·000               83  42
+         1·00               2·000               83  42
+         1·40               2·100               83  16
+         2·10               2·179               82  56
+         3·05               2·238               82  42
+         4·70               2·492               81  44
+         7·60               2·574               81  27
+        12·10               2·546               81  33
+        19·35                 —                  —   —
+                                                ──────
+                                           Mean 83° 22′

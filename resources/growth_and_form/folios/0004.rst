@@ -1,0 +1,11 @@
+:folio: 0004
+:page: flyleaf_front_r
+:language: en
+:book: On Growth and Form (1917)
+:section: Front Cover & Endpapers
+:kind: blank
+:status: blank
+
+.. rubric:: Front Flyleaf (Recto)
+
+*Blank front endpaper leaf bearing handwritten ink ownership signature* ``H. W. Rand`` *at upper right.*

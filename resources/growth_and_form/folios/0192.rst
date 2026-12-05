@@ -1,0 +1,15 @@
+:folio: 0192
+:page: 171
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+meshwork (often described, from its appearance in optical section, as a “reticulum”), consisting of more solid substances, with more fluid matter filling up the interalveolar meshes. This phenomenon is nothing else than what we call in ordinary language, a “froth” or a “foam.” It is a surface-tension phenomenon, due to the interacting surface-tensions of two intermixed fluids, not very different in density, as they strive to separate. Of precisely the same kind (as Bütschli was the first to shew) are the minute alveolar networks which are to be discerned in the cytoplasm of the cell [#fn227]_, and which we now know to be not inherent in the nature of protoplasm, or of living matter in general, but to be due to various causes, natural as well as artificial. The microscopic honeycomb structure of cast metal under various conditions of cooling, even on a grand scale the columnar structure of basaltic rock, is an example of the same surface-tension phenomenon.
+
+----
+
+.. [#fn227] **[Note 227]** Arrhenius, in describing a typical colloid precipitate, does so in terms that are very closely applicable to the ordinary microscopic appearance of the protoplasm of the cell. The precipitate consists, he says, “en un réseau d’une substance solide contenant peu d’eau, dans les mailles duquel est inclus un fluide contenant un peu de colloide dans beaucoup d’eau ... Evidemment cette structure se forme à cause de la petite différence de poids spécifique des deux phases, et de la consistance gluante des particules séparées, qui s’attachent en forme de réseau.” *Rev. Scientifique*, Feb. 1911.

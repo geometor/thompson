@@ -1,0 +1,11 @@
+:folio: 0815
+:page: blank_794
+:language: en
+:book: On Growth and Form (1917)
+:section: Back Matter
+:kind: blank
+:status: blank
+
+.. rubric:: Blank Verso (p. [794])
+
+*Unprinted verso following final page of the Index (p. 793).*

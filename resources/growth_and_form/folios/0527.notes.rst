@@ -1,0 +1,6 @@
+:folio: 0527
+:page: 506
+:kind: body
+:unit: ch_11
+
+Archival scan ``0527.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n526``, printed p. 506) — *Chapter XI: The Logarithmic Spiral*. 1917 source illustrations on this folio: Fig. 246, Fig. 247. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_nautilus_chambered_spiral.svg``.

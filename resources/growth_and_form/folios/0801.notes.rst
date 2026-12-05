@@ -1,0 +1,6 @@
+:folio: 0801
+:page: 780
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0801.png`` (leaf ``n800``, printed p. 780): Index page starting at ``Abbe``.

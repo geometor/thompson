@@ -1,0 +1,29 @@
+:folio: 0448
+:page: 427
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+conostats, which are formed in the surface layer of the solution, consist of a portion of a spheroidal calcospherite, whose upper part is continued into a thin spheroidal collar, of somewhat larger radius than the solid sphere; but the precise manner in which the collar is formed, possibly around a bubble of gas, possibly about a vortex-like diffusion-current [#fn433]_ is not obvious.
+
+.. rubric:: * * *
+
+Among these various phenomena, the concentric striation observed in the calcospherite has acquired a special interest and importance [#fn434]_. It is part of a phenomenon now widely known, and recognised as an important factor in colloid chemistry, under the name of “Liesegang’s Rings [#fn435]_.”
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 204. Conostats. (After Harting.)
+
+If we dissolve, for instance, a little bichromate of potash in gelatine, pour it on to a glass plate, and after it is set place upon it a drop of silver nitrate solution, there appears in the course of a few hours the phenomenon of Liesegang’s rings. At first the silver forms a central patch of abundant reddish brown chromate precipitate; but around this, as the silver nitrate diffuses slowly through the gelatine, the precipitate no longer comes down in a continuous, uniform layer, but forms a series of zones, beautifully regular, which alternate with clear interspaces of jelly, and which stand farther and farther apart, in logarithmic ratio, as they recede from the centre. For a discussion of the *raison d’être* of
+
+----
+
+.. [#fn433] **[Note 433]** Cf. p. 254.
+
+.. [#fn434] **[Note 434]** Cf. Harting, *op. cit.*, pp. 22, 50: “J’avais cru d’abord que ces couches concentriques étaient produites par l’alternance de la chaleur ou de la lumière, pendant le jour et la nuit. Mais l’expérience, expressément instituée pour examiner cette question, y a répondu négativement.”
+
+.. [#fn435] **[Note 435]** Liesegang, R. E., *Ueber die Schichtungen bei Diffusionen*, Leipzig, 1907, and other earlier papers.

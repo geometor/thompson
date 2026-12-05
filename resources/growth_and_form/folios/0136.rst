@@ -1,0 +1,17 @@
+:folio: 0136
+:page: 115
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+10° was (on the average) somewhere about 55·6/16·7, or 3·33, times as long as was required at 20°.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 28. Diagram shewing time taken (in days), at various temperatures (°C.), to reach certain stages of development in the Frog: viz. I, gastrula; II, medullary plate; III, closure of medullary folds; IV, tail-bud; V, tail and gills; VI, tail-fin; VII, operculum beginning; VIII, do. closing; IX, first appearance of hind-legs. (From Jenkinson, after O. Hertwig, 1898.)
+
+We may then put our equation again in the simple form,

@@ -1,0 +1,21 @@
+:folio: 0776
+:page: 755
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+have completed this missing part of the bone in harmony with the general co-ordinate network which is suggested by our comparison of the two entire pelves; and I venture to think that the result is more natural in appearance, and more likely to be correct than was Marsh’s conjectural restoration. It would seem, in fact, that there is an obvious field for the employment of the method of co-ordinates in this task of reproducing missing portions of a structure to the proper scale and in harmony with related types. To this subject we shall presently return.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 385. Shoulder-girdle of *Cryptocleidus*. *a*, young; *b*, adult.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 386. Shoulder-girdle of *Ichthyosaurus*.
+
+In Fig. 385, *a*, *b*, I have drawn the shoulder-girdle of *Cryptocleidus*, a Plesiosaurian reptile, half-grown in the one case and full-grown in the other. The change of form during growth in this region of the body is very considerable, and its nature is well brought out by the two co-ordinate systems. In Fig. 386 I have drawn the shoulder-girdle of an Ichthyosaur, referring it to *Cryptocleidus* as a standard of comparison. The interclavicle, which is present in *Ichthyosaurus*, is minute and hidden in *Cryptocleidus*; but the numerous other differences between the two

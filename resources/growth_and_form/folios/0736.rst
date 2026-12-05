@@ -1,0 +1,12 @@
+:folio: 0736
+:page: 715
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_16
+:section: Chapter XVI: On Form and Mechanical Efficiency
+:kind: body
+:status: transcribed
+
+It would seem to me that the mechanical principles and phenomena which we have dealt with in this chapter are of no small importance to the morphologist, all the more when he is inclined to direct his study of the skeleton exclusively to the problem of phylogeny; and especially when, according to the methods of modern comparative morphology, he is apt to take the skeleton to pieces, and to draw from the comparison of a series of scapulae, humeri, or individual vertebrae, conclusions as to the descent and relationship of the animals to which they belong.
+
+It would, I dare say, be a gross exaggeration to see in every bone nothing more than a resultant of immediate and direct physical or mechanical conditions; for to do so would be to deny the existence, in this connection, of a principle of heredity. And though I have tried throughout this book to lay emphasis on the direct action of causes other than heredity, in short to circumscribe the employment of the latter as a working hypothesis in morphology, there can still be no question whatsoever but that heredity is a vastly important as well as a mysterious thing; it is one of the great factors in biology, however we may attempt to figure to ourselves, or howsoever we may fail even to imagine, its underlying physical explanation. But I maintain that it is no less an exaggeration if we tend to neglect these direct physical and mechanical modes of causation altogether, and to see in the characters of a bone merely the results of variation and of heredity, and to trust, in consequence, to those characters as a sure and certain and unquestioned guide to affinity and phylogeny. Comparative anatomy has its physiological side, which filled men’s minds in John Hunter’s day, and in Owen’s day; it has its

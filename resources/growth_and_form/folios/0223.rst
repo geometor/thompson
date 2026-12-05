@@ -1,0 +1,19 @@
+:folio: 0223
+:page: 202
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_05
+:section: Chapter V: The Forms of Cells
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+what they termed “intussusception.” The contrast is true, rather, of solid as compared with jelly-like bodies of all kinds, living or dead, the great majority of which as it so happens, but by no means all, are of organic origin.
+
+A crystal “grows” by deposition of new molecules, one by one and layer by layer, superimposed or aggregated upon the solid substratum already formed. Each particle would seem to be influenced, practically speaking, only by the particles in its immediate neighbourhood, and to be in a state of freedom and independence from the influence, either direct or indirect, of its remoter neighbours. As Lord Kelvin and others have explained the formation and the resulting forms of crystals, so we believe that each added particle takes up its position in relation to its immediate neighbours already arranged, generally in the holes and corners that their arrangement leaves, and in closest contact with the greatest number [#fn265]_. And hence we may repeat or imitate this process of arrangement, with great or apparently even with precise accuracy (in the case of the simpler crystalline systems), by piling up spherical pills or grains of shot. In so doing, we must have regard to the fact that each particle must drop into the place where it can go most easily, or where no easier place offers. In more technical language, each particle is free to take up, and does take up, its position of least potential energy relative to those already deposited; in other words, for each particle motion is induced until the energy of the system is so distributed that no tendency or resultant force remains to move it more. The application of this principle has been shewn to lead to the production of *planes* [#fn266]_ (in all cases where by the limitation of material, surfaces *must* occur); and where we have planes, straight edges and solid angles must obviously also occur; and, if equilibrium is
+
+----
+
+.. [#fn265] **[Note 265]** Cf. Kelvin, On the Molecular Tactics of a Crystal, *The Boyle Lecture*, Oxford, 1893, *Baltimore Lectures*, 1904, pp. 612–642. Here Kelvin was mainly following Bravais’s (and Frankenheim’s) theory of “space-lattices,” but he had been largely anticipated by the crystallographers. For an account of the development of the subject in modern crystallography, by Sohncke, von Fedorow, Schönfliess, Barlow and others, see Tutton’s *Crystallography*, chap. ix, pp. 118–134, 1911.
+
+.. [#fn266] **[Note 266]** In a homogeneous crystalline arrangement, *symmetry* compels a locus of one property to be a plane or set of planes; the locus in this case being that of least surface potential energy.

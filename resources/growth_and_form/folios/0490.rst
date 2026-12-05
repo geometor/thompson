@@ -1,0 +1,11 @@
+:folio: 0490
+:page: 469
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+extremely common, and among its many variants may be found cases in which (e.g. *Actinomma*), the vesicles have been less regular in size, and some in which the hexagonal meshwork has been developed not only on one outer surface, but at successive

@@ -1,0 +1,24 @@
+:folio: 0137
+:page: 116
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+*x*\ :sup:`10` = 3·33.
+
+| Or, 10 log *x* = log 3·33 = ·52244.
+
+| Therefore log *x* = ·05224,
+
+| and       *x* = 1·128.
+
+That is to say, between the intervals of 10° and 20° C., if it take *m* days, at a certain given temperature, for a certain stage of development to be attained, it will take *m* × 1·128\ :sup:`n` days, when the temperature is *n* degrees less, for the same stage to be arrived at.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 29. Calculated values, corresponding to preceding figure.
+
+Fig. 29 is calculated throughout from this value; and it will be seen that it is extremely concordant with the original diagram, as regards all the stages of development and the whole range of temperatures shewn: in spite of the fact that the coefficient on which it is based was derived by an easy method from a very few points in the original curves.

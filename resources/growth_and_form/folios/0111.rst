@@ -1,0 +1,23 @@
+:folio: 0111
+:page: 90
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+age of twenty-five they have multiplied their weight at birth by about thirteen times, while the weight of the entire body has been multiplied by about twenty-one; but the weight of the brain has meanwhile been multiplied only about three and a quarter times. In the next place, we see the very remarkable phenomenon that the brain, growing rapidly till the child is about four years old, then grows more much slowly till about eight or nine years old, and after that time there is scarcely any further perceptible increase. These phenomena are diagrammatically illustrated in Fig. 18.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 18. Relative growth in weight (in Man) of Brain, Heart, and whole Body.
+
+Many statistics indicate a decrease of brain-weight during adult life. Boas [#fn119]_ was inclined to attribute this apparent phenomenon to our statistical methods, and to hold that it could “hardly be explained in any other way than by assuming an increased death-rate among men with very large brains, at an age of about twenty years.” But Raymond Pearl has shewn that there is evidence of a steady and very gradual decline in the weight of the brain with advancing age, beginning at or before the twentieth year, and continuing throughout adult life [#fn120]_.
+
+----
+
+.. [#fn119] **[Note 119]** *l.c.* p. 1542.
+
+.. [#fn120] **[Note 120]** Variation and Correlation in Brain-weight, *Biometrika*, IV, pp. 13–104, 1905.

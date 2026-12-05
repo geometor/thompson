@@ -1,0 +1,6 @@
+:folio: 0803
+:page: 782
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0803.png`` (leaf ``n802``, printed p. 782): Index page starting at ``Cactus, sphaerocrystals``.

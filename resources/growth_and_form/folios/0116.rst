@@ -1,0 +1,49 @@
+:folio: 0116
+:page: 95
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+*Trout (Salmo fario): proportionate growth of various organs.*
+
+| (\ *From Jenkinson’s data.*)
+
+.. code-block:: text
+
+    Days  Total                  1st     Ventral   2nd              Breadth
+    old   length   Eye   Head   dorsal     fin    dorsal  Tail-fin  of tail
+     49   100     100    100     100      100     100      100       100
+     63   129·9   129·4  148·3   148·6    148·5   108·4    173·8     155·9
+     77   154·9   147·3  189·2  (203·6)  (193·6)  139·2    257·9     220·4
+     92   173·4   179·4  220·0  (193·2)  (182·1)  154·5    307·6     272·2
+    106   194·6   192·5  242·5   173·2    165·3   173·4    337·3     287·7
+
+While it is inequality of growth in *different* directions that we can most easily comprehend as a phenomenon leading to gradual change of outward form, we shall see in another chapter [#fn127]_ that differences of rate at different parts of a longitudinal system, though always in the same direction, also lead to very notable and regular transformations. Of this phenomenon, the difference in rate of longitudinal growth between head and body is a simple case, and the difference which accompanies and results from it in the bodily form of the child and the man is easy to see. A like phenomenon has been studied in much greater detail in the case of plants, by Sachs and certain other botanists, after a method in use by Stephen Hales a hundred and fifty years before [#fn128]_.
+
+On the growing root of a bean, ten narrow zones were marked off, starting from the apex, each zone a millimetre in breadth. After twenty-four hours’ growth, at a certain constant temperature, the whole marked portion had grown from 10 mm. to 33 mm. in length; but the individual zones had grown at very unequal rates, as shewn in the annexed table [#fn129]_.
+
+.. code-block:: text
+
+    Zone    Increment
+               mm.
+    Apex       1·5
+     2nd       5·8
+     3rd       8·2
+     4th       3·5
+     5th       1·6
+     6th       1·3
+     7th       0·5
+     8th       0·3
+     9th       0·2
+    10th       0·1
+
+----
+
+.. [#fn127] **[Note 127]** Cf. chap. xvii, p. 739.
+
+.. [#fn128] **[Note 128]** “ ...I marked in the same manner as the Vine, young Honeysuckle shoots, etc....; and I found in them all a gradual scale of unequal extensions, those parts extending most which were tenderest,” *Vegetable Staticks*, Exp. cxxiii.
+
+.. [#fn129] **[Note 129]** From Sachs, *Textbook of Botany*, 1882, p. 820.

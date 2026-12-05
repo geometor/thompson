@@ -1,0 +1,23 @@
+:folio: 0447
+:page: 426
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+*dispersion medium*). In accordance with a rule first recognised by Ostwald [#fn431]_, when a substance begins to separate out from a solution, so making its appearance as a *new phase*, it always makes its appearance first as a liquid [#fn432]_. Here is a case in point. The minute quantities of material, on their way from a state of solution to a state of “suspension,” pass through a liquid to a solid form; and their temporary sojourn in the former leaves its impress in the rounded contours which surface-tension brought about while the little aggregate was still labile or fluid: while coincidently with this surface-tension effect upon the surface, crystallisation tended to take place throughout the little liquid mass, or in such portion of it as had not yet consolidated and crystallised.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 203. (After Harting.)
+
+Where we have simple aggregates of two or three calcospherites, the resulting figure is precisely that of so many contiguous soap-bubbles. In other cases, composite forms result which are not so easily explained, but which, if we could only account for them, would be of very great interest to the biologist. For instance, when smaller calcospheres seem, as it were, to invade the substance of a larger one, we get curious conformations which in the closest possible way resemble the outlines of certain of the Diatoms (Fig. 203). Another very curious formation, which Harting calls a “conostat,” is of frequent occurrence, and in it we see at least a suggestion of analogy with the configuration which, in a protoplasmic structure, we have spoken of as a “collar-cell.” The
+
+----
+
+.. [#fn431] **[Note 431]** Cf. Taylor’s *Chemistry of Colloids*, p. 18, etc., 1915.
+
+.. [#fn432] **[Note 432]** This rule, undreamed of by Errera, supports and justifies the cardinal assumption (of which we have had so much to say in discussing the forms of cells and tissues) that the *incipient* cell-wall behaves as, and indeed actually is, a liquid film (cf. p. 306).

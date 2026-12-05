@@ -1,0 +1,6 @@
+:folio: 0812
+:page: 791
+:kind: backmatter
+:unit: index
+
+Visually verified scan ``0812.png`` (leaf ``n811``, printed p. 791): Index page starting at ``Selaginella,``.

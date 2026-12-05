@@ -1,0 +1,29 @@
+:folio: 0777
+:page: 756
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+forms, chief among which is the great elongation in *Ichthyosaurus* of the two clavicles, are all seen by our diagrams to be part and parcel of one general and systematic deformation.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 387. *a*, Skull of *Dimorphodon*. *b*, Skull of *Pteranodon*.
+
+Before we leave the group of reptiles we may glance at the very strangely modified skull of *Pteranodon*, one of the extinct flying reptiles, or Pterosauria. In this very curious skull the region of the jaws, or beak, is greatly elongated and pointed; the occipital bone is drawn out into an enormous backwardly-directed crest; the posterior part of the lower jaw is similarly produced backwards; the orbit is small; and the quadrate bone is strongly inclined downwards and forwards. The whole skull has a configuration which stands, apparently, in the strongest possible contrast to that of a more normal Ornithosaurian such as *Dimorphodon*. But if we inscribe the latter in Cartesian coordinates (Fig. 387, *a*), and refer our *Pteranodon* to a system of oblique co-ordinates (\ *b*), in which the two co-ordinate systems of parallel lines become each a pencil of diverging rays, we make manifest a correspondence which extends uniformly throughout all parts of these very different-looking skulls.
+
+.. rubric:: * * *
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 388. Pelvis of *Archaeopteryx*.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 389. Pelvis of *Apatornis*.
+
+We have dealt so far, and for the most part we shall continue to deal, with our co-ordinate method as a means of comparing one known structure with another. But it is obvious, as I have said,

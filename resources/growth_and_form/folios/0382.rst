@@ -1,0 +1,47 @@
+:folio: 0382
+:page: 361
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+
+And the area of the portion *PNA*
+
+| = ½\ *a*\ :sup:`2`\ (π/2 − θ) − ½\ *ON* ⋅ *NP*
+
+| = ½\ *a*\ :sup:`2`\ (π/2 − θ) − ½\ *a*\ (sin θ) ⋅ *a*\ (cos θ)
+
+| = ½\ *a*\ :sup:`2`\ (π/2 − θ − sin θ ⋅ cos θ).
+
+Therefore the area of the whole portion *PMA*
+
+| = (\ *a*\ :sup:`2`)/2 (π/2 − θ + θ cot\ :sup:`2` θ − (cos\ :sup:`3` θ)/sin θ − sin θ ⋅ cos θ)
+
+| = (\ *a*\ :sup:`2`)/2 (π/2 − θ + θ cot\ :sup:`2` θ − cot θ),
+
+and also, by hypothesis, = ½ ⋅ area of the quadrant, = (π\ *a*\ :sup:`2`)/8.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 146.
+
+Hence θ is defined by the equation
+
+| *a*\ :sup:`2`\ /2 (π/2 − θ + θ cot\ :sup:`2` θ − cot θ) = (π\ *a*\ :sup:`2`)/8,
+
+| or π/4 − θ + θ cot\ :sup:`2` θ − cot θ = 0.
+
+We may solve this equation by constructing a table (of which the following is a small portion) for various values of θ.
+
+.. code-block:: text
+
+      θ        π/4     − θ   − cot θ + θ cot^2 θ = x
+    34° 34′   ·7854 − ·6033 − 1·4514  + 1·2709   = ·0016
+        35′   ·7854   ·6036   1·4505    1·2700     ·0013
+        36′   ·7854   ·6039   1·4496    1·2690     ·0009
+        37′   ·7854   ·6042   1·4487    1·2680     ·0005
+        38′   ·7854   ·6045   1·4478    1·2671     ·0002
+        39′   ·7854   ·6048   1·4469    1·2661    −·0002
+        40′   ·7854   ·6051   1·4460    1·2652    −·0005

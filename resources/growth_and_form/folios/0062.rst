@@ -1,0 +1,40 @@
+:folio: 0062
+:page: 41
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+
+and therefore (taking its density as equal to that of water), a weight of
+
+| 18 × 10\ :sup:`−4` × 10\ :sup:`−9` = 18 × 10\ :sup:`−13` mgm.
+
+But of this total weight, the sulphur represents only
+
+| 18 × 10\ :sup:`−13` × 15 × 10\ :sup:`−5` = 27 × 10\ :sup:`−17` mgm.
+
+And if we divide this by the weight of an atom of sulphur, we have
+
+| (27 × 10\ :sup:`−17`) ÷ (275 × 10\ :sup:`−22`) = 10,000, or thereby.
+
+According to this estimate, then, our little *Micrococcus progrediens* should contain only about 10,000 atoms of sulphur, an element indispensable to its protoplasmic constitution; and it follows that an organism of one-tenth the diameter of our micrococcus would only contain 10 sulphur-atoms, and therefore only ten chemical “molecules” or units of protoplasm!
+
+It may be open to doubt whether the presence of sulphur be really essential to the constitution of the proteid or “protoplasmic” molecule; but Errera gives us yet another illustration of a similar kind, which is free from this objection or dubiety. The molecule of albumin, as is generally agreed, can scarcely be less than a thousand times the size of that of such an element as sulphur: according to one particular determination [#fn70]_, serum albumin has a constitution corresponding to a molecular weight of 10,166, and even this may be far short of the true complexity of a typical albuminoid molecule. The weight of such a molecule is
+
+| 8·6 × 10166 × 10\ :sup:`−22` = 8·7 × 10\ :sup:`−18` mgm.
+
+Now the bacteria contain about 14% of albuminoids, these constituting by far the greater part of the dry residue; and therefore (from equation (5)), the weight of albumin in our micrococcus is about
+
+| 14/100 × 18 × 10\ :sup:`−13` = 2·5 × 10\ :sup:`−13` mgm.
+
+If we divide this weight by that which we have arrived at as the weight of an albumin molecule, we have
+
+| (2·5 × 10\ :sup:`−13`) ÷ (8·7 × 10\ :sup:`−18`) = 2·9 × 10\ :sup:`−4`,
+
+in other words, our micrococcus apparently contains something less than 30,000 molecules of albumin.
+
+----
+
+.. [#fn70] **[Note 70]** F. Hofmeister, quoted in Cohnheim’s *Chemie der Eiweisskörper*, 1900, p. 18.

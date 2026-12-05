@@ -1,0 +1,28 @@
+:folio: 0674
+:page: 653
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_15
+:section: Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures
+:kind: body
+:status: transcribed
+
+We need do no more than mention Aristotle’s belief, doubtless old in his time, that the more pointed egg produces the male chicken, and the blunter egg the hen; though this theory survived into modern times [#fn588]_ and perhaps still lingers on. Several naturalists, such as Günther (1772) and Bühle (1818), have taken the trouble to disprove it by experiment. A more modern and more generally accepted explanation has been that the form of the egg is in direct relation to that of the bird which has to be hatched within—a view that would seem to have been first set forth by Naumann and Bühle, in their great treatise on eggs [#fn589]_, and adopted by Des Murs [#fn590]_ and many other well-known writers.
+
+In a treatise by de Lafresnaye [#fn591]_, an elaborate comparison is made between the skeleton and the egg of the various birds, to shew, for instance, how those birds with a deep-keeled sternum laid rounded eggs, which alone could accommodate the form of the young. According to this view, that “Nature had foreseen [#fn592]_” the form adapted to and necessary for the growing embryo, it was easy to correlate the owl with its spherical egg, the diver with its elliptical one, and in like manner the round egg of the tortoise and the elongated one of the crocodile with the shape of the creatures which had afterwards to be hatched therein. A few writers, such as Thienemann [#fn593]_, looked at the same facts the other way, and asserted that the form of the egg was determined by that of the bird by which it was laid, and in whose body it had been conformed.
+
+In more recent times, other theories, based upon the principles of Natural Selection, have been current and very generally accepted, to account for these diversities of form. The pointed, conical egg of the guillemot is generally supposed to be an adaptation,
+
+----
+
+.. [#fn588] **[Note 588]** Cf. Lapierre, in Buffon’s *Histoire Naturelle*, ed. Sonnini, 1800.
+
+.. [#fn589] **[Note 589]** *Eier der Vögel Deutschlands*, 1818–28 (\ *cit.* des Murs, p. 36).
+
+.. [#fn590] **[Note 590]** *Traité d’Oologie*, 1860.
+
+.. [#fn591] **[Note 591]** Lafresnaye, F. de, Comparaison des œufs des Oiseaux avec leurs squelettes, comme seul moven de reconnaître la cause de leurs différentes formes, *Rev. Zool.*, 1845, pp. 180–187, 239–244.
+
+.. [#fn592] **[Note 592]** Cf. Des Murs, p. 67: “Elle devait encore penser au moment où ce germe aurait besoin de l’espace nécessaire à son accroissement, à ce moment où ... il devra remplir exactement l’intervalle circonscrit par sa fragile prison, etc.”
+
+.. [#fn593] **[Note 593]** Thienemann, F. A. L., *Syst. Darstellung der Fortpflanzung der Vögel Europas*. Leipzig, 1825–38.

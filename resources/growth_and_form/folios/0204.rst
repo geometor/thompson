@@ -1,0 +1,19 @@
+:folio: 0204
+:page: 183
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_04
+:section: Chapter IV: On the Internal Form and Structure of the Cell
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+medium, and let the curved line in Fig. 55 represent generally its permeability at other field-strengths; and let the outer and inner dotted curves in Fig. 54 represent respectively the loci of the field-strengths *F*:sub:`b` and *F*:sub:`a`. The body if it be placed in the medium within either branch of the inner curve, or outside the outer curve, will tend to move into the neighbourhood of the adjacent pole. If it be placed in the region intermediate to the two dotted curves, it will tend to move towards regions of weaker field-strength.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 55.
+
+The locus *F*:sub:`b` is therefore a locus of stable position, towards which the body tends to move; the locus *F*:sub:`a` is a locus of unstable position, from which it tends to move. If the body were placed across *F*:sub:`a`, it might be torn asunder into two portions, the split coinciding with the locus *F*:sub:`a`.
+
+Suppose a number of such bodies to be scattered throughout the medium. Let at first the regions *F*:sub:`a` and *F*:sub:`b` be entirely outside the space where the bodies are situated: and, in making this supposition we may, if we please, suppose that the loci which we are calling *F*:sub:`a` and *F*:sub:`b` are meanwhile situated somewhat farther from the axis than in our figure, that (for instance) *F*:sub:`a` is situated where we have drawn *F*:sub:`b`, and that *F*:sub:`b` is still further out. The bodies then tend towards the poles; but the tendency may be very small if, in Fig. 55, the curve and its intersecting straight line do not diverge very far from one another beyond *F*:sub:`a`; in other

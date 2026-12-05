@@ -1,0 +1,15 @@
+:folio: 0362
+:page: 341
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+Returning to the experimental case, Robert found that by withdrawing a little air from, and so diminishing the bulk of the two terminal bubbles (i.e. those at the ends of the intermediate lamina), the upper polar furrow was caused to elongate, till it became equal in length to the lower; and by continuing the process it became the longer in its turn. These two conditions have again been described by investigators as characteristic of this embryo or that; for instance in Unio, Lillie has described the two furrows as gradually altering their respective lengths [#fn381]_; and Wilson (as Lillie remarks) had already pointed out that “the reduction of the apical cross-furrow, as compared with that at the vegetative pole
+
+----
+
+.. [#fn381] **[Note 381]** F. R. Lillie, Embryology of the Unionidae, *Journ. of Morphology*, X, p. 12, 1895.

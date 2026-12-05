@@ -1,0 +1,21 @@
+:folio: 0610
+:page: 589
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_12
+:section: Chapter XII: The Spiral Shells of the Foraminifera
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+cases the fluid protoplasm “picks up” sand-grains and other foreign particles, after a fashion which we have already described (p. 463); and it cements these together with more or less of calcareous material. The calcareous shell is a crystalline structure, and the micro-crystals of calcium carbonate are so set that their little prisms radiate outwards in each chamber through the thickness of the wall:—which symmetry is subject to corresponding modification when the spherical chambers are more or less symmetrically deformed [#fn539]_.
+
+In various ways the rounded, drop-like shells of the Foraminifera, both simple and compound, have been artificially imitated. Thus, if small globules of mercury be immersed in water in which a little chromic acid is allowed to dissolve, as the little beads of quicksilver become slowly covered with a crystalline coat of mercuric chromate they assume various forms reminiscent of the monothalamic Foraminifera. The mercuric chromate has a higher atomic volume than the mercury which it replaces, and therefore the fluid contents of the drop are under pressure, which increases with the thickness of the pellicle; hence at some weak spot in the latter the contents will presently burst forth, so forming a mouth to the little shell. Sometimes a long thread is formed, just as in *Rhabdammina linearis*; and sometimes unduloid swellings make their appearance on such a thread, just as in *R. discreta*. And again, by appropriate modifications of the experimental conditions, it is possible (as Rhumbler has shewn) to build up a chambered shell [#fn540]_.
+
+In a few forms, such as Globigerina and its close allies, the shell is beset during life with excessively long and delicate calcareous spines or needles. It is only in oceanic forms that these are present, because only when poised in water can such
+
+----
+
+.. [#fn539] **[Note 539]** In a few cases, according to Awerinzew and Rhumbler, where the chambers are added on in concentric series, as in Orbitolites, we have the crystalline structure arranged radially in the radial walls but tangentially in the concentric ones: whereby we tend to obtain, on a minute scale, a system of orthogonal trajectories, comparable to that which we shall presently study in connection with the structure of bone. Cf. S. Awerinzew, Kalkschale der Rhizopoden, *Z. f. w. Z.* LXXIV, pp. 478–490, 1903.
+
+.. [#fn540] **[Note 540]** Rhumbler, L., Die Doppelschalen von Orbitolites und anderer Foraminiferen, etc., *Arch. f. Protistenkunde*, I, pp. 193–296, 1902; and other papers. Also *Die Foraminiferen der Planktonexpedition*, I, 1911, pp. 50–56.

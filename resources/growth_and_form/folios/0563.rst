@@ -1,0 +1,16 @@
+:folio: 0563
+:page: 542
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+Dispensing with mathematical formulae, the several conditions may be illustrated as follows:
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 278.
+
+In the diagrams (Fig. 278), *O* *P*\ :sub:`1` *P*\ :sub:`2` *P*\ :sub:`3`, etc. represents a radius, on which *P*\ :sub:`1`, *P*\ :sub:`2`, *P*\ :sub:`3`, are the points attained by the outer border of the tubular shell after as many entire consecutive revolutions. And *P*\ :sub:`1`\ ′, *P*\ :sub:`2`\ ′, *P*\ :sub:`3`\ ′, are the points similarly intersected by the inner border; *OP*\ /\ *OP′* being always = λ, which is the ratio of growth, or “cutting-down factor.” Then, obviously, when *O* *P*\ :sub:`1` is less than *O* *P*\ :sub:`2`\ ′ the whorls will be separated by an interspace (\ *a*); (2) when *O* *P*\ :sub:`1` = *O* *P*\ :sub:`2`\ ′ they will be in contact (\ *b*), and (3) when *O* *P*\ :sub:`1` is greater than *O* *P*\ :sub:`2`\ ′ there will a greater or less extent of overlapping, that is to say of concealment of the surfaces of the earlier by the later whorls (\ *c*). And as a further case (4), it is plain that if λ be very large, that is to say if *O* *P*\ :sub:`1` be greater, not only than *O* *P*\ :sub:`2`\ ′ but also than *O* *P*\ :sub:`3`\ ′, *O* *P*\ :sub:`4`\ ′, etc., we shall have complete, or all but complete concealment by the last formed whorl, of the whole of its predecessors. This latter condition is completely attained in *Nautilus pompilius*, and approached, though not quite attained, in *N. umbilicatus*; and the difference between these two forms, or “species,” is constituted accordingly by a difference in the value of λ. (5) There is also a final case, not easily distinguishable externally from (4), where *P′* lies on

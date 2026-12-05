@@ -1,0 +1,20 @@
+:folio: 0555
+:page: 534
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+Ratio of breadth of each whorl to the next preceding      Constant angle *r*\ /1                     α 1·1                     89°  8′ 1·25                    87  58 1·5                     86  18 2·0                     83  42 2·5                     81  42 3·0                     80   5 3·5                     78  43 4·0                     77  34 4·5                     76  32 5·0                     75  38 10·0                     69  53 20·0                     64  31 50·0                     58   5 100·0                     53  46 1,000·0                     42  17 10,000                       34  19 100,000                       28  37 1,000,000                       24  28 10,000,000                       21  18 100,000,000                       18  50 1,000,000,000                       16  52
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 271.
+
+We learn several interesting things from this short table. We see, in the first place, that where each whorl is about three times the breadth of its neighbour and predecessor, as is the case in Nautilus, the constant angle is in the neighbourhood of 80°; and hence also that, in all the ordinary Ammonitoid shells, and in all the typically spiral shells of the Gastropods [#fn514]_, the constant angle is also a large one, being very seldom less than 80°, and usually between 80° and 85°. In the next place, we see that with smaller angles the apparent form of the spiral is greatly altered, and the very fact of its being a spiral soon ceases to be apparent (Figs. 271, 272). Suppose one whorl to be an inch in breadth, then, if the angle of the spiral were 80°, the
+
+----
+
+.. [#fn514] **[Note 514]** For the correction to be applied in the case of the helicoid, or “turbinate” shells, see p. 557.

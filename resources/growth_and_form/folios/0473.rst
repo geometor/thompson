@@ -1,0 +1,21 @@
+:folio: 0473
+:page: 452
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+spores of a certain little group of parasitic protozoa, the Actinomyxidia. These spores are formed from clusters of six cells, of which three come to constitute the capsule of the spore; and this capsule, always triradiate in its symmetry, is in some species drawn out into long rays, of which one constitutes a straight central axis, while the others, coming off from it at equal angles, are recurved in wide circular arcs. The account given of the development of this structure by its discoverers [#fn461]_ is somewhat obscure to me, but I think that, on physical grounds, there can be no doubt whatever that the quadriradiate capsule has been somehow modelled upon a group of three surrounding cells, its axis lying between the three, and its three radial arcs occupying the furrows between adjacent pairs.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 217. Spicules of hexactinellid sponges. (After F. E. Schultze.)
+
+The typically six-rayed siliceous spicules of the hexactinellid sponges, while they are perhaps the most regular and beautifully formed spicules to be found within the entire group, have been found very difficult to explain, and Dreyer has confessed his complete inability to account for their conformation. But, though it is doubtless only throwing the difficulty a little further back, we may so far account for them by considering that the cells or vesicles by which they are conformed are not arranged in
+
+----
+
+.. [#fn461] **[Note 461]** Léger, Stolc and others, in Doflein’s *Lehrbuch d. Protozoenkunde*, 1911, p. 912.

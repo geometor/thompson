@@ -1,0 +1,15 @@
+:folio: 0371
+:page: 350
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_08
+:section: Chapter VIII: The Forms of Tissues (continued)
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+one-quarter of the original cell [#fn387]_. But while both the cylindrical wall and the spherical wall would be of less area than the plane transverse partition after that limit (of one-quarter volume) was passed, the cylindrical would still be the better of the two up to a further limit. It is only when the volume to be partitioned off
+
+----
+
+.. [#fn387] **[Note 387]** The principle is well illustrated in an experiment of Sir David Brewster’s (\ *Trans. R.S.E.* XXV, p. 111, 1869). A soap-film is drawn over the rim of a wine-glass, and then covered by a watch-glass. The film is inclined or shaken till it becomes attached to the glass covering, and it then immediately changes place, leaving its transverse position to take up that of a spherical segment extending from one side of the wine-glass to its cover, and so enclosing the same volume of air as formerly but with a great economy of surface, precisely as in the case of our spherical partition cutting off one corner of a cube.

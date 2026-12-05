@@ -1,0 +1,17 @@
+:folio: 0355
+:page: 334
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_07
+:section: Chapter VII: The Forms of Tissues, or Cell-Aggregates
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+et que l’on remarque même dans les productions les plus brutes; les cristaux et plusieurs autres pierres, quelques sels, etc., prennent constamment cette figure dans leur formation. Qu’on observe les petites écailles de la peau d’une roussette, on verra qu’elles sont hexagones, parce que chaque écaille croissant en même temps se fait obstacle, et tend à occuper le plus d’espace qu’il est possible dans un espace donné: on voit ces mêmes hexagones dans le second estomac des animaux ruminans, on les trouve dans les graines, dans leurs capsules, dans certaines fleurs, etc. Qu’on remplisse un vaisseau de pois, ou plûtot de quelque autre graine cylindrique, et qu’on le ferme exactement après y avoir versé autant d’eau que les intervalles qui restent entre ces graines peuvent en recevoir; qu’on fasse bouillir cette eau, tous ces cylindres deviendront de colonnes à six pans [#fn376]_. On y voit clairement la raison, qui est purement mécanique; chaque graine, dont la figure est cylindrique, tend par son renflement à occuper le plus d’espace possible dans un espace donné, elles deviennent donc toutes nécessairement hexagones par la compression réciproque. Chaque abeille cherche à occuper de même le plus d’espace possible dans un espace donné, il est donc nécessaire aussi, puisque le corps des abeilles est cylindrique, que leurs cellules sont hexagones,—par la même raison des obstacles réciproques. On donne plus d’esprit aux mouches dont les ouvrages sont les plus réguliers; les abeilles sont, dit-on, plus ingénieuses que les guêpes, que les frélons, etc., qui savent aussi l’architecture, mais dont les constructions sont plus grossières et plus irrégulières que celles des abeilles: on ne veut pas voir, ou l’on ne se doute pas que cette régularité, plus ou moins grande, dépend uniquement du nombre et de la figure, et nullement de l’intelligence de ces petites bêtes; plus elles sont nombreuses, plus il y a des forces qui agissent également et s’opposent de même, plus il y a par conséquent de contrainte mécanique, de régularité forcée, et de perfection apparente dans leurs productions [#fn377]_.”
+
+----
+
+.. [#fn376] **[Note 376]** Bonnet criticised Buffon’s explanation, on the ground that his description was incomplete; for Buffon took no account of the Maraldi pyramids.
+
+.. [#fn377] **[Note 377]** Buffon, *Histoire Naturelle*, IV, p. 99. Among many other papers on the Bee’s cell, see Barclay, *Mem. Wernerian Soc.* II, p. 259 (1812), 1818; Sharpe, *Phil. Mag.* IV, 1828, pp. 19–21; L. Lalanne, *Ann. Sci. Nat.* (2) Zool. XIII, pp. 358–374, 1840; Haughton, *Ann. Mag. Nat. Hist.* (3), XI, pp. 415–429, 1863; A. R. Wallace, *ibid.* XII, p. 303, 1863; Jeffries Wyman. *Pr. Amer. Acad. of Arts and Sc.* VII, pp. 68–83, 1868; Chauncey Wright, *ibid.* IV, p. 432, 1860.

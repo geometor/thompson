@@ -1,0 +1,6 @@
+:folio: 0143
+:page: 122
+:kind: plate
+:unit: ch_03
+
+Archival scan ``0143.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n142``, printed p. 122) — *Chapter III: The Rate of Growth*. Full-page archival illustration plate verified directly against scan. 1917 source illustrations on this folio: Fig. 32.

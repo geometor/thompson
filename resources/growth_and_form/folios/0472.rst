@@ -1,0 +1,19 @@
+:folio: 0472
+:page: 451
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+rays, the latter are recurved, as in Fig. 215. This type, save for the constancy of the number of rays, and the limitation of the terminal ones to three, and save also for the more important difference that they occur only at one and not at both ends of the long axis, is similar to the type of spicule illustrated in Fig. 213, which we have explained as being probably developed within an oval cell, by whose walls its branches have been conformed to geodetic curves. But it is much more probable that we have here to do with a spicule developed in the midst of a group of three coequal and more or less elongated or cylindrical cells or vesicles, the long axial ray corresponding to their common line of contact, and the three short rays having each lain in the surface furrow between two out of the three adjacent cells.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 216. Various holothurian spicules. (After Théel.)
+
+Just as in the case of the little curved or S-shaped spicules, formed apparently within the bounds of a single cell, so also in the case of the larger tetractinellid and analogous types do we find among the Holothuroidea the same configurations reproduced as we have dealt with in the sponges. The holothurian spicules are a little less neatly formed, a little rougher, than the sponge-spicules; and certain forms occur among the former group which do not present themselves among the latter; but for the most part a community of type is obvious and striking (Fig. 216).
+
+A curious and, physically speaking, strictly analogous formation to the tetrahedral spicules of the sponges is found in the

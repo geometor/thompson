@@ -1,0 +1,62 @@
+:folio: 0566
+:page: 545
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+In this case, let us call *OA* = *R*, *OC* = *R*\ :sub:`1` and *OB* = *r*. We then have
+
+| *R*\ :sub:`1` = *OA* = *a* *e*\ :sup:`θ cot α`,
+
+| *R*\ :sub:`2` = *OC* = *a* *e*\ :sup:`(θ + 2π) cot α`,
+
+| *R*\ :sub:`1` *R*\ :sub:`2` = *a* *e*\ :sup:`2(θ + π) cot α` = *r*\ :sup:`2`  [#fn520]_.
+
+| And              *r*\ :sup:`2` = (1/λ)\ :sup:`2` ⋅ ε\ :sup:`2θ cot α`,
+
+| whence, equating, 1/λ = *e*\ :sup:`π cot α`.
+
+The corresponding values of λ are as follows:
+
+.. code-block:: text
+
+                         Ratio (λ) of rates of growth of outer and inner
+                         border, such as to produce a spiral with interspaces
+                         between the whorls, the breadth of which
+                         interspaces is a mean proportional between the
+    Constant angle (α)   breadths of the whorls themselves
+
+.. code-block:: text
+
+           90°                            1·00 (imaginary)
+           89                              ·95
+           88                              ·89
+           87                              ·85
+           86                              ·81
+           85                              ·76
+           80                              ·57
+           75                              ·43
+           70                              ·32
+           65                              ·23
+           60                              ·18
+           55                              ·13
+           50                              ·090
+           45                              ·063
+           40                              ·042
+           35                              ·026
+           30                              ·016
+
+As regards the angle of retardation, β, in the formula
+
+| *r′* = λ\ *e*\ :sup:`θ cot α`, or *r′* = *e*\ :sup:`(θ − β)cot α`,
+
+and in the case
+
+| *r′* = *e*\ :sup:`(2π − β)cot α`, or −log λ = (2π − β)cot α,
+
+----
+
+.. [#fn520] **[Note 520]** It has been pointed out to me that it does not follow at once and obviously that, because the interspace *AB* is a mean proportional between the breadths of the adjacent whorls, therefore the whole distance *OB* is a mean proportional between *OA* and *OC*. This is a corollary which requires to be proved; but the proof is easy.

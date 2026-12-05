@@ -1,0 +1,29 @@
+:folio: 0665
+:page: 644
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_14
+:section: Chapter XIV: On Leaf-Arrangement, or Phyllotaxis
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+as to be considered “normal” and characteristic features of the general phenomenon of phyllotaxis. The following account is based on a short paper by Professor P. G. Tait [#fn580]_.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 325.
+
+.. picture:: /_static/figures/fig_phyllotaxis_parastichy.svg
+   :alt: Cylindrical Bravais-Tait parastichy lattice (Fig. 325) and planar apical capitulum displaying intersecting (8, 13) Fibonacci spirals at golden divergence 137.508 degrees.
+   :caption: **Cylindrical and Apical Fibonacci Parastichy Lattices (Ch. XIV, Fig. 325, p. 644).** Overlapping $(m, n)$ contact helices on a cylindrical stem and $(8, 13)$ logarithmic parastichies on a discoidal capitulum at $\Delta\theta = 360^\circ/\phi^2$.
+
+Of the two following diagrams, Fig. 325 represents the general case, and Fig. 326 a particular one, for the sake of possibly greater simplicity. Both diagrams represent a portion of a branch, or fir-cone, regarded as cylindrical, and unwrapped to form a plane surface. *A*, *a*, at the two ends of the base-line, represent the same initial leaf or scale: *O* is a leaf which can be reached from *A* by *m* steps in a right-hand spiral (developed into the straight line *AO*), and by *n* steps from *a* in a left-handed spiral *aO*. Now it is obvious in our fir-cone, that we can include *all* the scales upon the cone by taking so many spirals in the one direction, and again include them all by so many in the other. Accordingly, in our diagrammatic construction, the spirals *AO* and *aO* *must*, and always *can*, be so taken that *m* spirals parallel to *aO*, and *n* spirals parallel to *AO*, shall separately include all the leaves upon the stem or cone.
+
+If *m* and *n* have a common factor, *l*, it can easily be shewn that the arrangement is composite, and that there are *l* fundamental, or genetic spirals, and *l* leaves (including *A*) which are situated exactly on the line *Aa*. That is to say, we have here a *whorled* arrangement, which we have agreed to leave unconsidered in favour of the simpler case. We restrict ourselves, accordingly, to the cases where there is but one genetic spiral, and when *therefore* *m* and *n* are prime to one another.
+
+Our fundamental, or genetic, spiral, as we have seen, is that which passes from *A* (or *a*) to the leaf which is situated nearest to the base-line *Aa*. The fundamental spiral will thus be right-handed (\ *A*, *P*, etc.) if *P*, which is nearer to *A* than to *a*, be this leaf—left-handed if it be *p*. That is to say, we make it a convention that we shall always, for our fundamental spiral, run
+
+----
+
+.. [#fn580] **[Note 580]** *Proc. Roy. Soc. Edin.* VII, p. 391, 1872.

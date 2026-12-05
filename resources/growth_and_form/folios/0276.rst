@@ -1,0 +1,16 @@
+:folio: 0276
+:page: 255
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_05
+:section: Chapter V: The Forms of Cells
+:kind: body
+:status: transcribed
+
+Among the Foraminifera we have an immense variety of forms, which, in the light of surface tension and of the principle of minimal area, are capable of explanation and of reduction to a small number of characteristic types. Many of the Foraminifera are composite structures, formed by the successive imposition of cell upon cell, and these we shall deal with later on; let us glance here at the simpler conformations exhibited by the single chambered or “monothalamic” genera, and perhaps one or two of the simplest composites.
+
+We begin with forms, like Astrorhiza (Fig. 219, p. 464), which are in a high degree irregular, and end with others which manifest a perfect and mathematical regularity. The broad difference between these two types is that the former are characterised, like Amoeba, by a variable surface tension, and consequently by unstable equilibrium; but the strong contrast between these and the regular forms is bridged over by various transition-stages, or differences of degree. Indeed, as in all other Rhizopods, the very fact of the emission of pseudopodia, which reach their highest development in this group of animals, is a sign of unstable surface-equilibrium; and we must therefore consider that those forms which indicate symmetry and equilibrium in their shells have secreted these during periods when rest and uniformity of surface conditions alternated with the phases of pseudopodial activity. The irregular forms are in almost all cases arenaceous, that is to say they have no solid shells formed by steady adsorptive secretion, but only a looser covering of sand grains with which the protoplasmic body has come in contact and cohered. Sometimes, as in Ramulina, we have a calcareous shell combined with irregularity of form; but here we can easily see a partial and as it were a broken regularity, the regular forms of sphere and cylinder being repeated in various parts of the ramified mass. When we look more closely at the arenaceous forms, we find that the same thing is true of them; they represent, either in whole or part, approximations to the form of surfaces of equilibrium, spheres, cylinders and so forth. In Aschemonella we have a precise replica of the calcareous Ramulina; and in Astrorhiza itself, in the forms distinguished by naturalists as *A. crassatina*, what is described as the “subsegmented interior [#fn304]_”
+
+----
+
+.. [#fn304] **[Note 304]** Brady, *Challenger Monograph*, pl. XX, p. 233.

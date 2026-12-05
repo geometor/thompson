@@ -1,0 +1,46 @@
+:folio: 0531
+:page: 510
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+Pythagoras, and the secret magick of numbers.” Thus for example, the odd numbers are “gnomonic numbers,” because
+
+| 0 + 1 = 1\ :sup:`2`,
+
+| 1\ :sup:`2` + 3 = 2\ :sup:`2`,
+
+| 2\ :sup:`2` + 5 = 3\ :sup:`2`,
+
+| 3\ :sup:`2` + 7 = 4\ :sup:`2` *etc.*,
+
+which relation we may illustrate graphically σχηματογραφεῖν by the successive numbers of dots which keep the annexed figure a perfect square [#fn501]_: as follows:
+
+| · · · · · ·
+| · · · · · ·
+| · · · · · ·
+| · · · · · ·
+| · · · · · ·
+| · · · · · ·
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 251.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 252.
+
+.. picture:: /_static/figures/fig_golden_gnomon_spiral.svg
+   :alt: Whirling-square golden rectangle subdivided into nested square gnomons with inscribed spiral (Fig. 252) alongside Euclid IV.10 36-72-72 golden triangle (Fig. 254).
+   :caption: **Hero's Gnomons: Whirling-Square Golden Rectangle ($\phi$) and Euclid IV.10 Golden Triangle (Ch. XI, Figs. 252 & 254, pp. 510–511).** Successive square gnomons and $108^\circ$ triangular gnomons preserve exact geometric similarity around the spiral pole $O$.
+
+There are other gnomonic figures more curious still. For instance, if we make a rectangle (Fig. 251) such that the two sides are in the ratio of 1 : √2, it is obvious that, on doubling it, we obtain a precisely similar figure; for 1 : √2 :: √2 : 2; and
+
+----
+
+.. [#fn501] **[Note 501]** Cf. Treutlein, *Z. f. Math. u. Phys.* (\ *Hist. litt. Abth.*), XXVIII, p. 209, 1883.

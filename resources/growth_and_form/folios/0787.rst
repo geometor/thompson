@@ -1,0 +1,13 @@
+:folio: 0787
+:page: 766
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: plate
+:status: transcribed
+:floating_plate: true
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 402 (Part I, p. 766 — Skulls \*H\*, \*G\*, \*F\*, and \*Pp\*). *A*, skull of *Hyracotherium*, from the Eocene, after W. B. Scott; *H*, skull of horse, represented as a co-ordinate transformation of that of *Hyracotherium*,

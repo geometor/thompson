@@ -1,0 +1,11 @@
+:folio: 0502
+:page: 481
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+to a series of five parallel circles on the sphere, corresponding to the equator (\ *c*), the tropics (\ *b*, *d*) and the polar circles (\ *a*, *e*); and that beginning with four equidistant spines in the equator, we have alternating whorls of four, radiating outwards from the sphere in each of the other parallel zones. This rule was laid down by the celebrated Johannes Müller, and has ever since been used and quoted as Müller’s law. The chief point in this alleged arrangement which strikes us at first sight as very curious, is that there is said to be no spine at either pole; and when we come to examine carefully the figure of the organism, we find that the received description does not do justice to the facts. We see, in the first place, from such figures as Figs. 232, 234, that here, unlike our former cases, the radial spines issue through the facets (and through *all* the facets) of the polyhedron, instead of through its solid angles; and accordingly, that our twenty spines correspond (not, as before, to a dodecahedron) but to some sort of an icosahedron. We see in the next place, that this icosahedron is composed of faces, or plates, of two different kinds, some hexagonal and some pentagonal; and when we look closer, we discover that the whole figure is that of a hexagonal prism, whose twelve solid angles are replaced by pentagonal facets. Both hexagons and pentagons

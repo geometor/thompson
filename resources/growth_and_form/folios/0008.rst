@@ -1,0 +1,27 @@
+:folio: 0008
+:page: xv
+:language: en
+:book: On Growth and Form (1917)
+:unit: frontmatter
+:section: List of Illustrations
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: List of Illustrations (p. xv)
+
+| 381, 2. A similar comparison of *Diodon* and *Orthagoriscus* . . . 751
+| 383. The same of various crocodiles: *C. porosus*, *C. americanus* and *Notosuchus terrestris* . . . 753
+| 384. The pelvic girdles of *Stegosaurus* and *Camptosaurus* . . . 754
+| 385, 6. The shoulder-girdles of *Cryptocleidus* and of *Ichthyosaurus* . . . 755
+| 387. The skulls of *Dimorphodon* and of *Pteranodon* . . . 756
+| 388–92. The pelves of *Archaeopteryx* and of *Apatornis* compared, and a method illustrated whereby intermediate configurations may be found by interpolation (G. Heilmann) . . . 757–9
+| 393. The same pelves, together with three of the intermediate or interpolated forms . . . 760
+| 394, 5. Comparison of the skulls of two extinct rhinoceroses, *Hyrachyus* and *Aceratherium* (Osborn) . . . 761
+| 396. Occipital views of various extinct rhinoceroses (\ *do.*) . . . 762
+| 397–400. Comparison with each other, and with the skull of *Hyrachyus*, of the skulls of *Titanotherium*, tapir, horse and rabbit . . . 763, 4
+| 401, 2. Coordinate diagrams of the skulls of *Eohippus* and of *Equus*, with various actual and hypothetical intermediate types (Heilmann) . . . 765–7
+| 403. A comparison of various human scapulae (Dwight) . . . 769
+| 404. A human skull, inscribed in Cartesian coordinates . . . 770
+| 405. The same coordinates on a new projection, adapted to the skull of the chimpanzee . . . 770
+| 406. Chimpanzee’s skull, inscribed in the network of Fig. 405 . . . 771
+| 407, 8. Corresponding diagrams of a baboon’s skull, and of a dog’s . . . 771, 3

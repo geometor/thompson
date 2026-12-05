@@ -1,0 +1,27 @@
+:folio: 0040
+:page: 19
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_02
+:section: Chapter II: On Magnitude
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+excessively thick and strong, like a bull’s, or very short like the neck of an elephant.
+
+But it was Galileo who, wellnigh 300 years ago, had first laid down this general principle which we now know by the name of the principle of similitude; and he did so with the utmost possible clearness, and with a great wealth of illustration, drawn from structures living and dead [#fn29]_. He showed that neither can man build a house nor can nature construct an animal beyond a certain size, while retaining the same proportions and employing the same materials as sufficed in the case of a smaller structure [#fn30]_. The thing will fall to pieces of its own weight unless we either change its relative proportions, which will at length cause it to become clumsy, monstrous and inefficient, or else we must find a new material, harder and stronger than was used before. Both processes are familiar to us in nature and in art, and practical applications, undreamed of by Galileo, meet us at every turn in this modern age of steel.
+
+Again, as Galileo was also careful to explain, besides the questions of pure stress and strain, of the strength of muscles to lift an increasing weight or of bones to resist its crushing stress, we have the very important question of *bending moments*. This question enters, more or less, into our whole range of problems; it affects, as we shall afterwards see, or even determines the whole form of the skeleton, and is very important in such a case as that of a tall tree [#fn31]_.
+
+Here we have to determine the point at which the tree will curve under its own weight, if it be ever so little displaced from the perpendicular [#fn32]_. In such an investigation we have to make
+
+----
+
+.. [#fn29] **[Note 29]** Discorsi e Dimostrazioni matematiche, intorno à due nuove scienze, attenenti alla Mecanica, ed ai Movimenti Locali: appresso gli Elzevirii, MDCXXXVIII. *Opere*, ed. Favaro, VIII, p. 169 seq. Transl. by Henry Crew and A. de Salvio, 1914, p. 130, etc. See *Nature*, June 17, 1915.
+
+.. [#fn30] **[Note 30]** So Werner remarked that Michael Angelo and Bramanti could not have built of gypsum at Paris on the scale they built of travertin in Rome.
+
+.. [#fn31] **[Note 31]** Sir G. Greenhill, Determination of the greatest height to which a Tree of given proportions can grow, *Cambr. Phil. Soc. Pr.* IV, p. 65, 1881, and Chree, *ibid.* VII, 1892. Cf. Poynting and Thomson’s *Properties of Matter*, 1907, p 99.
+
+.. [#fn32] **[Note 32]** In like manner the wheat-straw bends over under the weight of the loaded ear, and the tip of the cat’s tail bends over when held upright,—not because they “possess flexibility,” but because they outstrip the dimensions within which stable equilibrium is possible in a vertical position. The kitten’s tail, on the other hand, stands up spiky and straight.

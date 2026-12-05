@@ -1,0 +1,35 @@
+:folio: 0147
+:page: 126
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+*vitelline membrane* depends wholly on the absorption of water; that whether rate of growth be fast or slow (in accordance with temperature) the quantity of water absorbed is constant; and that successive changes of form correspond to definite quantities of water absorbed. The solid residue, as Davenport has also shewn, may actually and notably diminish, while the embryo organism is increasing rapidly in bulk and weight.
+
+On the other hand, in later stages and especially in the higher animals, the percentage of water tends to diminish. This has been shewn by Davenport in the frog, by Potts in the chick, and particularly by Fehling in the case of man [#fn159]_. Fehling’s results are epitomised as follows:
+
+.. code-block:: text
+
+    Age in weeks          6    17   22   24   26   30   35   39
+    Percentage of water  97·5 91·8 92·0 89·9 86·4 83·7 82·9 74·2
+
+| And the following illustrate Davenport’s results for the frog:
+
+.. code-block:: text
+
+    Age in weeks         1    2    5    7    9    14    41    84
+    Percentage of water 56·3 58·5 76·7 89·3 93·1 95·0  90·2  87·5
+
+To such phenomena of osmotic balance as the above, or in other words to the dependence of growth on the uptake of water, Höber [#fn160]_ and also Loeb are inclined to refer the modifications of form which certain phyllopod crustacea undergo, when the highly saline waters which they inhabit are further concentrated, or are abnormally diluted. Their growth, according to Schmankewitsch, is retarded by increase of concentration, so that the individuals from the more saline waters appear stunted and dwarfish; and they become altered or transformed in other ways, which for the most part suggest “degeneration,” or a failure to attain full and perfect development [#fn161]_. Important physiological changes also ensue. The rate of multiplication is increased, and parthenogenetic reproduction is encouraged. Male individuals become plentiful in the less saline waters, and here the females bring forth
+
+----
+
+.. [#fn159] **[Note 159]** Fehling, H., *Arch. für Gynaekologie*, XI, 1877; cf. Morgan, *Experimental Zoology*, p. 240, 1907.
+
+.. [#fn160] **[Note 160]** Höber, R., Bedeutung der Theorie der Lösungen für Physiologie und Medizin, *Biol. Centralbl.* XIX, 1899; cf. pp. 272–274.
+
+.. [#fn161] **[Note 161]** Schmankewitsch has made other interesting observations on change of size and form, after some generations, in relation to change of density; e.g. in the flagellate infusorian *Anisonema acinus*, Bütschli (\ *Z. f. w. Z.* XXIX, p. 429, 1877).

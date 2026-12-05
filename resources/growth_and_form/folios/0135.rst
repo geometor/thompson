@@ -1,0 +1,35 @@
+:folio: 0135
+:page: 114
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+irregular, and sometimes (we might even say) misleading [#fn144]_. The fact also, which we have already learned, that the elongation of a shoot tends to proceed by jerks, rather than smoothly, is another indication that the phenomenon is not purely and simply a chemical one. We have abundant illustrations, however, among animals, in which we may study the temperature coefficient under circumstances where, though the phenomenon is always complicated by osmotic factors, true metabolic growth or chemical combination plays a larger role. Thus Mlle. Maltaux and Professor Massart [#fn145]_ have studied the rate of division in a certain flagellate, *Chilomonas paramoecium*, and found the process to take 29 minutes at 15° C., 12 at 25°, and only 5 minutes at 35° C. These velocities are in the ratio of 1 : 2·4 : 5·76, which ratio corresponds precisely to a temperature coefficient of 2·4 for each rise of 10°, or about 1·092 for each degree centigrade.
+
+By means of this principle we may throw light on the apparently complicated results of many experiments. For instance, Fig. 28 is an illustration, which has been often copied, of O. Hertwig’s work on the effect of temperature on the rate of development of the tadpole [#fn146]_.
+
+From inspection of this diagram, we see that the time taken to attain certain stages of development (denoted by the numbers III–VII) was as follows, at 20° and at 10° C., respectively.
+
+.. code-block:: text
+
+               At 20°    At 10°
+    Stage III   2·0     6·5 days
+    Stage  IV   2·7     8·1 days
+    Stage   V   3·0    10·7 days
+    Stage  VI   4·0    13·5 days
+    Stage VII   5·0    16·8 days
+    Total      16·7    55·6 days
+
+That is to say, the time taken to produce a given result at
+
+----
+
+.. [#fn144] **[Note 144]** Blackman, F. F., Presidential Address in Botany, *Brit. Ass.* Dublin, 1908.
+
+.. [#fn145] **[Note 145]** *Rec. de l’Inst. Bot. de Bruxelles*, VI, 1906.
+
+.. [#fn146] **[Note 146]** Hertwig, O., Einfluss der Temperatur auf die Entwicklung von *Rana fusca* und *R. esculenta*, *Arch. f. mikrosk. Anat.* LI, p. 319, 1898. Cf. also Bialaszewicz, K., Beiträge z. Kenntniss d. Wachsthumsvorgänge bei Amphibienembryonen, *Bull. Acad. Sci. de Cracovie*, p. 783, 1908; Abstr. in *Arch. f. Entwicklungsmech.* XXVIII, p. 160, 1909.

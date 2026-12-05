@@ -1,0 +1,6 @@
+:folio: 0432
+:page: 411
+:kind: body
+:unit: ch_09
+
+Archival scan ``0432.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n431``, printed p. 411) — *Chapter IX: On Concretions, Spicules, and Spicular Skeletons*.

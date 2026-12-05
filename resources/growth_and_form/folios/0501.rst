@@ -1,0 +1,21 @@
+:folio: 0501
+:page: 480
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_09
+:section: Chapter IX: On Concretions, Spicules, and Spicular Skeletons
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+with the whole five regular polyhedra, when we remember that, among the vast variety of crystalline forms known among minerals, the regular dodecahedron and icosahedron, simple as they are from the mathematical point of view, never occur. Not only do these latter never occur in Crystallography, but (as is explained in text-books of that science) it has been shewn that they cannot occur, owing to the fact that their indices (or numbers expressing the relation of the faces to the three primary axes) involve an irrational quantity: whereas it is a fundamental law of crystallography, involved in the whole theory of space-partitioning, that “the indices of any and every face of a crystal are small whole numbers [#fn490]_.” At the same time, an imperfect pentagonal dodecahedron, whose pentagonal sides are non-equilateral, is common among crystals. If we may safely judge from Haeckel’s figures, the pentagonal dodecahedron of the Radiolarian is perfectly regular, and we must presume, accordingly, that it is not brought about by principles of space-partitioning similar to those which manifest themselves in the phenomenon of crystallisation. It will be observed that in all these radiolarian polyhedral shells, the surface of each external facet is formed of a minute hexagonal network, whose probable origin, in relation to a vesicular structure, is such as we have already discussed.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 232. *Dorataspis* sp.; diagrammatic.
+
+In certain allied Radiolaria (Fig. 232), which, like the dodecahedral form figured in Fig. 231, 5, have twenty radial spines, these latter are commonly described as being arranged in a certain very singular way. It is stated that their arrangement may be referred
+
+----
+
+.. [#fn490] **[Note 490]** If the equation of any plane face of a crystal be written in the form *h* *x* + *k* *y* + *l* *z* = 1, then *h*, *k*, *l* are the indices of which we are speaking. They are the reciprocals of the parameters, or reciprocals of the distances from the origin at which the plane meets the several axes. In the case of the regular or pentagonal dodecahedron these indices are 2, 1 + √5, 0. Kepler described as follows, briefly but adequately, the common characteristics of the dodecahedron and icosahedron: “Duo sunt corpora regularia, dodecaedron et icosaedron, quorum illud quinquangulis figuratur expresse, hoc triangulis quidem sed in quinquanguli formam coaptatis. Utriusque horum corporum ipsiusque adeo quinquanguli *structura perfici non potest sine proportione illa, quam hodierni geometrae divinam appellant*” (\ *De nive sexangula* (1611), Opera, ed. Frisch, VII, p. 723). Here Kepler was dealing, somewhat after the manner of Sir Thomas Browne, with the mysteries of the quincunx, and also of the hexagon; and was seeking for an explanation of the mysterious or even mystical beauty of the 5-petalled or 3-petalled flower,—\ *pulchritudinis aut proprietatis figurae, quae animam harum plantarum characterisavit*.

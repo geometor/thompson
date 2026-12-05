@@ -1,0 +1,13 @@
+:folio: 0143
+:page: 122
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: plate
+:status: transcribed
+:floating_plate: true
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 32. Long-period fluctuation in rate of growth of Arizona trees (smoothed in 100-year periods), from A.D. 1390–1490 to A.D. 1810–1910.

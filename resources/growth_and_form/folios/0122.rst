@@ -1,0 +1,33 @@
+:folio: 0122
+:page: 101
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_03
+:section: Chapter III: The Rate of Growth
+:kind: body
+:status: transcribed
+
+*Relation of Weight to Length in Plaice of 55 cm. long, from Month to Month. (Data taken from the Department of Agriculture and Fisheries Plaice-Report, vol.* II, *p.* 92, 1909.)
+
+.. code-block:: text
+
+           Average weight
+             in grammes     W/L^3 × 100   W/L^3 (smoothed)
+    Jan.        2039              1·226              1·157
+    Feb.        1735              1·043              1·080
+    March       1616              0·971              0·989
+    April       1585              0·953              0·967
+    May         1624              0·976              0·985
+    June        1707              1·026              1·005
+    July        1686              1·013              1·037
+    August      1783              1·072              1·042
+    Sept.       1733              1·042              1·111
+    Oct.        2029              1·220              1·160
+    Nov.        2026              1·218              1·213
+    Dec.        1998              1·201              1·215
+
+With unchanging length, the weight and therefore the bulk of the fish falls off from about November to March or April, and again between May or June and November the bulk and weight are gradually restored. The explanation is simple, and depends wholly on the process of spawning, and on the subsequent building up again of the tissues and the reproductive organs. It follows that, by this method, without ever seeing a fish spawn, and without ever dissecting one to see the state of its reproductive system, we can ascertain its spawning season, and determine the beginning and end thereof, with great accuracy.
+
+.. rubric:: * * *
+
+As a final illustration of the rate of growth, and of unequal growth in various directions, I give the following table of data regarding the ox, extending over the first three years, or nearly so, of the animal’s life. The observed data are (1) the weight of the animal, month by month, (2) the length of the back, from the occiput to the root of the tail, and (3) the height to the withers. To these data I have added (1) the ratio of length to height, (2) the coefficient (\ *k*) expressing the ratio of weight to the cube of the length, and (3) a similar coefficient (\ *k′*) for the height of the animal. It will be seen that, while all these ratios tend to alter continuously, shewing that the animal’s form is steadily altering as it approaches maturity, the ratio between length and weight

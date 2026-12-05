@@ -1,0 +1,21 @@
+:folio: 0779
+:page: 758
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_17
+:section: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+and which are reproduced in Figs. 388–393. Here we have, as extreme cases, the pelvis of *Archaeopteryx*, the most ancient of known birds, and that of *Apatornis*, one of the fossil “toothed”
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 390. The co-ordinate systems of Figs. 388 and 389, with three intermediate systems interpolated.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 391. The first intermediate co-ordinate network, with its corresponding inscribed pelvis.
+
+birds from the North American Cretaceous formations—a bird shewing some resemblance to the modern terns. The pelvis of *Archaeopteryx* is taken as our type, and referred accordingly to

@@ -1,0 +1,6 @@
+:folio: 0329
+:page: 308
+:kind: body
+:unit: ch_07
+
+Archival scan ``0329.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n328``, printed p. 308) — *Chapter VII: The Forms of Tissues, or Cell-Aggregates*. 1917 source illustrations on this folio: Fig. 115. Calibrated ``.euclid-graphic`` analytical vector plate(s) wired on this folio: ``fig_plateau_fermat_hex.svg``.

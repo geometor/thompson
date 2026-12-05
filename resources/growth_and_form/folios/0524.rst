@@ -1,0 +1,23 @@
+:folio: 0524
+:page: 503
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+:continues_prev: true
+
+and a point (\ *P*) which is conceived as travelling along the radius vector under definite conditions of velocity, will then describe our spiral curve.
+
+Of several mathematical curves whose form and development may be so conceived, the two most important (and the only two with which we need deal), are those which are known as (1) the equable spiral, or spiral of Archimedes, and (2) the logarithmic, or equiangular spiral.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 244.
+
+The former may be illustrated by the spiral coil in which a sailor coils a rope upon the deck; as the rope is of uniform thickness, so in the whole spiral coil is each whorl of the same breadth as that which precedes and as that which follows it. Using its ancient definition, we may define it by saying, that “If a straight line revolve uniformly about its extremity, a point which likewise travels uniformly along it will describe the equable spiral [#fn497]_.” Or, putting the same thing into our more modern words, “If, while the radius vector revolve uniformly about the pole, a point (\ *P*) travel with uniform velocity along it, the curve described will be that called the equable spiral, or spiral of Archimedes.”
+
+----
+
+.. [#fn497] **[Note 497]** Leslie’s *Geometry of Curved Lines*, p. 417, 1821. This is practically identical with Archimedes’ own definition (ed. Torelli, p. 219); cf. Cantor, *Geschichte der Mathematik*, I, p. 262, 1880.

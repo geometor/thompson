@@ -1,0 +1,24 @@
+:folio: 0514
+:page: 493
+:language: en
+:book: On Growth and Form (1917)
+:unit: ch_11
+:section: Chapter XI: The Logarithmic Spiral
+:kind: body
+:status: transcribed
+
+.. rubric:: Chapter XI: The Logarithmic Spiral
+
+The very numerous examples of spiral conformation which we meet with in our studies of organic form are peculiarly adapted to mathematical methods of investigation. But ere we begin to study them, we must take care to define our terms, and we had better also attempt some rough preliminary classification of the objects with which we shall have to deal.
+
+In general terms, a Spiral Curve is a line which, starting from a point of origin, continually diminishes in curvature as it recedes from that point; or, in other words, whose *radius of curvature* continually increases. This definition is wide enough to include a number of different curves, but on the other hand it excludes at least one which in popular speech we are apt to confuse with a true spiral. This latter curve is the simple Screw, or cylindrical Helix, which curve, as is very evident, neither starts from a definite origin, nor varies in its curvature as it proceeds. The “spiral” thickening of a woody plant-cell, the “spiral” thread within an insect’s tracheal tube, or the “spiral” twist and twine of a climbing stem are not, mathematically speaking, *spirals* at all, but *screws or helices*. They belong to a distinct, though by no means very remote, family of curves. Some of these helical forms we have just now treated of, briefly and parenthetically, under the subject of Geodetics.
+
+.. admonition:: 1917 Source Illustration
+
+   Fig. 237. The shell of *Nautilus pompilius*, from a radiograph: to shew the logarithmic spiral of the shell, together with the arrangement of the internal septa. (From Messrs Green and Gardiner, in *Proc. Malacol. Soc.* II, 1897.)
+
+Of true organic spirals we have no lack [#fn495]_. We think at once of the beautiful spiral curves of the horns of ruminants, and of the still more varied, if not more beautiful, spirals of molluscan shells. Closely related spirals may be traced in the arrangement
+
+----
+
+.. [#fn495] **[Note 495]** A great number of spiral forms, both organic and artificial, are described and beautifully illustrated in Sir T. A. Cook’s *Curves of Life*, 1914, and *Spirals in Nature and Art*, 1903.

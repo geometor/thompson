@@ -1,0 +1,24 @@
+:folio: 0007
+:page: ii
+:language: en
+:book: On Growth and Form (1917)
+:unit: frontmatter
+:section: Publisher's Imprint
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: Publisher's Imprint (p. [ii])
+
+| CAMBRIDGE UNIVERSITY PRESS
+| C. F. CLAY, MANAGER
+| London: FETTER LANE, E.C.
+| Edinburgh: 100 PRINCES STREET
+|
+| *[Cambridge University Press Arms]*
+|
+| New York: G. P. PUTNAM’S SONS
+| Bombay, Calcutta and Madras: MACMILLAN AND Co., LTD.
+| Toronto: J. M. DENT AND SONS, LTD.
+| Tokyo: THE MARUZEN-KABUSHIKI-KAISHA
+|
+| *All rights reserved*

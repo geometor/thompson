@@ -1,0 +1,5 @@
+:folio: 0001
+:page: cover
+:kind: cover
+
+Visually inspected scan ``0001.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n0``): pebbled dark cloth front cover board.

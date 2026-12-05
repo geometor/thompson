@@ -1,0 +1,6 @@
+:folio: 0059
+:page: 38
+:kind: body
+:unit: ch_02
+
+Archival scan ``0059.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n58``, printed p. 38) — *Chapter II: On Magnitude*. Authorial footnote(s) transcribed on this folio: Note 64.
