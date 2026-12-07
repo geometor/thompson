@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter X: A Parenthetic Note on Geodetics
 :canonical_id: Ch. X
-:breadcrumb_title: Ch. X
+:breadcrumb_title: Chapter X: A Parenthetic Note on Geodetics
 :order: 10
 :folio: 0509
 :folios: 0509, 0510, 0511, 0512, 0513

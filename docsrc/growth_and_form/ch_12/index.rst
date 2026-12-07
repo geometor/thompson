@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter XII: The Spiral Shells of the Foraminifera
 :canonical_id: Ch. XII
-:breadcrumb_title: Ch. XII
+:breadcrumb_title: Chapter XII: The Spiral Shells of the Foraminifera
 :order: 12
 :folio: 0608
 :folios: 0608, 0609, 0610, 0611, 0612, 0613, 0614, 0615, 0616, 0617, 0618, 0619, 0620, 0621, 0622, 0623, 0624, 0625, 0626, 0627, 0628, 0629, 0630, 0631, 0632

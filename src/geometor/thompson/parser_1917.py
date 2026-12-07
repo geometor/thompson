@@ -22,7 +22,7 @@ CHAPTER_STARTS_1917: dict[str, tuple[int, int, str, str]] = {
     "ch-5": (7303, 9852, "Chapter V: The Forms of Cells", "pp. 201–276"),
     "ch-6": (9853, 10375, "Chapter VI: A Note on Adsorption", "pp. 277–292"),
     "ch-7": (10376, 12062, "Chapter VII: The Forms of Tissues, or Cell-Aggregates", "pp. 293–345"),
-    "ch-8": (12063, 14052, "Chapter VIII: The Forms of Tissues (continued)", "pp. 346–410"),
+    "ch-8": (12063, 14052, "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)", "pp. 346–410"),
     "ch-9": (14053, 16306, "Chapter IX: On Concretions, Spicules, and Spicular Skeletons", "pp. 411–487"),
     "ch-10": (16307, 16477, "Chapter X: A Parenthetic Note on Geodetics", "pp. 488–492"),
     "ch-11": (16478, 19531, "Chapter XI: The Logarithmic Spiral", "pp. 493–586"),

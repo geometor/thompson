@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter I: Introductory
 :canonical_id: Ch. I
-:breadcrumb_title: Ch. I
+:breadcrumb_title: Chapter I: Introductory
 :order: 1
 :folio: 0011
 :folios: 0011, 0012, 0013, 0009, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036
@@ -12,10 +13,10 @@
 .. _growth-and-form-ch-1:
 .. _growth-and-form-unit-1-magnitude-en:
 
-Prefatory Note, Epigraphs & Chapter I: Introductory
-===================================================
+Chapter I: Introductory
+=======================
 
-.. rubric:: 1917 Cambridge First Edition — Prefatory Note, Epigraphs & Chapter I (pp. v–vi, xvi, 1–15)
+.. rubric:: 1917 Cambridge First Edition — Prefatory Note, Epigraphs & Chapter I (pp. iv–vi, xvi, 1–15)
 
 .. _thompson-1917-prefatory:
 

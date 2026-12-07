@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter IV: On the Internal Form and Structure of the Cell — Summary
 :canonical_id: Ch. IV (Summary)
 :breadcrumb_title: Summary
 :order: 4

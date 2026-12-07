@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued) — Summary
 :canonical_id: Ch. VIII (Summary)
 :breadcrumb_title: Summary
 :order: 8
@@ -8,13 +9,13 @@
 
 .. _growth-and-form-ch_08-summary:
 
-Chapter VIII: The Forms of Tissues (continued) — Summary
-========================================================
+Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued) — Summary
+============================================================================
 
 .. rubric:: Analytical Synopsis — 1917 Cambridge First Edition — Chapter VIII (pp. 346–410)
 
-Overview of Chapter VIII (The Forms of Tissues, continued)
-----------------------------------------------------------
+Overview of Chapter VIII (The Forms of Tissues, or Cell-Aggregates, continued)
+------------------------------------------------------------------------------
 
 Chapter VIII extends minimal surface partition laws to dividing embryonic and plant tissues:
 

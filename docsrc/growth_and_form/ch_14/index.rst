@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter XIV: On Leaf-Arrangement, or Phyllotaxis
 :canonical_id: Ch. XIV
-:breadcrumb_title: Ch. XIV
+:breadcrumb_title: Chapter XIV: On Leaf-Arrangement, or Phyllotaxis
 :order: 14
 :folio: 0656
 :folios: 0656, 0657, 0658, 0659, 0660, 0661, 0662, 0663, 0664, 0665, 0666, 0667, 0668, 0669, 0670, 0671, 0672
