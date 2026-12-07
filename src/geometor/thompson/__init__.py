@@ -6,7 +6,8 @@ The Elements of Dynamic Symmetry (Yale University Press, 1919–1920).
 
 from __future__ import annotations
 
-from geometor.thompson.assemble import assemble_all, assemble_edition
+from typing import TYPE_CHECKING
+
 from geometor.thompson.compile_codex import compile_codex
 from geometor.thompson.concordance import (
     ConcordanceEntry,
@@ -17,7 +18,21 @@ from geometor.thompson.concordance import (
     verify_sources_manifest,
 )
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
+
+if TYPE_CHECKING:
+    from geometor.thompson.assemble import assemble_all, assemble_edition
+
+_LAZY_ASSEMBLE_EXPORTS = frozenset({"assemble_all", "assemble_edition"})
+
+
+def __getattr__(name: str) -> object:
+    """Lazily load build-time assembler exports without importing publish at package init."""
+    if name in _LAZY_ASSEMBLE_EXPORTS:
+        from geometor.thompson import assemble
+
+        return getattr(assemble, name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 __all__ = [
     "ConcordanceEntry",
