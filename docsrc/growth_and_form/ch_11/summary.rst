@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter XI: The Logarithmic Spiral — Summary
 :canonical_id: Ch. XI (Summary)
 :breadcrumb_title: Summary
 :order: 11

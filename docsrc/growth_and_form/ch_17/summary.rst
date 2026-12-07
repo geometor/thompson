@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms — Summary
 :canonical_id: Ch. XVII (Summary)
 :breadcrumb_title: Summary
 :order: 17

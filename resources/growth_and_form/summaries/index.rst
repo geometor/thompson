@@ -1,5 +1,6 @@
 :layout: book
 :type: summary
+:title: On Growth and Form — Book Summary
 :breadcrumb_title: Summary
 :order: 1
 

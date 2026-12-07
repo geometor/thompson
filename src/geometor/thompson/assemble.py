@@ -16,8 +16,7 @@ Assembles 100% of the Book Codex reading tracks under ``docsrc/growth_and_form/`
     plates wired at the folio layer, and collecting all 663 authorial endnotes in reference order)
   - ``summary.rst`` (analytical synopsis compiled from ``summaries/<slug>.rst``)
   - ``notes.rst`` (scholarly commentary & concordance loci compiled from ``notes/<slug>.rst``
-    plus a deterministic **Archival Folio Provenance** table linking every folio to Internet
-    Archive ``ongrowthform1917thom`` and GitHub witness files)
+    plus a deterministic ``provenance-colophon`` linking witness folios on GitHub)
 
 Usage::
 
@@ -36,8 +35,9 @@ from typing import Any
 
 try:
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
-        emit_repo_stats_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -45,16 +45,16 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
     if _publish_src.is_dir() and str(_publish_src) not in sys.path:
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
-        emit_repo_stats_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
 EDITION_SLUG = "growth_and_form"
 BOOK_DOCSRC = "growth_and_form"
-GITHUB_BLOB_BASE = (
-    "https://github.com/geometor/thompson/blob/main/resources/growth_and_form/folios"
-)
+GH_ORG = "geometor"
+GH_REPO = "thompson"
 IA_BASE_URL = "https://archive.org/details/ongrowthform1917thom"
 
 _FOLIO_META_LINE_RE = re.compile(
@@ -439,61 +439,57 @@ def compile_unit_en_body(
     return body_text.strip(), rubric_fn_refs
 
 
-def _render_provenance_table(
+def _extract_first_h1(body: str) -> str:
+    """Return the first ``=``-underlined H1 heading text from ``body``, or empty string."""
+    lines = body.splitlines()
+    for i in range(len(lines) - 1):
+        s = lines[i].strip()
+        nxt = lines[i + 1].strip()
+        if s and not s.startswith((":", "..")) and nxt and len(nxt) >= 3 and set(nxt) == {"="}:
+            return s
+    return ""
+
+
+def _render_provenance_block(
     folios: list[str],
     folio_map_entries: dict[str, Any],
+    *,
+    folios_dir: Path,
+    repo_root: Path,
+    unit_slug: str,
 ) -> str:
-    """Render deterministic Archival Folio Provenance table for ``notes.rst``."""
-    lines = [
-        "Archival Folio Provenance",
-        "-------------------------",
-        "",
-        (
-            "Primary witness: Sir D'Arcy Wentworth Thompson, *On Growth and Form* "
-            "(Cambridge: At the University Press, First Edition, 1917; Internet Archive "
-            f"`ongrowthform1917thom <{IA_BASE_URL}>`__, Marine Biological Laboratory Library, "
-            "Woods Hole, Mass.)."
-        ),
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 12 12 22 54",
-        "",
-        "   * - Folio",
-        "     - 1917 p.",
-        "     - Internet Archive",
-        "     - GitHub Witness Assets",
-    ]
-    for fid in folios:
-        entry = folio_map_entries.get(fid) or {}
-        page = str(entry.get("page") or "—")
-        leaf = entry.get("leaf")
-        ia_url = str(entry.get("url") or f"{IA_BASE_URL}/page/n{int(fid) - 1}/mode/1up")
-        leaf_label = f"leaf n{leaf}" if leaf is not None else f"scan {fid}"
-        png_url = f"{GITHUB_BLOB_BASE}/{fid}.png"
-        rst_url = f"{GITHUB_BLOB_BASE}/{fid}.rst"
-        notes_url = f"{GITHUB_BLOB_BASE}/{fid}.notes.rst"
-        json_url = f"{GITHUB_BLOB_BASE}/{fid}.json"
-        lines.extend(
-            [
-                f"   * - ``{fid}``",
-                f"     - {page}",
-                f"     - `{leaf_label} <{ia_url}>`__",
-                (
-                    f"     - `Scan (.png) <{png_url}>`__ · "
-                    f"`Transcription (.rst) <{rst_url}>`__ · "
-                    f"`Notes (.notes.rst) <{notes_url}>`__ · "
-                    f"`Manifest (.json) <{json_url}>`__"
-                ),
-            ]
+    """Render primary witness attribution and compact ``provenance-colophon`` for ``notes.rst``."""
+    folio_records = [
+        FolioRecord(
+            folio_id=fid,
+            rst_path=folios_dir / f"{fid}.rst",
+            png_path=folios_dir / f"{fid}.png",
+            notes_path=folios_dir / f"{fid}.notes.rst",
+            json_path=folios_dir / f"{fid}.json",
+            page=str((folio_map_entries.get(fid) or {}).get("page") or ""),
         )
-    lines.append("")
-    return "\n".join(lines)
+        for fid in folios
+    ]
+    witness = (
+        "Primary witness: Sir D'Arcy Wentworth Thompson, *On Growth and Form* "
+        "(Cambridge: At the University Press, First Edition, 1917; Internet Archive "
+        f"`ongrowthform1917thom <{IA_BASE_URL}>`__, Marine Biological Laboratory Library, "
+        "Woods Hole, Mass.)."
+    )
+    colophon = render_provenance_colophon(
+        folio_records,
+        repo_root=repo_root,
+        gh_org=GH_ORG,
+        gh_repo=GH_REPO,
+        unit_rel_docsrc=f"{BOOK_DOCSRC}/{unit_slug}",
+    ).strip()
+    return f"{witness}\n\n{colophon}\n" if colophon else f"{witness}\n"
 
 
 def _render_summary_file(
     src_path: Path,
     *,
+    title: str = "",
     folio_first: str = "",
     folios_csv: str = "",
 ) -> str:
@@ -501,11 +497,16 @@ def _render_summary_file(
     meta, raw_body = _split_source_meta_and_body(src_path.read_text(encoding="utf-8"))
     anchors, body = _extract_leading_anchors(raw_body)
     body = _strip_inline_folio_directives(body)
+    resolved_title = title or meta.get("title") or _extract_first_h1(body)
 
     fm_fields: list[tuple[str, str]] = [
         ("layout", meta.get("layout", "book")),
     ]
-    for opt_k in ("type", "canonical_id", "breadcrumb_title", "order", "tracks", "title", "excerpt"):
+    if meta.get("type"):
+        fm_fields.append(("type", meta["type"]))
+    if resolved_title:
+        fm_fields.append(("title", resolved_title))
+    for opt_k in ("canonical_id", "breadcrumb_title", "order", "tracks", "excerpt"):
         if meta.get(opt_k):
             fm_fields.append((opt_k, meta[opt_k]))
     if folio_first:
@@ -523,10 +524,14 @@ def _render_summary_file(
 def _render_notes_file(
     src_path: Path,
     *,
+    title: str = "",
     folios: list[str],
     folio_map_entries: dict[str, Any],
+    folios_dir: Path,
+    repo_root: Path,
+    unit_slug: str,
 ) -> str:
-    """Compile a chapter ``notes.rst`` combining scholarly commentary and archival folio provenance."""
+    """Compile a chapter ``notes.rst`` combining scholarly commentary and archival provenance colophon."""
     meta, raw_body = _split_source_meta_and_body(src_path.read_text(encoding="utf-8"))
     anchors, body = _extract_leading_anchors(raw_body)
     body = _strip_inline_folio_directives(body)
@@ -534,10 +539,13 @@ def _render_notes_file(
         r"\n+(?:Archival Folio Provenance|Folio Audit Trail[^\n]*)\n-+",
         body,
     )[0].strip()
+    resolved_title = title or meta.get("title") or _extract_first_h1(body)
 
     fm_fields: list[tuple[str, str]] = [
         ("layout", meta.get("layout", "book")),
     ]
+    if resolved_title:
+        fm_fields.append(("title", resolved_title))
     for opt_k in ("canonical_id", "breadcrumb_title", "order", "tracks"):
         if meta.get(opt_k):
             fm_fields.append((opt_k, meta[opt_k]))
@@ -545,7 +553,13 @@ def _render_notes_file(
         fm_fields.append(("folio", folios[0]))
         fm_fields.append(("folios", ", ".join(folios)))
 
-    prov = _render_provenance_table(folios, folio_map_entries)
+    prov = _render_provenance_block(
+        folios,
+        folio_map_entries,
+        folios_dir=folios_dir,
+        repo_root=repo_root,
+        unit_slug=unit_slug,
+    )
     parts = [_format_frontmatter(fm_fields)]
     if anchors:
         parts.append("\n".join(f".. _{a}:" for a in _dedupe_anchors(anchors)))
@@ -626,8 +640,9 @@ def assemble_edition(
         en_body, rubric_fn_refs = compile_unit_en_body(umeta, folios_dir)
         fm_rows: list[tuple[str, str]] = [
             ("layout", "book"),
+            ("title", title),
             ("canonical_id", canon_id),
-            ("breadcrumb_title", canon_id),
+            ("breadcrumb_title", title),
             ("order", str(order_val)),
             ("folio", folio_first),
             ("folios", folios_csv),
@@ -656,19 +671,24 @@ def assemble_edition(
         if sum_src.is_file():
             rendered_sum = _render_summary_file(
                 sum_src,
+                title=f"{title} — Summary",
                 folio_first=folio_first,
                 folios_csv=folios_csv,
             )
             if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=do_write):
                 changed_files.append("summary.rst")
 
-        # Track 3: Scholarly Notes + Archival Folio Provenance -> notes.rst
+        # Track 3: Scholarly Notes + Archival Provenance Colophon -> notes.rst
         not_src = ed_dir / "notes" / f"{slug}.rst"
         if not_src.is_file():
             rendered_not = _render_notes_file(
                 not_src,
+                title=f"{title} — Notes & Concordance",
                 folios=folios,
                 folio_map_entries=folio_map_entries,
+                folios_dir=folios_dir,
+                repo_root=root,
+                unit_slug=slug,
             )
             if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=do_write):
                 changed_files.append("notes.rst")
@@ -689,11 +709,6 @@ def assemble_edition(
             }
         )
 
-    # 4. Update docsrc/sources/_stats.rst.inc
-    stats_info: dict[str, Any] | None = None
-    if (root / "docsrc" / "sources").is_dir():
-        stats_info = emit_repo_stats_rst(root, write=do_write)
-
     audit_ok = bool(audit.get("ok"))
     return {
         "edition": EDITION_SLUG,
@@ -704,7 +719,6 @@ def assemble_edition(
         "collections_count": len(coll_results),
         "units": units_out,
         "units_count": len(units_out),
-        "stats": stats_info,
         "diffs": [] if do_write else diffs,
         "written": written_files,
     }

@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter XIV: On Leaf-Arrangement, or Phyllotaxis — Summary
 :canonical_id: Ch. XIV (Summary)
 :breadcrumb_title: Summary
 :order: 14

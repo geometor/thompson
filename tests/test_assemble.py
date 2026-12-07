@@ -115,8 +115,12 @@ def test_assemble_check_clean_footnotes_and_zero_inline_folios() -> None:
                 all_fn_refs |= refs
                 all_fn_defs |= defs
             elif track == "notes.rst":
-                assert "Archival Folio Provenance" in txt
+                assert ".. container:: provenance-colophon" in txt
+                assert "**Archival Provenance:**" in txt
+                assert "Inspect witness scans & transcriptions on GitHub" in txt
+                assert f"docsrc/{BOOK_DOCSRC}/{ch_dir.name}" in txt
 
+    assert not (REPO_ROOT / "docsrc" / "sources" / "_stats.rst.inc").exists()
     assert len(all_fn_refs) == 663
     assert all_fn_refs == set(range(1, 664))
     assert all_fn_defs == set(range(1, 664))

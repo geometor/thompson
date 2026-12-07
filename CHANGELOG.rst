@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Structural Parity**: Verified all 17 chapter-opening scans and Contents (``0010``–``0740``) of the 1917 Cambridge First Edition, cleanly aligning ``ch_01`` strictly to ``Chapter I: Introductory`` (with Prefatory Note and Epigraphs signposted in ``.. rubric::`` and body H2s), restoring the full printed heading ``Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)`` (removing a stray duplicate ALL-CAPS line from ``folios/0367.rst``), and emitting verbatim 1917 titles on ``:title:``, ``:breadcrumb_title:``, and H1 across all 17 chapters, summaries, and notes.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/thompson/assemble.py`` to use shared ``render_provenance_colophon``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, and added ``tests/test_title_parity.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``, 17 units), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (2359/2359 badges resolved), ``pytest`` (13 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0 (2026-12-04)
 ------------------
 

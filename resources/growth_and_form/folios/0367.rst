@@ -3,13 +3,11 @@
 :language: en
 :book: On Growth and Form (1917)
 :unit: ch_08
-:section: Chapter VIII: The Forms of Tissues (continued)
+:section: Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)
 :kind: body
 :status: transcribed
 
-.. rubric:: Chapter VIII: The Forms of Tissues (continued)
-
-THE FORMS OF TISSUES OR CELL-AGGREGATES (\ *continued*)
+.. rubric:: Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)
 
 The problems which we have been considering, and especially that of the bee’s cell, belong to a class of “isoperimetrical” problems, which deal with figures whose surface is a minimum for a definite content or volume. Such problems soon become difficult, but we may find many easy examples which lead us towards the explanation of biological phenomena; and the particular subject which we shall find most easy of approach is that of the division, in definite proportions, of some definite portion of space, by a partition-wall of minimal area. The theoretical principles so arrived at we shall then attempt to apply, after the manner of Berthold and Errera, to the actual biological phenomena of cell-division.
 

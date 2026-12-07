@@ -6675,8 +6675,8 @@
       "order": 1,
       "canonical_id": "Ch. I",
       "short_title": "Introductory",
-      "title": "Prefatory Note, Epigraphs & Chapter I: Introductory",
-      "rubric": "1917 Cambridge First Edition — Prefatory Note, Epigraphs & Chapter I (pp. v–vi, xvi, 1–15)",
+      "title": "Chapter I: Introductory",
+      "rubric": "1917 Cambridge First Edition — Prefatory Note, Epigraphs & Chapter I (pp. iv–vi, xvi, 1–15)",
       "excerpt": "Establishes the philosophical and physical foundations of mathematical morphology, framing every living organism as a diagram of physical forces acting through space and time.",
       "anchors": [
         "growth-and-form-ch_01",
@@ -7156,7 +7156,7 @@
       "order": 8,
       "canonical_id": "Ch. VIII",
       "short_title": "The Forms of Tissues (continued)",
-      "title": "Chapter VIII: The Forms of Tissues (continued)",
+      "title": "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)",
       "rubric": "1917 Cambridge First Edition — Chapter VIII (pp. 346–410)",
       "excerpt": "Extends minimal-surface partition laws—Sachs's orthogonal intersections and Errera's minimal partitions—to embryonic cleavage planes and dividing plant tissues.",
       "anchors": [

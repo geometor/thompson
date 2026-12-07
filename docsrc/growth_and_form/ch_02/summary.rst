@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter II: On Magnitude — Summary
 :canonical_id: Ch. II (Summary)
 :breadcrumb_title: Summary
 :order: 2

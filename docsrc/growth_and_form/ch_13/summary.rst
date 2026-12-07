@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion — Summary
 :canonical_id: Ch. XIII (Summary)
 :breadcrumb_title: Summary
 :order: 13

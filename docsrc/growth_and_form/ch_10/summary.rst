@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter X: A Parenthetic Note on Geodetics — Summary
 :canonical_id: Ch. X (Summary)
 :breadcrumb_title: Summary
 :order: 10

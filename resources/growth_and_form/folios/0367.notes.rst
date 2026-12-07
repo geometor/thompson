@@ -3,4 +3,4 @@
 :kind: body
 :unit: ch_08
 
-Archival scan ``0367.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n366``, printed p. 346) — *Chapter VIII: The Forms of Tissues (continued)*.
+Archival scan ``0367.png`` (Internet Archive ``ongrowthform1917thom``, leaf ``n366``, printed p. 346) — *Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)*.

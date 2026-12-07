@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter III: The Rate of Growth — Summary
 :canonical_id: Ch. III (Summary)
 :breadcrumb_title: Summary
 :order: 3

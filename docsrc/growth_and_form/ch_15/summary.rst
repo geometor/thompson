@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures — Summary
 :canonical_id: Ch. XV (Summary)
 :breadcrumb_title: Summary
 :order: 15

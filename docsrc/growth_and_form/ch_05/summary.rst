@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter V: The Forms of Cells — Summary
 :canonical_id: Ch. V (Summary)
 :breadcrumb_title: Summary
 :order: 5

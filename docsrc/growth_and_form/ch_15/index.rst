@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures
 :canonical_id: Ch. XV
-:breadcrumb_title: Ch. XV
+:breadcrumb_title: Chapter XV: On the Shapes of Eggs, and of Certain Other Hollow Structures
 :order: 15
 :folio: 0673
 :folios: 0673, 0674, 0675, 0676, 0677, 0678, 0679, 0680, 0681, 0682, 0683, 0684, 0685, 0686, 0687, 0688, 0689, 0690
