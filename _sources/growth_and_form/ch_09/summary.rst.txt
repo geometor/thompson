@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter IX: On Concretions, Spicules, and Spicular Skeletons — Summary
 :canonical_id: Ch. IX (Summary)
 :breadcrumb_title: Summary
 :order: 9

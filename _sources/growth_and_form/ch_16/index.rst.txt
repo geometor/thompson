@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter XVI: On Form and Mechanical Efficiency
 :canonical_id: Ch. XVI
-:breadcrumb_title: Ch. XVI
+:breadcrumb_title: Chapter XVI: On Form and Mechanical Efficiency
 :order: 16
 :folio: 0691
 :folios: 0691, 0692, 0693, 0694, 0695, 0696, 0697, 0698, 0699, 0700, 0701, 0702, 0703, 0704, 0705, 0706, 0707, 0708, 0709, 0710, 0711, 0712, 0713, 0714, 0715, 0716, 0717, 0718, 0719, 0720, 0721, 0722, 0723, 0724, 0725, 0726, 0727, 0728, 0729, 0730, 0731, 0732, 0733, 0734, 0735, 0736, 0737, 0738, 0739

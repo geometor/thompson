@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter XVI: On Form and Mechanical Efficiency — Summary
 :canonical_id: Ch. XVI (Summary)
 :breadcrumb_title: Summary
 :order: 16

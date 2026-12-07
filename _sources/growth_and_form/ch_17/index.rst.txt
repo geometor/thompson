@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
 :canonical_id: Ch. XVII
-:breadcrumb_title: Ch. XVII
+:breadcrumb_title: Chapter XVII: On the Theory of Transformations, or the Comparison of Related Forms
 :order: 17
 :folio: 0740
 :folios: 0740, 0741, 0742, 0743, 0744, 0745, 0746, 0747, 0748, 0749, 0750, 0751, 0752, 0753, 0754, 0755, 0756, 0757, 0758, 0759, 0760, 0761, 0762, 0763, 0764, 0765, 0766, 0767, 0768, 0769, 0770, 0771, 0772, 0773, 0774, 0775, 0776, 0777, 0778, 0779, 0780, 0781, 0782, 0783, 0784, 0785, 0786, 0787, 0788, 0789, 0790, 0791, 0792, 0793, 0794, 0795, 0796, 0797, 0798, 0799, 0800

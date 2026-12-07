@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion
 :canonical_id: Ch. XIII
-:breadcrumb_title: Ch. XIII
+:breadcrumb_title: Chapter XIII: The Shapes of Horns, and of Teeth or Tusks: with a Note on Torsion
 :order: 13
 :folio: 0633
 :folios: 0633, 0634, 0635, 0636, 0637, 0638, 0639, 0640, 0641, 0642, 0643, 0644, 0645, 0646, 0647, 0648, 0649, 0650, 0651, 0652, 0653, 0654, 0655

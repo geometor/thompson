@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter XII: The Spiral Shells of the Foraminifera — Summary
 :canonical_id: Ch. XII (Summary)
 :breadcrumb_title: Summary
 :order: 12

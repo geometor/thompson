@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter VII: The Forms of Tissues, or Cell-Aggregates — Summary
 :canonical_id: Ch. VII (Summary)
 :breadcrumb_title: Summary
 :order: 7

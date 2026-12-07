@@ -23,8 +23,7 @@ geometor.thompson.assemble
        plates wired at the folio layer, and collecting all 663 authorial endnotes in reference order)
      - ``summary.rst`` (analytical synopsis compiled from ``summaries/<slug>.rst``)
      - ``notes.rst`` (scholarly commentary & concordance loci compiled from ``notes/<slug>.rst``
-       plus a deterministic **Archival Folio Provenance** table linking every folio to Internet
-       Archive ``ongrowthform1917thom`` and GitHub witness files)
+       plus a deterministic ``provenance-colophon`` linking witness folios on GitHub)
 
    Usage::
 

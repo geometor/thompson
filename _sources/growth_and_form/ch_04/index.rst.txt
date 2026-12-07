@@ -1,6 +1,7 @@
 :layout: book
+:title: Chapter IV: On the Internal Form and Structure of the Cell
 :canonical_id: Ch. IV
-:breadcrumb_title: Ch. IV
+:breadcrumb_title: Chapter IV: On the Internal Form and Structure of the Cell
 :order: 4
 :folio: 0177
 :folios: 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185, 0186, 0187, 0188, 0189, 0190, 0191, 0192, 0193, 0194, 0195, 0196, 0197, 0198, 0199, 0200, 0201, 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210, 0211, 0212, 0213, 0214, 0215, 0216, 0217, 0218, 0219, 0220, 0221

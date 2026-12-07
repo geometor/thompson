@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter I: Introductory — Summary
 :canonical_id: Ch. I (Summary)
 :breadcrumb_title: Summary
 :order: 1
@@ -9,10 +10,10 @@
 .. _growth-and-form-ch_01-summary:
 .. _growth-and-form-unit-1-magnitude-summary:
 
-Prefatory Note, Epigraphs & Chapter I: Introductory — Summary
-=============================================================
+Chapter I: Introductory — Summary
+=================================
 
-.. rubric:: Analytical Synopsis — 1917 Cambridge First Edition — Prefatory Note, Epigraphs & Chapter I (pp. v–vi, xvi, 1–15)
+.. rubric:: Analytical Synopsis — 1917 Cambridge First Edition — Prefatory Note, Epigraphs & Chapter I (pp. iv–vi, xvi, 1–15)
 
 Overview of Chapter I (Prefatory Note, Epigraphs & Introductory)
 ----------------------------------------------------------------

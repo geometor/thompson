@@ -874,13 +874,13 @@
       "id": "growth_and_form/ch_01/index",
       "docname": "growth_and_form/ch_01/index",
       "type": "section",
-      "title": "Prefatory Note, Epigraphs & Chapter I: Introductory",
+      "title": "Chapter I: Introductory",
       "url": "https://geometor.github.io/thompson/growth_and_form/ch_01/",
       "kicker": "GEOMETOR • thompson",
       "description": "Establishes the philosophical and physical foundations of mathematical morphology, framing every living organism as a diagram of physical forces acting through space and time.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
-      "image_alt": "Prefatory Note, Epigraphs & Chapter I: Introductory",
+      "image_alt": "Chapter I: Introductory",
       "facets": {
         "languages": [
           "English"
@@ -900,13 +900,13 @@
       "id": "growth_and_form/ch_01/notes",
       "docname": "growth_and_form/ch_01/notes",
       "type": "section",
-      "title": "Prefatory Note, Epigraphs & Chapter I: Introductory — Notes & Concordance",
+      "title": "Chapter I: Introductory — Notes & Concordance",
       "url": "https://geometor.github.io/thompson/growth_and_form/ch_01/notes.html",
       "kicker": "GEOMETOR • thompson",
       "description": "1917 First Edition Structure: Verified directly against 300 DPI page scans of the 1917 Cambridge University Press imprint (ongrowthform1917thom), the First Edition opens with Stephen Hales’s Vegetable Staticks epigraph preceding the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
-      "image_alt": "Prefatory Note, Epigraphs & Chapter I: Introductory — Notes & Concordance",
+      "image_alt": "Chapter I: Introductory — Notes & Concordance",
       "facets": {
         "languages": [
           "English"
@@ -921,13 +921,13 @@
       "id": "growth_and_form/ch_01/summary",
       "docname": "growth_and_form/ch_01/summary",
       "type": "section",
-      "title": "Prefatory Note, Epigraphs & Chapter I: Introductory — Summary",
+      "title": "Chapter I: Introductory — Summary",
       "url": "https://geometor.github.io/thompson/growth_and_form/ch_01/summary.html",
       "kicker": "GEOMETOR • thompson",
       "description": "Chapter I establishes the philosophical, mechanical, and physical foundations of D’Arcy Wentworth Thompson’s On Growth and Form (thompson:1917):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
-      "image_alt": "Prefatory Note, Epigraphs & Chapter I: Introductory — Summary",
+      "image_alt": "Chapter I: Introductory — Summary",
       "facets": {
         "languages": [
           "English"
@@ -1329,14 +1329,14 @@
       "id": "growth_and_form/ch_08/index",
       "docname": "growth_and_form/ch_08/index",
       "type": "section",
-      "title": "Chapter VIII: The Forms of Tissues (continued)",
+      "title": "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)",
       "url": "https://geometor.github.io/thompson/growth_and_form/ch_08/",
       "kicker": "GEOMETOR • thompson",
       "description": "Extends minimal-surface partition laws—Sachs’s orthogonal intersections and Errera’s minimal partitions—to embryonic cleavage planes and dividing plant tissues.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
       "image": "https://geometor.github.io/thompson/_static/figures/fig_plateau_fermat_hex.svg",
-      "image_alt": "Chapter VIII: The Forms of Tissues (continued)",
+      "image_alt": "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued)",
       "facets": {
         "languages": [
           "English"
@@ -1353,13 +1353,13 @@
       "id": "growth_and_form/ch_08/notes",
       "docname": "growth_and_form/ch_08/notes",
       "type": "section",
-      "title": "Chapter VIII: The Forms of Tissues (continued) — Notes & Concordance",
+      "title": "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued) — Notes & Concordance",
       "url": "https://geometor.github.io/thompson/growth_and_form/ch_08/notes.html",
       "kicker": "GEOMETOR • thompson",
       "description": "Physical Determination of Embryogenesis: Thompson demonstrates that initial segmentation geometry in animal embryos is dictated by minimal area and orthogonal partition rather than preformed phylogenetic blueprints.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
-      "image_alt": "Chapter VIII: The Forms of Tissues (continued) — Notes & Concordance",
+      "image_alt": "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued) — Notes & Concordance",
       "facets": {
         "languages": [
           "English"
@@ -1373,13 +1373,13 @@
       "id": "growth_and_form/ch_08/summary",
       "docname": "growth_and_form/ch_08/summary",
       "type": "section",
-      "title": "Chapter VIII: The Forms of Tissues (continued) — Summary",
+      "title": "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued) — Summary",
       "url": "https://geometor.github.io/thompson/growth_and_form/ch_08/summary.html",
       "kicker": "GEOMETOR • thompson",
       "description": "Chapter VIII extends minimal surface partition laws to dividing embryonic and plant tissues:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/thompson/_static/medallion.svg",
-      "image_alt": "Chapter VIII: The Forms of Tissues (continued) — Summary",
+      "image_alt": "Chapter VIII: The Forms of Tissues, or Cell-Aggregates (continued) — Summary",
       "facets": {
         "languages": [
           "English"

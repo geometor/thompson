@@ -1,4 +1,5 @@
 :layout: book
+:title: Chapter VI: A Note on Adsorption — Summary
 :canonical_id: Ch. VI (Summary)
 :breadcrumb_title: Summary
 :order: 6
