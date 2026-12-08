@@ -1,7 +1,4 @@
 :layout: book
-:navigation: header
-:order: 14
-:nav_title: Concordance
 
 .. _concordance:
 
